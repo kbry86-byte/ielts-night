@@ -20,7 +20,7 @@
   // Expose mobile media controls where the operating system supports them.
   const players=[document.getElementById('audio'),document.getElementById('external-audio')];
   if('mediaSession' in navigator){
-    const update=()=>{if(typeof MediaMetadata==='function')navigator.mediaSession.metadata=new MediaMetadata({title:document.getElementById('tracktitle').textContent,artist:'IELTS 밤 11시',album:'매일 한 Part · 5문항 리스닝',artwork:[{src:new URL('icons/app-512.png',location.href).href,sizes:'512x512',type:'image/png'}]});};
+    const update=()=>{if(typeof MediaMetadata==='function')navigator.mediaSession.metadata=new MediaMetadata({title:document.getElementById('tracktitle').textContent,artist:'IELTS 밤 11시',album:'매일 한 Part · 5문항 리스닝',artwork:[{src:new URL('icons/app-512-campus.png',location.href).href,sizes:'512x512',type:'image/png'}]});};
     const handlers={play:()=>{if(typeof audio!=='undefined'&&audio.paused)document.getElementById('play').click();},pause:()=>{if(typeof audio!=='undefined')audio.pause();},seekbackward:()=>document.querySelector('[data-action="seekback"]:not(:disabled)')?.click(),seekforward:()=>document.querySelector('[data-action="seekforward"]:not(:disabled)')?.click()};
     for(const [action,handler] of Object.entries(handlers)){try{navigator.mediaSession.setActionHandler(action,handler);}catch{}}
     for (const player of players) {
