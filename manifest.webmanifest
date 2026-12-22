@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "IELTS 밤 11시",
+  "short_name": "IELTS 밤11시",
+  "description": "Part 1 → 2 → 3 → 4 순서로 하루 5문항과 근거 복습",
+  "lang": "ko",
+  "start_url": "./?from=homescreen",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icons/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
