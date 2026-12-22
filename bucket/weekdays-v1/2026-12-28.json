@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-28",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261228-p3",
+      "part": 3,
+      "title": "Planning a lab-safety video for new students",
+      "context": "두 학생이 신입생용 실험실 안전 영상의 촬영 방식, 소리, 시험 대상과 장면 구성을 협의합니다.",
+      "source": "Original IELTS-style fictional practice material",
+      "qualityReview": "두 학생의 과제 협의. 실제 수업 촬영에서 연출 촬영으로, 규칙별 내레이션에서 짧은 도입부+자막으로, 반 친구 시험에서 방문 고교생 시험으로 의견이 바뀝니다. 정답 순서, 지시문과 근거, 매칭 보기의 단일 정답, 전체 문장별 번역을 검토했습니다.",
+      "audio": "audio/d20261228-p3.mp3",
+      "duration": 141.25,
+      "segments": [
+        {
+          "text": "A: So, for our media project we agreed to make a short video about lab safety for new first-years. My first idea was to film one of the real Tuesday practical sessions, so that it would look authentic.\nB: I liked that at first, but I've changed my mind. Editing wouldn't really be a problem; we'd have hours of footage to choose from. The trouble is that nobody in a real session would make the mistakes we actually want to show.\nA: That's true. If we stage it with a few volunteers instead, we can decide exactly what goes wrong and film each scene as many times as we need.\nB: Exactly. Kasia and Tom have already said they'll help.",
+          "ko": "A: 그러니까 미디어 과제로 신입 1학년을 위한 실험실 안전에 관한 짧은 영상을 만들기로 했잖아. 내 첫 아이디어는 실제 화요일 실습 수업 중 하나를 촬영해서 진짜처럼 보이게 하는 거였어.\nB: 처음엔 나도 그게 좋았는데 생각이 바뀌었어. 편집은 별문제가 아닐 거야. 고를 수 있는 촬영분이 몇 시간씩 생길 테니까. 문제는 실제 수업에서는 우리가 정작 보여 주고 싶은 실수를 아무도 하지 않는다는 거야.\nA: 맞아. 대신 자원봉사자 몇 명과 연출해서 찍으면 무엇이 잘못되는지를 정확히 정할 수 있고, 장면마다 필요한 만큼 여러 번 촬영할 수 있지.\nB: 바로 그거야. 카샤와 톰이 이미 돕겠다고 했어.",
+          "translationMode": "full",
+          "audio": "audio/d20261228-p3-s1.mp3",
+          "start": 0,
+          "end": 39.123
+        },
+        {
+          "text": "A: Next, the sound. I'd assumed we'd record a voice-over explaining each rule.\nB: So had I, but when I looked at the department's survey, lots of first-years said they watch induction videos on their phones on the bus, often with the sound off. So I'd rather make captions on the screen the main channel.\nA: Fair enough, but captions on their own can feel rather flat. What if we keep a short spoken introduction and put every safety instruction in text?\nB: That works for me.",
+          "ko": "A: 다음은 소리야. 나는 규칙 하나하나를 설명하는 내레이션을 녹음할 거라고 생각하고 있었어.\nB: 나도 그랬는데, 학과 설문조사를 보니 1학년 중 많은 학생이 오리엔테이션 영상을 버스에서 휴대전화로, 그것도 소리를 끈 채로 본다고 답했더라. 그래서 화면 자막을 주된 전달 수단으로 하고 싶어.\nA: 일리가 있어. 하지만 자막만 있으면 좀 밋밋하게 느껴질 수 있어. 짧은 말로 된 도입부는 남기고 안전 지침은 전부 글자로 넣으면 어때?\nB: 나는 그거 좋아.",
+          "translationMode": "full",
+          "audio": "audio/d20261228-p3-s2.mp3",
+          "start": 39.123,
+          "end": 69.853
+        },
+        {
+          "text": "A: How long should it be? The tutor mentioned ten minutes as a maximum.\nB: That's an upper limit, not a target. I'd aim for about four, so that people actually watch to the end.\nA: And who do we test it on? I was going to ask our own classmates.\nB: The problem is that they already know the rules, so they wouldn't notice what's confusing. It would be better to show a draft to the sixth-form students who are visiting on the open day.\nA: Good idea. They're more or less the audience we're making it for.",
+          "ko": "A: 길이는 얼마나 해야 할까? 지도교수님이 최대 10분이라고 하셨어.\nB: 그건 상한선이지 목표가 아니야. 사람들이 실제로 끝까지 보도록 4분 정도를 목표로 하고 싶어.\nA: 그리고 누구에게 시험해 보지? 나는 우리 반 친구들에게 부탁하려고 했어.\nB: 문제는 걔들은 이미 규칙을 알고 있어서 무엇이 헷갈리는지 알아차리지 못한다는 거야. 오픈데이에 방문하는 고등학교 3학년(식스폼) 학생들에게 초안을 보여 주는 게 더 나을 거야.\nA: 좋은 생각이야. 그 학생들이 거의 우리가 영상을 만들어 주려는 바로 그 시청자니까.",
+          "translationMode": "full",
+          "audio": "audio/d20261228-p3-s3.mp3",
+          "start": 69.853,
+          "end": 101.568
+        },
+        {
+          "text": "A: Now, the sections in our storyboard. What about the fire blanket demonstration? It's quite long.\nB: It is, but it's the one thing most people have never seen done properly. I wouldn't cut a second of it.\nA: OK. And the part about chemical spills? I filmed someone wiping one up, but you can't really see what's happening on the bench.\nB: Then let's not film it again. A simple drawing showing the steps would be clearer.\nA: Right. And the eye-wash station? I'm not sure it belongs at the end.\nB: No, I'd show that first. If someone only watches thirty seconds, that's what they should remember.",
+          "ko": "A: 이제 스토리보드의 각 부분을 보자. 방화 담요 시연은 어떻게 할까? 꽤 길어.\nB: 길긴 하지만, 그건 대부분의 사람이 제대로 하는 걸 한 번도 본 적 없는 유일한 거야. 나라면 1초도 자르지 않겠어.\nA: 알았어. 그리고 화학물질 유출 부분은? 누군가 그걸 닦아 내는 장면을 찍었는데, 실험대 위에서 무슨 일이 일어나는지 잘 안 보여.\nB: 그럼 다시 촬영하지는 말자. 단계를 보여 주는 간단한 그림이 더 명확할 거야.\nA: 그래. 그리고 세안기 부분은? 그게 마지막에 있어야 하는지 잘 모르겠어.\nB: 아니, 나라면 그걸 맨 먼저 보여 주겠어. 누군가 30초만 본다면 그게 기억해야 할 내용이니까.",
+          "translationMode": "full",
+          "audio": "audio/d20261228-p3-s4.mp3",
+          "start": 101.568,
+          "end": 141.247
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261228-p3-q1",
+          "segment": 0,
+          "prompt": "Why do the students decide not to film a real practical session?",
+          "answer": "B",
+          "options": [
+            "A. It would produce too much footage to edit.",
+            "B. It would not include the errors they want to demonstrate.",
+            "C. The laboratory would be too crowded to film in."
+          ],
+          "evidence": "nobody in a real session would make the mistakes we actually want to show",
+          "why": "실제 수업에서는 보여 주려는 실수가 일어나지 않기 때문에 연출 촬영으로 바꿉니다.",
+          "pair": [
+            "not include the errors they want to demonstrate",
+            "nobody in a real session would make the mistakes we actually want to show"
+          ],
+          "trap": "촬영분이 많다는 말은 나오지만 B는 편집은 문제가 아니라고 분명히 부정합니다(A 오답).",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261228-p3-q2",
+          "segment": 1,
+          "prompt": "What do the students finally decide about the sound in the video?",
+          "answer": "B",
+          "options": [
+            "A. Every rule will be explained by a voice-over.",
+            "B. Instructions will appear as text after a brief spoken opening.",
+            "C. The video will contain no speech at all."
+          ],
+          "evidence": "keep a short spoken introduction and put every safety instruction in text",
+          "why": "짧은 말 도입부를 두고 모든 안전 지침은 자막으로 넣기로 최종 합의합니다.",
+          "pair": [
+            "a brief spoken opening",
+            "a short spoken introduction"
+          ],
+          "trap": "두 사람 모두 처음에는 규칙마다 내레이션을 녹음할 생각이었지만 설문 결과를 보고 바꿉니다(A 오답). 자막만 쓰는 안(C)도 밋밋하다는 이유로 수정됩니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261228-p3-q3",
+          "segment": 2,
+          "prompt": "Why do the students choose to test the draft on visiting sixth-form students?",
+          "answer": "A",
+          "options": [
+            "A. They are similar to the people the video is intended for.",
+            "B. They will be easier to contact than classmates.",
+            "C. The tutor recommended asking them."
+          ],
+          "evidence": "They're more or less the audience we're making it for.",
+          "why": "식스폼 학생들은 아직 규칙을 모르는, 영상의 실제 대상과 비슷한 사람들입니다.",
+          "pair": [
+            "similar to the people the video is intended for",
+            "more or less the audience we're making it for"
+          ],
+          "trap": "지도교수가 언급한 것은 영상 길이(최대 10분)이지 시험 대상이 아닙니다(C 오답).",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261228-p3-q4",
+          "segment": 3,
+          "prompt": "What do the students decide to do with this section: the fire blanket demonstration?",
+          "answer": "E",
+          "options": [
+            "A. Remove it completely.",
+            "B. Make it shorter.",
+            "C. Move it to the beginning.",
+            "D. Replace it with a diagram.",
+            "E. Keep it as it is."
+          ],
+          "evidence": "I wouldn't cut a second of it.",
+          "why": "길지만 사람들이 제대로 본 적 없는 장면이라 그대로 둡니다.",
+          "pair": [
+            "Keep it as it is",
+            "I wouldn't cut a second of it"
+          ],
+          "trap": "A가 ‘꽤 길다’고 말해 줄이기(B)로 유도하지만 B는 1초도 자르지 않겠다고 합니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose the correct letter, A–E"
+        },
+        {
+          "id": "d20261228-p3-q5",
+          "segment": 3,
+          "prompt": "What do the students decide to do with this section: chemical spills?",
+          "answer": "D",
+          "options": [
+            "A. Remove it completely.",
+            "B. Make it shorter.",
+            "C. Move it to the beginning.",
+            "D. Replace it with a diagram.",
+            "E. Keep it as it is."
+          ],
+          "evidence": "A simple drawing showing the steps would be clearer.",
+          "why": "잘 보이지 않는 촬영 장면 대신 단계를 보여 주는 그림을 씁니다.",
+          "pair": [
+            "Replace it with a diagram",
+            "A simple drawing showing the steps"
+          ],
+          "trap": "‘다시 촬영하지 말자’는 부분 삭제(A)가 아니라 촬영 대신 그림으로 바꾸자는 뜻입니다. 맨 앞으로 옮기기(C)는 세안기 부분에 대한 결정입니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose the correct letter, A–E"
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "두 학생이 연구·과제 결정을 협의하는 Part 3. 의견 변화 1: 실제 실습 촬영 → 자원봉사자 연출 촬영(편집 문제는 이유가 아님). 의견 변화 2: 규칙별 내레이션 가정 → 설문 근거로 자막 중심 → 짧은 말 도입부와 자막의 절충. 의견 변화 3: 반 친구 시험 → 방문 식스폼 학생 시험. 마지막은 장면별 처리 결정 매칭입니다.",
+        "items": [
+          {
+            "qid": "d20261228-p3-q1",
+            "skill": "거부된 제안의 실제 이유와 부정된 이유를 구분",
+            "paraphrase": "문항의 ‘not include the errors they want to demonstrate’가 대본의 ‘nobody … would make the mistakes we actually want to show’로 바꿔 표현됩니다.",
+            "distractor": "편집 분량(A)은 언급되지만 ‘Editing wouldn't really be a problem’으로 이유에서 제외됩니다.",
+            "distractorEvidence": "Editing wouldn't really be a problem"
+          },
+          {
+            "qid": "d20261228-p3-q2",
+            "skill": "첫 가정 → 반대 근거 → 절충안으로 이어지는 의견 변화 추적",
+            "paraphrase": "‘a brief spoken opening’은 ‘a short spoken introduction’, ‘appear as text’는 ‘put … in text’와 대응합니다.",
+            "distractor": "처음 가정이었던 규칙별 내레이션(A)은 이후 자막 중심으로 바뀌어 최종 결정이 아닙니다.",
+            "distractorEvidence": "I'd assumed we'd record a voice-over explaining each rule."
+          },
+          {
+            "qid": "d20261228-p3-q3",
+            "skill": "시험 대상 변경의 이유를 청중 적합성으로 파악",
+            "paraphrase": "‘similar to the people the video is intended for’가 ‘more or less the audience we're making it for’로 바뀌어 나옵니다.",
+            "distractor": "tutor가 등장하지만 길이의 상한을 말한 것일 뿐 시험 대상을 추천한 것이 아닙니다.",
+            "distractorEvidence": "The tutor mentioned ten minutes as a maximum."
+          },
+          {
+            "qid": "d20261228-p3-q4",
+            "skill": "길이 지적 뒤의 반박을 듣고 최종 처리 방식을 매칭",
+            "paraphrase": "‘Keep it as it is’가 부정 표현 ‘I wouldn't cut a second of it’으로 제시됩니다.",
+            "distractor": "‘It's quite long’은 B(줄이기)를 떠올리게 하지만 바로 반박됩니다.",
+            "distractorEvidence": "It's quite long."
+          },
+          {
+            "qid": "d20261228-p3-q5",
+            "skill": "부정 표현(not film again)과 대체 수단을 구분해 매칭",
+            "paraphrase": "‘diagram’이 ‘a simple drawing showing the steps’로 바꿔 표현됩니다.",
+            "distractor": "‘let's not film it again’은 삭제(A)처럼 들리지만 이어서 그림으로 대체한다고 말합니다.",
+            "distractorEvidence": "let's not film it again"
+          }
+        ]
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "alba",
+          "alan"
+        ]
+      }
+    }
+  ],
+  "fingerprint": "fac7d93421754d53a3ab837d6c91d3cbd80b4ea086016190dea7e87f99ad6ab9",
+  "publishedAt": "2026-12-22T19:45:34.297Z"
+}
