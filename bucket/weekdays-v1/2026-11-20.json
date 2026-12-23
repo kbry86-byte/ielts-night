@@ -1,1 +1,217 @@
-{"date": "2026-11-20", "schemaVersion": 2, "tracks": [{"id": "d20261120-p2", "part": 2, "title": "Your first visit to a community recording studio", "context": "공동 녹음실 담당자가 가족 이야기 녹음의 목적, 준비물, 예약 규칙과 자원봉사자별 지원 업무를 안내합니다.", "source": "Original IELTS-style practice with a fictional community recording studio", "qualityReview": "단일 안내 화자의 연속된 담화입니다. 목적, 권고, 조건과 역할을 구분하는 객관식 3문항과 매칭 2문항을 구성하고 정답 유일성, 대본 순서 및 전체 문장별 번역을 검토했습니다.", "audio": "audio/d20261120-p2.mp3", "duration": 127.21, "segments": [{"text": "Welcome to the community recording studio. I'm Nina, the coordinator, and I'll explain how your first visit works. The studio was originally suggested as a place for local bands to rehearse. We still welcome musicians, but our largest room isn't soundproof enough for drums. What persuaded the council to fund us was the opportunity for residents to record family memories in their own voices. We provide the equipment and somewhere quiet, and you decide what to share. You can keep your recording private; contributing it to the local archive is entirely optional. For many families, simply hearing a grandparent tell a familiar story is enough.", "ko": "지역 공동 녹음실에 오신 것을 환영합니다. 저는 운영 담당자 니나이며, 처음 방문하셨을 때 이용하는 방법을 설명드리겠습니다. 이 녹음실은 원래 지역 밴드의 연습 공간으로 제안되었습니다. 지금도 음악가들을 환영하지만, 가장 큰 방도 드럼 연주를 할 만큼 방음이 충분하지는 않습니다. 주민들이 자신의 목소리로 가족의 추억을 녹음할 수 있다는 점이 시의회의 예산 지원을 이끌어 냈습니다. 저희는 장비와 조용한 공간을 제공하며, 무엇을 나눌지는 이용자가 결정합니다. 녹음 내용을 개인적으로 보관하셔도 됩니다. 지역 기록보관소에 기증하는 것은 전적으로 선택 사항입니다. 많은 가족에게는 조부모님이 익숙한 이야기를 들려주는 목소리를 듣는 것만으로도 충분합니다.", "translationMode": "full", "audio": "audio/d20261120-p2-s1.mp3", "start": 0, "end": 43.516}, {"text": "Before you arrive, think about a few events you'd enjoy talking about. A written script may seem helpful, but people tend to read it stiffly and miss the small details that make a story interesting. We suggest bringing an object that reminds you of a particular occasion instead. A photograph works too, though we can't scan it here. Please book online even if you're only coming to look around, because there's no separate reception area. Each booking lasts an hour. That includes setting up, so we ask everyone to leave when their slot ends. If your story needs longer, reserve two consecutive slots in advance. We can't extend a session on the day, even when the next visitor cancels.", "ko": "방문 전에 즐겁게 이야기할 수 있는 경험 몇 가지를 생각해 보세요. 원고를 써 오는 것이 도움이 될 것 같지만, 사람들은 대체로 원고를 딱딱하게 읽게 되고 이야기를 흥미롭게 만드는 작은 세부 사항을 놓치곤 합니다. 그 대신 특정한 일을 떠올리게 하는 물건을 가져오시기를 권합니다. 사진도 괜찮지만, 이곳에서는 스캔해 드릴 수 없습니다. 별도의 안내 공간이 없으므로 구경만 하러 오시더라도 온라인으로 예약해 주세요. 예약 한 건의 이용 시간은 한 시간입니다. 장비 설치 시간도 여기에 포함되므로, 예약 시간이 끝나면 모두 퇴실해 주시기 바랍니다. 이야기가 더 길어질 것 같으면 연속된 시간대 두 개를 미리 예약하세요. 다음 이용자가 취소하더라도 당일에 이용 시간을 연장할 수는 없습니다.", "translationMode": "full", "audio": "audio/d20261120-p2-s2.mp3", "start": 43.516, "end": 88.352}, {"text": "During your visit, three volunteers have different responsibilities. Amir will show you where to sit and adjust the microphone so it picks up your voice clearly. Once you're comfortable, he'll leave you to speak freely. If you're unsure about a piece of software afterwards, Beth runs a short demonstration on removing unwanted sections from a recording. She doesn't make the changes for you. Finally, contact Clare if you want relatives to receive a copy. She'll help you send a download link that only they can open. Questions about booking times should still come to me, rather than to any of the volunteers.", "ko": "방문하시는 동안 자원봉사자 세 명이 서로 다른 일을 맡습니다. 아미르는 앉을 자리를 안내하고 목소리가 선명하게 녹음되도록 마이크를 조절해 드립니다. 편안하게 준비가 되면 자유롭게 이야기하실 수 있도록 자리를 비웁니다. 녹음 후 소프트웨어 사용법이 익숙하지 않다면, 베스가 녹음에서 불필요한 부분을 잘라 내는 방법을 짧게 시연해 드립니다. 베스가 대신 편집해 드리는 것은 아닙니다. 마지막으로 친척들에게 녹음 파일을 보내고 싶다면 클레어에게 말씀하세요. 해당 친척들만 열 수 있는 다운로드 링크를 보내도록 도와드립니다. 예약 시간에 관한 문의는 자원봉사자들 대신 계속 저에게 해 주세요.", "translationMode": "full", "audio": "audio/d20261120-p2-s3.mp3", "start": 88.352, "end": 127.212}], "questions": [{"id": "d20261120-p2-q1", "segment": 0, "prompt": "What was the main reason the council funded the studio?", "options": ["A. To create rehearsal space for local bands", "B. To help residents preserve spoken family memories", "C. To add recordings to a public archive"], "answer": "B", "evidence": "What persuaded the council to fund us was the opportunity for residents to record family memories in their own voices.", "why": "주민이 직접 말하는 가족의 추억을 남길 수 있다는 점이 지원의 결정적 이유였습니다.", "pair": ["preserve spoken family memories", "record family memories in their own voices"], "trap": "밴드 연습실은 초기 제안이며, 기록보관소 기증은 선택 사항입니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261120-p2-q2", "segment": 1, "prompt": "What does Nina recommend bringing to a recording session?", "options": ["A. A fully written account of the story", "B. A photograph for the studio to scan", "C. An item associated with a personal experience"], "answer": "C", "evidence": "We suggest bringing an object that reminds you of a particular occasion instead.", "why": "특정 경험을 떠올리게 하는 물건을 가져오라고 권합니다. 사진도 가능하지만 스캔 서비스는 제공하지 않습니다.", "pair": ["an item associated with a personal experience", "an object that reminds you of a particular occasion"], "trap": "원고는 읽는 말투가 딱딱해질 수 있고, 사진을 가져와도 녹음실에서 스캔할 수 없습니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261120-p2-q3", "segment": 1, "prompt": "What should visitors do if they expect to need more than an hour?", "options": ["A. Book two adjoining sessions before the visit", "B. Ask to continue if the next visitor cancels", "C. Request extra time for setting up equipment"], "answer": "A", "evidence": "If your story needs longer, reserve two consecutive slots in advance.", "why": "한 시간보다 길어질 것으로 예상되면 연속된 두 시간대를 미리 예약해야 합니다.", "pair": ["book two adjoining sessions", "reserve two consecutive slots"], "trap": "설치 시간은 한 시간에 포함되며 다음 방문자가 취소해도 당일 연장은 허용되지 않습니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261120-p2-q4", "segment": 2, "prompt": "Which volunteer can teach you how to edit out parts of your recording?", "options": ["A. Amir", "B. Beth", "C. Clare"], "answer": "B", "evidence": "Beth runs a short demonstration on removing unwanted sections from a recording.", "why": "베스는 불필요한 구간을 삭제하는 방법을 시연합니다. 이용자를 대신해 편집하는 서비스는 아닙니다.", "pair": ["edit out parts of your recording", "removing unwanted sections from a recording"], "trap": "아미르는 마이크 조절, 클레어는 가족에게 파일을 보내는 일을 돕습니다.", "type": "matching", "format": "matching", "tag": "매칭 · Choose ONE letter, A, B or C"}, {"id": "d20261120-p2-q5", "segment": 2, "prompt": "Which volunteer can help you share a recording privately with relatives?", "options": ["A. Amir", "B. Beth", "C. Clare"], "answer": "C", "evidence": "contact Clare if you want relatives to receive a copy.", "why": "클레어는 친척들만 열 수 있는 다운로드 링크를 보내도록 돕습니다.", "pair": ["share a recording privately with relatives", "send a download link that only they can open"], "trap": "베스는 편집 사용법을 시연하고 예약 시간 문의는 운영 담당자가 받습니다.", "type": "matching", "format": "matching", "tag": "매칭 · Choose ONE letter, A, B or C"}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "공공 녹음 공간을 처음 이용하는 주민 대상 안내입니다. 초기 제안과 지원 목적, 원고와 경험을 떠올릴 물건, 사전 예약과 당일 연장, 장비·편집·공유 지원 역할을 구별합니다.", "items": [{"qid": "d20261120-p2-q1", "skill": "초기 제안과 사업 지원의 핵심 목적 구분", "paraphrase": "“preserve spoken family memories”는 대본의 “record family memories in their own voices”로 표현됩니다. 주민이 직접 말하는 가족의 추억을 남길 수 있다는 점이 지원의 결정적 이유였습니다.", "distractor": "밴드 연습실은 초기 제안이며, 기록보관소 기증은 선택 사항입니다.", "distractorEvidence": "contributing it to the local archive is entirely optional."}, {"qid": "d20261120-p2-q2", "skill": "준비물 권고와 제공하지 않는 서비스 구분", "paraphrase": "“an item associated with a personal experience”는 대본의 “an object that reminds you of a particular occasion”로 표현됩니다. 특정 경험을 떠올리게 하는 물건을 가져오라고 권합니다. 사진도 가능하지만 스캔 서비스는 제공하지 않습니다.", "distractor": "원고는 읽는 말투가 딱딱해질 수 있고, 사진을 가져와도 녹음실에서 스캔할 수 없습니다.", "distractorEvidence": "A photograph works too, though we can't scan it here."}, {"qid": "d20261120-p2-q3", "skill": "사전 예약과 당일 시간 연장 조건 구분", "paraphrase": "“book two adjoining sessions”는 대본의 “reserve two consecutive slots”로 표현됩니다. 한 시간보다 길어질 것으로 예상되면 연속된 두 시간대를 미리 예약해야 합니다.", "distractor": "설치 시간은 한 시간에 포함되며 다음 방문자가 취소해도 당일 연장은 허용되지 않습니다.", "distractorEvidence": "We can't extend a session on the day, even when the next visitor cancels."}, {"qid": "d20261120-p2-q4", "skill": "이용 목적에 맞는 자원봉사자 역할 연결", "paraphrase": "“edit out parts of your recording”는 대본의 “removing unwanted sections from a recording”로 표현됩니다. 베스는 불필요한 구간을 삭제하는 방법을 시연합니다. 이용자를 대신해 편집하는 서비스는 아닙니다.", "distractor": "아미르는 마이크 조절, 클레어는 가족에게 파일을 보내는 일을 돕습니다.", "distractorEvidence": "Amir will show you where to sit and adjust the microphone"}, {"qid": "d20261120-p2-q5", "skill": "파일 전달 지원과 다른 안내 업무 구분", "paraphrase": "“share a recording privately with relatives”는 대본의 “send a download link that only they can open”로 표현됩니다. 클레어는 친척들만 열 수 있는 다운로드 링크를 보내도록 돕습니다.", "distractor": "베스는 편집 사용법을 시연하고 예약 시간 문의는 운영 담당자가 받습니다.", "distractorEvidence": "Questions about booking times should still come to me"}]}}], "fingerprint": "697b043b76a9c4cd2519df802d53af965335befee6e1ab7b0aa6902b58f42078", "publishedAt": "2026-11-17T20:02:55.908Z"}
+{
+  "date": "2026-11-20",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261120-p2",
+      "part": 2,
+      "title": "Your first visit to a community recording studio",
+      "context": "공동 녹음실 담당자가 가족 이야기 녹음의 목적, 준비물, 예약 규칙과 자원봉사자별 지원 업무를 안내합니다.",
+      "source": "Original IELTS-style practice with a fictional community recording studio",
+      "qualityReview": "단일 안내 화자의 연속된 담화입니다. 목적, 권고, 조건과 역할을 구분하는 객관식 3문항과 매칭 2문항을 구성하고 정답 유일성, 대본 순서 및 전체 문장별 번역을 검토했습니다.",
+      "audio": "audio/d20261120-p2-v2.mp3",
+      "duration": 119.77,
+      "segments": [
+        {
+          "text": "Welcome to the community recording studio. I'm Nina, the coordinator, and I'll explain how your first visit works. The studio was originally suggested as a place for local bands to rehearse. We still welcome musicians, but our largest room isn't soundproof enough for drums. What persuaded the council to fund us was the opportunity for residents to record family memories in their own voices. We provide the equipment and somewhere quiet, and you decide what to share. You can keep your recording private; contributing it to the local archive is entirely optional. For many families, simply hearing a grandparent tell a familiar story is enough.",
+          "ko": "지역 공동 녹음실에 오신 것을 환영합니다. 저는 운영 담당자 니나이며, 처음 방문하셨을 때 이용하는 방법을 설명드리겠습니다. 이 녹음실은 원래 지역 밴드의 연습 공간으로 제안되었습니다. 지금도 음악가들을 환영하지만, 가장 큰 방도 드럼 연주를 할 만큼 방음이 충분하지는 않습니다. 주민들이 자신의 목소리로 가족의 추억을 녹음할 수 있다는 점이 시의회의 예산 지원을 이끌어 냈습니다. 저희는 장비와 조용한 공간을 제공하며, 무엇을 나눌지는 이용자가 결정합니다. 녹음 내용을 개인적으로 보관하셔도 됩니다. 지역 기록보관소에 기증하는 것은 전적으로 선택 사항입니다. 많은 가족에게는 조부모님이 익숙한 이야기를 들려주는 목소리를 듣는 것만으로도 충분합니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261120-p2-v2-s1.mp3",
+          "start": 0,
+          "end": 40.288
+        },
+        {
+          "text": "Before you arrive, think about a few events you'd enjoy talking about. A written script may seem helpful, but people tend to read it stiffly and miss the small details that make a story interesting. We suggest bringing an object that reminds you of a particular occasion instead. A photograph works too, though we can't scan it here. Please book online even if you're only coming to look around, because there's no separate reception area. Each booking lasts an hour. That includes setting up, so we ask everyone to leave when their slot ends. If your story needs longer, reserve two consecutive slots in advance. We can't extend a session on the day, even when the next visitor cancels.",
+          "ko": "방문 전에 즐겁게 이야기할 수 있는 경험 몇 가지를 생각해 보세요. 원고를 써 오는 것이 도움이 될 것 같지만, 사람들은 대체로 원고를 딱딱하게 읽게 되고 이야기를 흥미롭게 만드는 작은 세부 사항을 놓치곤 합니다. 그 대신 특정한 일을 떠올리게 하는 물건을 가져오시기를 권합니다. 사진도 괜찮지만, 이곳에서는 스캔해 드릴 수 없습니다. 별도의 안내 공간이 없으므로 구경만 하러 오시더라도 온라인으로 예약해 주세요. 예약 한 건의 이용 시간은 한 시간입니다. 장비 설치 시간도 여기에 포함되므로, 예약 시간이 끝나면 모두 퇴실해 주시기 바랍니다. 이야기가 더 길어질 것 같으면 연속된 시간대 두 개를 미리 예약하세요. 다음 이용자가 취소하더라도 당일에 이용 시간을 연장할 수는 없습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261120-p2-v2-s2.mp3",
+          "start": 40.288,
+          "end": 82.392
+        },
+        {
+          "text": "During your visit, three volunteers have different responsibilities. Amir will show you where to sit and adjust the microphone so it picks up your voice clearly. Once you're comfortable, he'll leave you to speak freely. If you're unsure about a piece of software afterwards, Beth runs a short demonstration on removing unwanted sections from a recording. She doesn't make the changes for you. Finally, contact Clare if you want relatives to receive a copy. She'll help you send a download link that only they can open. Questions about booking times should still come to me, rather than to any of the volunteers.",
+          "ko": "방문하시는 동안 자원봉사자 세 명이 서로 다른 일을 맡습니다. 아미르는 앉을 자리를 안내하고 목소리가 선명하게 녹음되도록 마이크를 조절해 드립니다. 편안하게 준비가 되면 자유롭게 이야기하실 수 있도록 자리를 비웁니다. 녹음 후 소프트웨어 사용법이 익숙하지 않다면, 베스가 녹음에서 불필요한 부분을 잘라 내는 방법을 짧게 시연해 드립니다. 베스가 대신 편집해 드리는 것은 아닙니다. 마지막으로 친척들에게 녹음 파일을 보내고 싶다면 클레어에게 말씀하세요. 해당 친척들만 열 수 있는 다운로드 링크를 보내도록 도와드립니다. 예약 시간에 관한 문의는 자원봉사자들 대신 계속 저에게 해 주세요.",
+          "translationMode": "full",
+          "audio": "audio/d20261120-p2-v2-s3.mp3",
+          "start": 82.392,
+          "end": 119.773
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261120-p2-q1",
+          "segment": 0,
+          "prompt": "What was the main reason the council funded the studio?",
+          "options": [
+            "A. To create rehearsal space for local bands",
+            "B. To help residents preserve spoken family memories",
+            "C. To add recordings to a public archive"
+          ],
+          "answer": "B",
+          "evidence": "What persuaded the council to fund us was the opportunity for residents to record family memories in their own voices.",
+          "why": "주민이 직접 말하는 가족의 추억을 남길 수 있다는 점이 지원의 결정적 이유였습니다.",
+          "pair": [
+            "preserve spoken family memories",
+            "record family memories in their own voices"
+          ],
+          "trap": "밴드 연습실은 초기 제안이며, 기록보관소 기증은 선택 사항입니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261120-p2-q2",
+          "segment": 1,
+          "prompt": "What does Nina recommend bringing to a recording session?",
+          "options": [
+            "A. A fully written account of the story",
+            "B. A photograph for the studio to scan",
+            "C. An item associated with a personal experience"
+          ],
+          "answer": "C",
+          "evidence": "We suggest bringing an object that reminds you of a particular occasion instead.",
+          "why": "특정 경험을 떠올리게 하는 물건을 가져오라고 권합니다. 사진도 가능하지만 스캔 서비스는 제공하지 않습니다.",
+          "pair": [
+            "an item associated with a personal experience",
+            "an object that reminds you of a particular occasion"
+          ],
+          "trap": "원고는 읽는 말투가 딱딱해질 수 있고, 사진을 가져와도 녹음실에서 스캔할 수 없습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261120-p2-q3",
+          "segment": 1,
+          "prompt": "What should visitors do if they expect to need more than an hour?",
+          "options": [
+            "A. Book two adjoining sessions before the visit",
+            "B. Ask to continue if the next visitor cancels",
+            "C. Request extra time for setting up equipment"
+          ],
+          "answer": "A",
+          "evidence": "If your story needs longer, reserve two consecutive slots in advance.",
+          "why": "한 시간보다 길어질 것으로 예상되면 연속된 두 시간대를 미리 예약해야 합니다.",
+          "pair": [
+            "book two adjoining sessions",
+            "reserve two consecutive slots"
+          ],
+          "trap": "설치 시간은 한 시간에 포함되며 다음 방문자가 취소해도 당일 연장은 허용되지 않습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261120-p2-q4",
+          "segment": 2,
+          "prompt": "Which volunteer can teach you how to edit out parts of your recording?",
+          "options": [
+            "A. Amir",
+            "B. Beth",
+            "C. Clare"
+          ],
+          "answer": "B",
+          "evidence": "Beth runs a short demonstration on removing unwanted sections from a recording.",
+          "why": "베스는 불필요한 구간을 삭제하는 방법을 시연합니다. 이용자를 대신해 편집하는 서비스는 아닙니다.",
+          "pair": [
+            "edit out parts of your recording",
+            "removing unwanted sections from a recording"
+          ],
+          "trap": "아미르는 마이크 조절, 클레어는 가족에게 파일을 보내는 일을 돕습니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261120-p2-q5",
+          "segment": 2,
+          "prompt": "Which volunteer can help you share a recording privately with relatives?",
+          "options": [
+            "A. Amir",
+            "B. Beth",
+            "C. Clare"
+          ],
+          "answer": "C",
+          "evidence": "contact Clare if you want relatives to receive a copy.",
+          "why": "클레어는 친척들만 열 수 있는 다운로드 링크를 보내도록 돕습니다.",
+          "pair": [
+            "share a recording privately with relatives",
+            "send a download link that only they can open"
+          ],
+          "trap": "베스는 편집 사용법을 시연하고 예약 시간 문의는 운영 담당자가 받습니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose ONE letter, A, B or C"
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "공공 녹음 공간을 처음 이용하는 주민 대상 안내입니다. 초기 제안과 지원 목적, 원고와 경험을 떠올릴 물건, 사전 예약과 당일 연장, 장비·편집·공유 지원 역할을 구별합니다.",
+        "items": [
+          {
+            "qid": "d20261120-p2-q1",
+            "skill": "초기 제안과 사업 지원의 핵심 목적 구분",
+            "paraphrase": "“preserve spoken family memories”는 대본의 “record family memories in their own voices”로 표현됩니다. 주민이 직접 말하는 가족의 추억을 남길 수 있다는 점이 지원의 결정적 이유였습니다.",
+            "distractor": "밴드 연습실은 초기 제안이며, 기록보관소 기증은 선택 사항입니다.",
+            "distractorEvidence": "contributing it to the local archive is entirely optional."
+          },
+          {
+            "qid": "d20261120-p2-q2",
+            "skill": "준비물 권고와 제공하지 않는 서비스 구분",
+            "paraphrase": "“an item associated with a personal experience”는 대본의 “an object that reminds you of a particular occasion”로 표현됩니다. 특정 경험을 떠올리게 하는 물건을 가져오라고 권합니다. 사진도 가능하지만 스캔 서비스는 제공하지 않습니다.",
+            "distractor": "원고는 읽는 말투가 딱딱해질 수 있고, 사진을 가져와도 녹음실에서 스캔할 수 없습니다.",
+            "distractorEvidence": "A photograph works too, though we can't scan it here."
+          },
+          {
+            "qid": "d20261120-p2-q3",
+            "skill": "사전 예약과 당일 시간 연장 조건 구분",
+            "paraphrase": "“book two adjoining sessions”는 대본의 “reserve two consecutive slots”로 표현됩니다. 한 시간보다 길어질 것으로 예상되면 연속된 두 시간대를 미리 예약해야 합니다.",
+            "distractor": "설치 시간은 한 시간에 포함되며 다음 방문자가 취소해도 당일 연장은 허용되지 않습니다.",
+            "distractorEvidence": "We can't extend a session on the day, even when the next visitor cancels."
+          },
+          {
+            "qid": "d20261120-p2-q4",
+            "skill": "이용 목적에 맞는 자원봉사자 역할 연결",
+            "paraphrase": "“edit out parts of your recording”는 대본의 “removing unwanted sections from a recording”로 표현됩니다. 베스는 불필요한 구간을 삭제하는 방법을 시연합니다. 이용자를 대신해 편집하는 서비스는 아닙니다.",
+            "distractor": "아미르는 마이크 조절, 클레어는 가족에게 파일을 보내는 일을 돕습니다.",
+            "distractorEvidence": "Amir will show you where to sit and adjust the microphone"
+          },
+          {
+            "qid": "d20261120-p2-q5",
+            "skill": "파일 전달 지원과 다른 안내 업무 구분",
+            "paraphrase": "“share a recording privately with relatives”는 대본의 “send a download link that only they can open”로 표현됩니다. 클레어는 친척들만 열 수 있는 다운로드 링크를 보내도록 돕습니다.",
+            "distractor": "베스는 편집 사용법을 시연하고 예약 시간 문의는 운영 담당자가 받습니다.",
+            "distractorEvidence": "Questions about booking times should still come to me"
+          }
+        ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "sof1523"
+        }
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "sof1523"
+        ],
+        "lengthScale": {
+          "A": 1.14
+        }
+      }
+    }
+  ],
+  "fingerprint": "697b043b76a9c4cd2519df802d53af965335befee6e1ab7b0aa6902b58f42078",
+  "publishedAt": "2026-11-17T20:02:55.908Z"
+}

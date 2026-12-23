@@ -1,1 +1,231 @@
-{"date": "2026-12-24", "schemaVersion": 2, "tracks": [{"id": "d20261224-p2", "part": 2, "title": "A winter stargazing evening at a country park", "context": "가상의 컨트리 파크 레인저가 별 관측 행사의 장소 변경 이유, 손전등 사용 요령, 풀밭 세 구역의 특징, 날씨 대응을 안내합니다.", "source": "Wholly original IELTS-style fictional public briefing", "qualityReview": "한 화자의 연속 공공 안내. 객관식 2문항과 5지선다 매칭 3문항으로 결정적 이유, 실제 조언, 구역별 특징을 평가합니다. 지도 없이 구역을 말로 연결하며 middle/halfway, 장비 언급/대여 같은 경쟁 정보를 두었고 단일 정답·근거 순서·전체 문장별 번역을 검토했습니다.", "audio": "audio/d20261224-p2.mp3", "segments": [{"text": "Good evening, everyone, and welcome to Fenwick Country Park for the first stargazing evening of the winter. I'm Ruth, one of the rangers, and before we head out I'll explain tonight's plan. Some of you may have read that these evenings used to take place on the hill behind the visitor centre. We moved them down to the lakeside meadow this year. The hill does have a wider view, but the path up there became dangerous in frosty conditions, and that was what finally decided it. The meadow is also darker than you might think, because the trees block the lights from the main road.", "ko": "여러분, 안녕하세요. 이번 겨울 첫 별 관측의 밤을 맞아 펜윅 컨트리 파크에 오신 것을 환영합니다. 저는 레인저 중 한 명인 루스이고, 밖으로 나가기 전에 오늘 밤 계획을 설명해 드리겠습니다. 이 행사가 예전에는 방문자 센터 뒤 언덕에서 열렸다는 글을 읽으신 분도 있을 겁니다. 올해는 호숫가 풀밭으로 옮겼습니다. 언덕이 시야가 더 넓긴 하지만, 그곳으로 올라가는 길이 서리가 내리면 위험해졌고, 결국 그것이 결정적인 이유였습니다. 또 풀밭은 생각보다 어두운데, 나무들이 큰길의 불빛을 가려 주기 때문입니다.", "translationMode": "full", "audio": "audio/d20261224-p2-s1.mp3", "start": 0, "end": 35.41}, {"text": "A few practical points. If you've brought an ordinary torch, please switch it off once we leave the building. Your eyes need about twenty minutes to adjust to the dark, so even a quick flash of white light spoils things for the people around you. We have red covers at the desk that fit most torches, and they're free, so do pick one up. Phones are fine for checking the time, but please turn the screen brightness right down. Warm drinks will be served halfway through, so there's no need to carry a flask.", "ko": "몇 가지 실용적인 안내입니다. 일반 손전등을 가져오셨다면 건물을 나서는 즉시 꺼 주세요. 눈이 어둠에 적응하는 데 약 20분이 걸리기 때문에, 잠깐 흰 불빛을 비추기만 해도 주변 사람들의 관측을 망치게 됩니다. 안내 데스크에 대부분의 손전등에 맞는 빨간 덮개가 있고 무료이니 꼭 하나씩 가져가세요. 휴대전화로 시간을 확인하는 건 괜찮지만 화면 밝기는 최대한 낮춰 주세요. 중간에 따뜻한 음료를 드리니 보온병을 들고 오실 필요는 없습니다.", "translationMode": "full", "audio": "audio/d20261224-p2-s2.mp3", "start": 35.41, "end": 67.546}, {"text": "The meadow is divided into three areas, and you can move between them whenever you like. Near the gate, our volunteers have set up the large telescopes. Because each person gets a minute or so at the eyepiece, queues tend to form there, so it's worth going early. In the middle, there's a space with reclining chairs where you can simply lie back and look with the naked eye. That's where I'll be pointing out the main constellations with a laser. Further along, by the boathouse, you'll find the beginners' table, where you can learn to use binoculars, which show far more than most people expect.", "ko": "풀밭은 세 구역으로 나뉘어 있고, 원하실 때 언제든 구역을 옮겨 다니실 수 있습니다. 출입문 근처에는 자원봉사자들이 대형 망원경을 설치해 두었습니다. 한 사람당 접안렌즈를 1분 정도씩 보기 때문에 그곳에는 줄이 생기기 쉬우니 일찍 가 보시는 게 좋습니다. 가운데에는 젖혀지는 의자가 있는 공간이 있어서 편히 누워 맨눈으로 하늘을 보실 수 있습니다. 제가 레이저로 주요 별자리를 짚어 드릴 곳이 바로 거기입니다. 더 안쪽 보트 창고 옆에는 초보자 테이블이 있는데, 그곳에서 쌍안경 사용법을 배우실 수 있습니다. 쌍안경으로도 대부분의 사람들이 예상하는 것보다 훨씬 많은 것이 보입니다.", "translationMode": "full", "audio": "audio/d20261224-p2-s3.mp3", "start": 67.546, "end": 105.812}, {"text": "Finally, if clouds come in, we won't cancel straight away. We'll wait for forty-five minutes, and if the sky hasn't cleared by then, everyone will receive a voucher for a future evening rather than a refund. Let's collect those covers and head down.", "ko": "마지막으로, 구름이 몰려와도 바로 취소하지는 않습니다. 45분 동안 기다려 보고 그때까지 하늘이 개지 않으면 모든 분께 환불 대신 다음 관측의 밤에 쓸 수 있는 이용권을 드립니다. 덮개를 챙겨서 내려가 봅시다.", "translationMode": "full", "audio": "audio/d20261224-p2-s4.mp3", "start": 105.812, "end": 122.982}], "questions": [{"id": "d20261224-p2-q1", "segment": 0, "prompt": "Why were the stargazing evenings moved from the hill?", "options": ["A. The view from the hill was too limited.", "B. The route became unsafe in icy weather.", "C. Lights from the road made the sky too bright."], "answer": "B", "evidence": "the path up there became dangerous in frosty conditions", "why": "서리가 내리면 언덕길이 위험해진 것이 결정적 이유였습니다.", "pair": ["The route became unsafe in icy weather", "the path up there became dangerous in frosty conditions"], "trap": "언덕은 오히려 시야가 더 넓고, 큰길 불빛은 풀밭에서 나무가 가려 준다는 설명이지 이전 이유가 아닙니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261224-p2-q2", "segment": 1, "prompt": "What does the ranger advise people with ordinary torches to do?", "options": ["A. Use them only until they reach the meadow", "B. Leave them at the desk", "C. Fit a red cover that costs nothing"], "answer": "C", "evidence": "We have red covers at the desk that fit most torches, and they're free", "why": "데스크에서 무료 빨간 덮개를 받아 손전등에 끼우라고 권합니다.", "pair": ["a red cover that costs nothing", "red covers ... and they're free"], "trap": "건물을 나서는 즉시 끄라고 했으므로 풀밭까지 쓰는 것이 아니고, 데스크는 덮개를 받는 곳이지 손전등을 맡기는 곳이 아닙니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261224-p2-q3", "segment": 2, "prompt": "Which feature (A–E) matches this area: the large telescopes near the gate?", "options": ["A. Visitors may have to wait their turn.", "B. A guide identifies groups of stars.", "C. Equipment can be borrowed to take home.", "D. Visitors are taught a practical skill.", "E. Hot drinks are served there."], "answer": "A", "evidence": "queues tend to form there", "why": "한 사람씩 접안렌즈를 보므로 줄이 생기기 쉽습니다.", "pair": ["may have to wait their turn", "queues tend to form there"], "trap": "망원경은 자원봉사자가 설치했지만 빌려 가는 장비(C)라는 말은 없습니다.", "type": "matching", "format": "matching", "tag": "매칭 · Choose the correct letter, A–E"}, {"id": "d20261224-p2-q4", "segment": 2, "prompt": "Which feature (A–E) matches this area: the reclining chairs in the middle?", "options": ["A. Visitors may have to wait their turn.", "B. A guide identifies groups of stars.", "C. Equipment can be borrowed to take home.", "D. Visitors are taught a practical skill.", "E. Hot drinks are served there."], "answer": "B", "evidence": "That's where I'll be pointing out the main constellations with a laser.", "why": "가운데 구역에서 레인저가 레이저로 주요 별자리를 짚어 줍니다.", "pair": ["A guide identifies groups of stars", "I'll be pointing out the main constellations"], "trap": "따뜻한 음료(E)는 ‘중간에(halfway through)’ 제공된다는 시간 표현이지 가운데 구역이라는 장소가 아닙니다.", "type": "matching", "format": "matching", "tag": "매칭 · Choose the correct letter, A–E"}, {"id": "d20261224-p2-q5", "segment": 2, "prompt": "Which feature (A–E) matches this area: the beginners' table by the boathouse?", "options": ["A. Visitors may have to wait their turn.", "B. A guide identifies groups of stars.", "C. Equipment can be borrowed to take home.", "D. Visitors are taught a practical skill.", "E. Hot drinks are served there."], "answer": "D", "evidence": "where you can learn to use binoculars", "why": "초보자 테이블에서는 쌍안경 사용법을 배웁니다.", "pair": ["are taught a practical skill", "learn to use binoculars"], "trap": "쌍안경이라는 장비가 나오지만 집에 빌려 간다는(C) 내용은 없고 사용법을 배우는 곳입니다.", "type": "matching", "format": "matching", "tag": "매칭 · Choose the correct letter, A–E"}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "단일 화자의 행사 안내(레인저 브리핑). 장소 이전의 결정적 이유와 넓은 시야·도로 불빛 정보의 구별, 손전등 금지·권고 구별, 세 구역의 특징 매칭(줄 서기·별자리 안내·쌍안경 사용법)을 평가합니다. 객관식 2개·매칭 3개입니다.", "items": [{"qid": "d20261224-p2-q1", "skill": "장소 변경의 여러 정보 중 결정적 이유 식별", "paraphrase": "문항의 ‘The route became unsafe in icy weather’는 대본의 ‘the path up there became dangerous in frosty conditions’에 대응합니다(route=path, unsafe=dangerous, icy=frosty).", "distractor": "언덕은 시야가 더 넓다고 했으므로 A는 반대이고, 도로 불빛은 풀밭의 장점 설명이므로 C도 이유가 아닙니다.", "distractorEvidence": "The hill does have a wider view"}, {"qid": "d20261224-p2-q2", "skill": "금지 사항과 권고 사항을 구별해 실제 조언 선택", "paraphrase": "문항의 ‘a red cover that costs nothing’은 대본의 ‘red covers ... and they're free’에 대응합니다.", "distractor": "건물을 나서면 바로 끄라고 했으므로 풀밭까지 사용한다는 A는 틀립니다. 데스크는 덮개를 나눠 주는 곳입니다.", "distractorEvidence": "please switch it off once we leave the building"}, {"qid": "d20261224-p2-q3", "skill": "구역별 설명에서 결과(줄 서기)를 특징과 연결", "paraphrase": "선택지의 ‘may have to wait their turn’은 대본의 ‘queues tend to form there’에 대응합니다.", "distractor": "", "distractorEvidence": ""}, {"qid": "d20261224-p2-q4", "skill": "장소 표현 middle과 시간 표현 halfway through를 구별", "paraphrase": "선택지의 ‘A guide identifies groups of stars’는 대본의 ‘I'll be pointing out the main constellations’에 대응합니다(groups of stars=constellations).", "distractor": "음료는 행사 중간(halfway through)에 제공된다는 시간 정보로, 가운데 구역과 혼동을 유도합니다.", "distractorEvidence": "Warm drinks will be served halfway through"}, {"qid": "d20261224-p2-q5", "skill": "장비 언급과 활동(사용법 학습)을 구별해 매칭", "paraphrase": "선택지의 ‘are taught a practical skill’은 대본의 ‘learn to use binoculars’를 일반화한 표현입니다.", "distractor": "쌍안경이 언급되어 장비 대여(C)를 고르기 쉽지만 대여 이야기는 없고 사용법을 배우는 곳입니다.", "distractorEvidence": "the beginners' table, where you can learn to use binoculars"}]}, "duration": 122.98, "audioGeneration": {"engine": "Piper local neural TTS", "externalScriptTransfer": false, "voices": ["en_GB-alba-medium", "en_GB-alan-medium"], "lengthScale": 1.23}}], "fingerprint": "357d36b6fb002674398538555249acb5f96de2e282323615a66eb97124b3cf32", "publishedAt": "2026-12-21T23:57:15.285Z"}
+{
+  "date": "2026-12-24",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261224-p2",
+      "part": 2,
+      "title": "A winter stargazing evening at a country park",
+      "context": "가상의 컨트리 파크 레인저가 별 관측 행사의 장소 변경 이유, 손전등 사용 요령, 풀밭 세 구역의 특징, 날씨 대응을 안내합니다.",
+      "source": "Wholly original IELTS-style fictional public briefing",
+      "qualityReview": "한 화자의 연속 공공 안내. 객관식 2문항과 5지선다 매칭 3문항으로 결정적 이유, 실제 조언, 구역별 특징을 평가합니다. 지도 없이 구역을 말로 연결하며 middle/halfway, 장비 언급/대여 같은 경쟁 정보를 두었고 단일 정답·근거 순서·전체 문장별 번역을 검토했습니다.",
+      "audio": "audio/d20261224-p2-v2.mp3",
+      "segments": [
+        {
+          "text": "Good evening, everyone, and welcome to Fenwick Country Park for the first stargazing evening of the winter. I'm Ruth, one of the rangers, and before we head out I'll explain tonight's plan. Some of you may have read that these evenings used to take place on the hill behind the visitor centre. We moved them down to the lakeside meadow this year. The hill does have a wider view, but the path up there became dangerous in frosty conditions, and that was what finally decided it. The meadow is also darker than you might think, because the trees block the lights from the main road.",
+          "ko": "여러분, 안녕하세요. 이번 겨울 첫 별 관측의 밤을 맞아 펜윅 컨트리 파크에 오신 것을 환영합니다. 저는 레인저 중 한 명인 루스이고, 밖으로 나가기 전에 오늘 밤 계획을 설명해 드리겠습니다. 이 행사가 예전에는 방문자 센터 뒤 언덕에서 열렸다는 글을 읽으신 분도 있을 겁니다. 올해는 호숫가 풀밭으로 옮겼습니다. 언덕이 시야가 더 넓긴 하지만, 그곳으로 올라가는 길이 서리가 내리면 위험해졌고, 결국 그것이 결정적인 이유였습니다. 또 풀밭은 생각보다 어두운데, 나무들이 큰길의 불빛을 가려 주기 때문입니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261224-p2-v2-s1.mp3",
+          "start": 0,
+          "end": 38.106
+        },
+        {
+          "text": "A few practical points. If you've brought an ordinary torch, please switch it off once we leave the building. Your eyes need about twenty minutes to adjust to the dark, so even a quick flash of white light spoils things for the people around you. We have red covers at the desk that fit most torches, and they're free, so do pick one up. Phones are fine for checking the time, but please turn the screen brightness right down. Warm drinks will be served halfway through, so there's no need to carry a flask.",
+          "ko": "몇 가지 실용적인 안내입니다. 일반 손전등을 가져오셨다면 건물을 나서는 즉시 꺼 주세요. 눈이 어둠에 적응하는 데 약 20분이 걸리기 때문에, 잠깐 흰 불빛을 비추기만 해도 주변 사람들의 관측을 망치게 됩니다. 안내 데스크에 대부분의 손전등에 맞는 빨간 덮개가 있고 무료이니 꼭 하나씩 가져가세요. 휴대전화로 시간을 확인하는 건 괜찮지만 화면 밝기는 최대한 낮춰 주세요. 중간에 따뜻한 음료를 드리니 보온병을 들고 오실 필요는 없습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261224-p2-v2-s2.mp3",
+          "start": 38.106,
+          "end": 71.189
+        },
+        {
+          "text": "The meadow is divided into three areas, and you can move between them whenever you like. Near the gate, our volunteers have set up the large telescopes. Because each person gets a minute or so at the eyepiece, queues tend to form there, so it's worth going early. In the middle, there's a space with reclining chairs where you can simply lie back and look with the naked eye. That's where I'll be pointing out the main constellations with a laser. Further along, by the boathouse, you'll find the beginners' table, where you can learn to use binoculars, which show far more than most people expect.",
+          "ko": "풀밭은 세 구역으로 나뉘어 있고, 원하실 때 언제든 구역을 옮겨 다니실 수 있습니다. 출입문 근처에는 자원봉사자들이 대형 망원경을 설치해 두었습니다. 한 사람당 접안렌즈를 1분 정도씩 보기 때문에 그곳에는 줄이 생기기 쉬우니 일찍 가 보시는 게 좋습니다. 가운데에는 젖혀지는 의자가 있는 공간이 있어서 편히 누워 맨눈으로 하늘을 보실 수 있습니다. 제가 레이저로 주요 별자리를 짚어 드릴 곳이 바로 거기입니다. 더 안쪽 보트 창고 옆에는 초보자 테이블이 있는데, 그곳에서 쌍안경 사용법을 배우실 수 있습니다. 쌍안경으로도 대부분의 사람들이 예상하는 것보다 훨씬 많은 것이 보입니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261224-p2-v2-s3.mp3",
+          "start": 71.189,
+          "end": 112.151
+        },
+        {
+          "text": "Finally, if clouds come in, we won't cancel straight away. We'll wait for forty-five minutes, and if the sky hasn't cleared by then, everyone will receive a voucher for a future evening rather than a refund. Let's collect those covers and head down.",
+          "ko": "마지막으로, 구름이 몰려와도 바로 취소하지는 않습니다. 45분 동안 기다려 보고 그때까지 하늘이 개지 않으면 모든 분께 환불 대신 다음 관측의 밤에 쓸 수 있는 이용권을 드립니다. 덮개를 챙겨서 내려가 봅시다.",
+          "translationMode": "full",
+          "audio": "audio/d20261224-p2-v2-s4.mp3",
+          "start": 112.151,
+          "end": 130.788
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261224-p2-q1",
+          "segment": 0,
+          "prompt": "Why were the stargazing evenings moved from the hill?",
+          "options": [
+            "A. The view from the hill was too limited.",
+            "B. The route became unsafe in icy weather.",
+            "C. Lights from the road made the sky too bright."
+          ],
+          "answer": "B",
+          "evidence": "the path up there became dangerous in frosty conditions",
+          "why": "서리가 내리면 언덕길이 위험해진 것이 결정적 이유였습니다.",
+          "pair": [
+            "The route became unsafe in icy weather",
+            "the path up there became dangerous in frosty conditions"
+          ],
+          "trap": "언덕은 오히려 시야가 더 넓고, 큰길 불빛은 풀밭에서 나무가 가려 준다는 설명이지 이전 이유가 아닙니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261224-p2-q2",
+          "segment": 1,
+          "prompt": "What does the ranger advise people with ordinary torches to do?",
+          "options": [
+            "A. Use them only until they reach the meadow",
+            "B. Leave them at the desk",
+            "C. Fit a red cover that costs nothing"
+          ],
+          "answer": "C",
+          "evidence": "We have red covers at the desk that fit most torches, and they're free",
+          "why": "데스크에서 무료 빨간 덮개를 받아 손전등에 끼우라고 권합니다.",
+          "pair": [
+            "a red cover that costs nothing",
+            "red covers ... and they're free"
+          ],
+          "trap": "건물을 나서는 즉시 끄라고 했으므로 풀밭까지 쓰는 것이 아니고, 데스크는 덮개를 받는 곳이지 손전등을 맡기는 곳이 아닙니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261224-p2-q3",
+          "segment": 2,
+          "prompt": "Which feature (A–E) matches this area: the large telescopes near the gate?",
+          "options": [
+            "A. Visitors may have to wait their turn.",
+            "B. A guide identifies groups of stars.",
+            "C. Equipment can be borrowed to take home.",
+            "D. Visitors are taught a practical skill.",
+            "E. Hot drinks are served there."
+          ],
+          "answer": "A",
+          "evidence": "queues tend to form there",
+          "why": "한 사람씩 접안렌즈를 보므로 줄이 생기기 쉽습니다.",
+          "pair": [
+            "may have to wait their turn",
+            "queues tend to form there"
+          ],
+          "trap": "망원경은 자원봉사자가 설치했지만 빌려 가는 장비(C)라는 말은 없습니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose the correct letter, A–E"
+        },
+        {
+          "id": "d20261224-p2-q4",
+          "segment": 2,
+          "prompt": "Which feature (A–E) matches this area: the reclining chairs in the middle?",
+          "options": [
+            "A. Visitors may have to wait their turn.",
+            "B. A guide identifies groups of stars.",
+            "C. Equipment can be borrowed to take home.",
+            "D. Visitors are taught a practical skill.",
+            "E. Hot drinks are served there."
+          ],
+          "answer": "B",
+          "evidence": "That's where I'll be pointing out the main constellations with a laser.",
+          "why": "가운데 구역에서 레인저가 레이저로 주요 별자리를 짚어 줍니다.",
+          "pair": [
+            "A guide identifies groups of stars",
+            "I'll be pointing out the main constellations"
+          ],
+          "trap": "따뜻한 음료(E)는 ‘중간에(halfway through)’ 제공된다는 시간 표현이지 가운데 구역이라는 장소가 아닙니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose the correct letter, A–E"
+        },
+        {
+          "id": "d20261224-p2-q5",
+          "segment": 2,
+          "prompt": "Which feature (A–E) matches this area: the beginners' table by the boathouse?",
+          "options": [
+            "A. Visitors may have to wait their turn.",
+            "B. A guide identifies groups of stars.",
+            "C. Equipment can be borrowed to take home.",
+            "D. Visitors are taught a practical skill.",
+            "E. Hot drinks are served there."
+          ],
+          "answer": "D",
+          "evidence": "where you can learn to use binoculars",
+          "why": "초보자 테이블에서는 쌍안경 사용법을 배웁니다.",
+          "pair": [
+            "are taught a practical skill",
+            "learn to use binoculars"
+          ],
+          "trap": "쌍안경이라는 장비가 나오지만 집에 빌려 간다는(C) 내용은 없고 사용법을 배우는 곳입니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose the correct letter, A–E"
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "단일 화자의 행사 안내(레인저 브리핑). 장소 이전의 결정적 이유와 넓은 시야·도로 불빛 정보의 구별, 손전등 금지·권고 구별, 세 구역의 특징 매칭(줄 서기·별자리 안내·쌍안경 사용법)을 평가합니다. 객관식 2개·매칭 3개입니다.",
+        "items": [
+          {
+            "qid": "d20261224-p2-q1",
+            "skill": "장소 변경의 여러 정보 중 결정적 이유 식별",
+            "paraphrase": "문항의 ‘The route became unsafe in icy weather’는 대본의 ‘the path up there became dangerous in frosty conditions’에 대응합니다(route=path, unsafe=dangerous, icy=frosty).",
+            "distractor": "언덕은 시야가 더 넓다고 했으므로 A는 반대이고, 도로 불빛은 풀밭의 장점 설명이므로 C도 이유가 아닙니다.",
+            "distractorEvidence": "The hill does have a wider view"
+          },
+          {
+            "qid": "d20261224-p2-q2",
+            "skill": "금지 사항과 권고 사항을 구별해 실제 조언 선택",
+            "paraphrase": "문항의 ‘a red cover that costs nothing’은 대본의 ‘red covers ... and they're free’에 대응합니다.",
+            "distractor": "건물을 나서면 바로 끄라고 했으므로 풀밭까지 사용한다는 A는 틀립니다. 데스크는 덮개를 나눠 주는 곳입니다.",
+            "distractorEvidence": "please switch it off once we leave the building"
+          },
+          {
+            "qid": "d20261224-p2-q3",
+            "skill": "구역별 설명에서 결과(줄 서기)를 특징과 연결",
+            "paraphrase": "선택지의 ‘may have to wait their turn’은 대본의 ‘queues tend to form there’에 대응합니다.",
+            "distractor": "",
+            "distractorEvidence": ""
+          },
+          {
+            "qid": "d20261224-p2-q4",
+            "skill": "장소 표현 middle과 시간 표현 halfway through를 구별",
+            "paraphrase": "선택지의 ‘A guide identifies groups of stars’는 대본의 ‘I'll be pointing out the main constellations’에 대응합니다(groups of stars=constellations).",
+            "distractor": "음료는 행사 중간(halfway through)에 제공된다는 시간 정보로, 가운데 구역과 혼동을 유도합니다.",
+            "distractorEvidence": "Warm drinks will be served halfway through"
+          },
+          {
+            "qid": "d20261224-p2-q5",
+            "skill": "장비 언급과 활동(사용법 학습)을 구별해 매칭",
+            "paraphrase": "선택지의 ‘are taught a practical skill’은 대본의 ‘learn to use binoculars’를 일반화한 표현입니다.",
+            "distractor": "쌍안경이 언급되어 장비 대여(C)를 고르기 쉽지만 대여 이야기는 없고 사용법을 배우는 곳입니다.",
+            "distractorEvidence": "the beginners' table, where you can learn to use binoculars"
+          }
+        ]
+      },
+      "duration": 130.79,
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "jenny"
+        ],
+        "lengthScale": {
+          "A": 1.31
+        }
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "jenny"
+        }
+      }
+    }
+  ],
+  "fingerprint": "357d36b6fb002674398538555249acb5f96de2e282323615a66eb97124b3cf32",
+  "publishedAt": "2026-12-21T23:57:15.285Z"
+}

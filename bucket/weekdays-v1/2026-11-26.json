@@ -1,1 +1,225 @@
-{"date": "2026-11-26", "schemaVersion": 2, "tracks": [{"id": "d20261126-p2", "part": 2, "title": "Your visit to a community apple pressing day", "context": "가상의 지역 사과 착즙 행사 진행자가 도착·선별·안전·보관·취소 절차를 안내합니다.", "source": "Wholly original IELTS-style fictional community event briefing", "qualityReview": "단일 화자의 공공 행사 안내. 5개 객관식 문항의 유일 정답·경쟁 선택지·근거 순서·문장별 전체 번역을 검토했습니다. 지도 문항 없이 방문 절차와 조건을 평가합니다.", "audio": "audio/d20261126-p2.mp3", "duration": 127.19, "segments": [{"text": "Welcome to our community apple pressing day. Before we start, let me explain how your visit will work. Each household has an arrival slot, but that isn't a promise that your apples will enter the press immediately. The slots spread out vehicle arrivals so that the narrow entrance doesn't become blocked. They aren't used to separate different apple varieties. If you've come on foot, please still check in at reception, where we'll weigh your fruit and give you a numbered label. Keep that label until you collect your juice.", "ko": "지역 공동체 사과 착즙 행사에 오신 것을 환영합니다. 시작하기 전에 방문 절차를 설명하겠습니다. 가구마다 도착 시간대가 정해져 있지만, 그 시간에 사과가 즉시 착즙기에 들어간다는 보장은 아닙니다. 시간대를 나눈 것은 차량 도착을 분산해 좁은 입구가 막히지 않게 하려는 것입니다. 사과 품종을 구분하는 데 쓰는 것은 아닙니다. 걸어서 오셨어도 접수처에서 등록해 주세요. 그곳에서 과일 무게를 재고 번호표를 드립니다. 주스를 받아 갈 때까지 번호표를 보관하세요.", "translationMode": "full", "audio": "audio/d20261126-p2-s1.mp3", "start": 0, "end": 33.316}, {"text": "At the sorting table, remove any apples with mould. A small bruise doesn't make an apple unsuitable; we can cut that part away. Size doesn't matter either, so please don't spend time dividing your fruit into large and small piles. Wash everything in the tubs provided, even if you've washed it at home. That lets our team check the fruit before it reaches the machinery. If you have more apples than you can carry, leave them in your vehicle and borrow a trolley from reception.", "ko": "선별대에서는 곰팡이가 핀 사과를 골라내세요. 약간 멍든 사과는 사용할 수 없는 것이 아닙니다. 그 부분을 잘라내면 됩니다. 크기도 상관없으므로, 과일을 큰 것과 작은 것으로 나누는 데 시간을 쓰지 마세요. 집에서 씻어 왔더라도 준비된 통에서 전부 씻어 주세요. 그러면 기계에 들어가기 전에 저희 팀이 과일을 확인할 수 있습니다. 들고 올 수 있는 양보다 사과가 많다면 차량에 두고 접수처에서 운반용 수레를 빌리세요.", "translationMode": "full", "audio": "audio/d20261126-p2-s2.mp3", "start": 33.316, "end": 63.992}, {"text": "You're welcome to watch the crushing stage from behind the yellow line. Children often want to turn the handle, but visitors must leave all machinery to trained staff. This applies to adults too, including anyone who has used a similar press before. Our staff can explain the process while they work, so there is no separate talk to book. Once your juice is ready, we'll pour it into the clean containers you've brought. It hasn't been heat treated, so refrigerate it straight away and drink it within two days. Freezing is an option if you want to keep it longer; simply leaving it in a cool cupboard isn't sufficient.", "ko": "노란 선 뒤에서 분쇄 과정을 보셔도 됩니다. 아이들이 손잡이를 돌리고 싶어 하는 경우가 많지만, 방문객은 모든 기계 조작을 교육받은 직원에게 맡겨야 합니다. 비슷한 착즙기를 사용해 본 분을 포함해 어른에게도 적용됩니다. 직원이 작업하며 과정을 설명할 수 있으므로 별도로 예약할 설명회는 없습니다. 주스가 준비되면 가져오신 깨끗한 용기에 담아 드립니다. 열처리를 하지 않았으므로 즉시 냉장 보관하고 이틀 안에 마시세요. 더 오래 보관하고 싶다면 냉동할 수 있습니다. 단순히 서늘한 찬장에 두는 것만으로는 충분하지 않습니다.", "translationMode": "full", "audio": "audio/d20261126-p2-s3.mp3", "start": 63.992, "end": 103.116}, {"text": "Finally, we're outdoors under a canopy. Light rain won't stop the event. If strong winds force us to cancel, we'll email you before you set off. Your payment will become a voucher for another pressing day. We won't automatically move your booking to a new date, because you may no longer have suitable fruit. You can choose when to use the voucher yourself.", "ko": "마지막으로 행사는 야외 천막 아래에서 진행합니다. 가벼운 비가 와도 중단하지 않습니다. 강풍 때문에 취소해야 한다면 출발하시기 전에 이메일을 보내 드립니다. 지불하신 금액은 다른 착즙 행사에서 사용할 수 있는 이용권으로 전환됩니다. 적합한 과일이 더는 없을 수도 있으므로 예약을 새 날짜로 자동 변경하지는 않습니다. 이용권을 언제 쓸지는 직접 선택하실 수 있습니다.", "translationMode": "full", "audio": "audio/d20261126-p2-s4.mp3", "start": 103.116, "end": 127.192}], "questions": [{"id": "d20261126-p2-q1", "segment": 0, "prompt": "Why are households given different arrival slots?", "options": ["A. To guarantee immediate use of the press", "B. To prevent congestion at the entrance", "C. To keep apple varieties apart"], "answer": "B", "evidence": "The slots spread out vehicle arrivals so that the narrow entrance doesn't become blocked.", "why": "도착 시간대를 나누는 목적은 좁은 입구의 차량 혼잡 방지입니다. 즉시 착즙을 보장하거나 품종을 구분하기 위한 것은 아닙니다.", "pair": ["prevent congestion", "the narrow entrance doesn't become blocked"], "trap": "도착 시간은 즉시 착즙을 보장하지 않으며 품종 구분에도 사용하지 않습니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261126-p2-q2", "segment": 1, "prompt": "Which apples should visitors take out at the sorting table?", "options": ["A. Those with small bruises", "B. Those which are particularly small", "C. Those showing signs of mould"], "answer": "C", "evidence": "At the sorting table, remove any apples with mould.", "why": "곰팡이가 핀 사과를 제거합니다. 약간 멍든 부분은 잘라낼 수 있고 크기는 상관없습니다.", "pair": ["take out", "remove"], "trap": "멍과 작은 크기는 버릴 사유가 아닙니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261126-p2-q3", "segment": 2, "prompt": "Who is allowed to operate the machinery?", "options": ["A. Only staff who have been trained", "B. Any adult with experience of a similar press", "C. Children supervised by an adult"], "answer": "A", "evidence": "visitors must leave all machinery to trained staff.", "why": "기계는 교육받은 직원만 조작하며, 경험 있는 어른을 포함한 방문객은 조작할 수 없습니다.", "pair": ["operate the machinery", "leave all machinery to trained staff"], "trap": "아이의 손잡이 조작은 허용되지 않으며 유사 장비 경험이 있는 어른도 직원에게 맡겨야 합니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261126-p2-q4", "segment": 2, "prompt": "What must visitors do if they intend to drink the juice the next day?", "options": ["A. Heat it before taking it home", "B. Store it immediately in a refrigerator", "C. Put it in a cool cupboard"], "answer": "B", "evidence": "refrigerate it straight away and drink it within two days.", "why": "다음 날 마실 경우에도 즉시 냉장해야 합니다. 열처리나 찬장 보관을 지시하지 않습니다.", "pair": ["Store it immediately in a refrigerator", "refrigerate it straight away"], "trap": "냉동은 더 오래 보관할 때의 선택지이며 서늘한 찬장만으로는 충분하지 않습니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261126-p2-q5", "segment": 3, "prompt": "If strong winds cause cancellation, what happens to the payment?", "options": ["A. It is automatically refunded", "B. It pays for a booking on a fixed replacement date", "C. It can be used for a future event of the visitor's choice"], "answer": "C", "evidence": "Your payment will become a voucher for another pressing day.", "why": "금액은 다음 행사 이용권으로 전환되고 사용 날짜는 방문객이 직접 선택합니다. 환불이나 대체일 자동 예약은 아닙니다.", "pair": ["a future event of the visitor's choice", "You can choose when to use the voucher yourself"], "trap": "새 날짜로 자동 예약하지 않는다고 명시하며 금액은 환불 대신 이용권으로 전환합니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "공공 행사 진행자의 연속 안내. 도착 시간대의 목적, 허용되는 과일 상태, 안전 조작 자격, 보관 조건, 취소 후 이용권 선택을 경쟁 정보와 구별하는 객관식 5문항입니다.", "items": [{"qid": "d20261126-p2-q1", "skill": "방문 시간 배정의 실제 목적과 부수적 추측 구별", "paraphrase": "문항의 prevent congestion는 대본의 the narrow entrance doesn't become blocked와 같은 의미입니다. 도착 시간대를 나누는 목적은 좁은 입구의 차량 혼잡 방지입니다. 즉시 착즙을 보장하거나 품종을 구분하기 위한 것은 아닙니다.", "distractor": "도착 시간은 즉시 착즙을 보장하지 않으며 품종 구분에도 사용하지 않습니다.", "distractorEvidence": "that isn't a promise that your apples will enter the press immediately"}, {"qid": "d20261126-p2-q2", "skill": "과일 선별 기준에서 제외 대상과 허용 조건 구별", "paraphrase": "문항의 take out는 대본의 remove와 같은 의미입니다. 곰팡이가 핀 사과를 제거합니다. 약간 멍든 부분은 잘라낼 수 있고 크기는 상관없습니다.", "distractor": "멍과 작은 크기는 버릴 사유가 아닙니다.", "distractorEvidence": "A small bruise doesn't make an apple unsuitable"}, {"qid": "d20261126-p2-q3", "skill": "안전 규칙의 적용 범위와 자격 예외 여부 파악", "paraphrase": "문항의 operate the machinery는 대본의 leave all machinery to trained staff와 같은 의미입니다. 기계는 교육받은 직원만 조작하며, 경험 있는 어른을 포함한 방문객은 조작할 수 없습니다.", "distractor": "아이의 손잡이 조작은 허용되지 않으며 유사 장비 경험이 있는 어른도 직원에게 맡겨야 합니다.", "distractorEvidence": "This applies to adults too, including anyone who has used a similar press before."}, {"qid": "d20261126-p2-q4", "skill": "보관 기간 조건에 맞는 필수 행동 식별", "paraphrase": "문항의 Store it immediately in a refrigerator는 대본의 refrigerate it straight away와 같은 의미입니다. 다음 날 마실 경우에도 즉시 냉장해야 합니다. 열처리나 찬장 보관을 지시하지 않습니다.", "distractor": "냉동은 더 오래 보관할 때의 선택지이며 서늘한 찬장만으로는 충분하지 않습니다.", "distractorEvidence": "simply leaving it in a cool cupboard isn't sufficient."}, {"qid": "d20261126-p2-q5", "skill": "취소 시 결제금 처리 방식과 날짜 선택권 구별", "paraphrase": "문항의 a future event of the visitor's choice는 대본의 You can choose when to use the voucher yourself와 같은 의미입니다. 금액은 다음 행사 이용권으로 전환되고 사용 날짜는 방문객이 직접 선택합니다. 환불이나 대체일 자동 예약은 아닙니다.", "distractor": "새 날짜로 자동 예약하지 않는다고 명시하며 금액은 환불 대신 이용권으로 전환합니다.", "distractorEvidence": "We won't automatically move your booking to a new date"}]}}], "fingerprint": "e2659faee5ce8271982df418c520aa15ab3d6cd3b9674a47724083806eb72563", "publishedAt": "2026-11-23T20:03:00.524Z"}
+{
+  "date": "2026-11-26",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261126-p2",
+      "part": 2,
+      "title": "Your visit to a community apple pressing day",
+      "context": "가상의 지역 사과 착즙 행사 진행자가 도착·선별·안전·보관·취소 절차를 안내합니다.",
+      "source": "Wholly original IELTS-style fictional community event briefing",
+      "qualityReview": "단일 화자의 공공 행사 안내. 5개 객관식 문항의 유일 정답·경쟁 선택지·근거 순서·문장별 전체 번역을 검토했습니다. 지도 문항 없이 방문 절차와 조건을 평가합니다.",
+      "audio": "audio/d20261126-p2-v2.mp3",
+      "duration": 125.19,
+      "segments": [
+        {
+          "text": "Welcome to our community apple pressing day. Before we start, let me explain how your visit will work. Each household has an arrival slot, but that isn't a promise that your apples will enter the press immediately. The slots spread out vehicle arrivals so that the narrow entrance doesn't become blocked. They aren't used to separate different apple varieties. If you've come on foot, please still check in at reception, where we'll weigh your fruit and give you a numbered label. Keep that label until you collect your juice.",
+          "ko": "지역 공동체 사과 착즙 행사에 오신 것을 환영합니다. 시작하기 전에 방문 절차를 설명하겠습니다. 가구마다 도착 시간대가 정해져 있지만, 그 시간에 사과가 즉시 착즙기에 들어간다는 보장은 아닙니다. 시간대를 나눈 것은 차량 도착을 분산해 좁은 입구가 막히지 않게 하려는 것입니다. 사과 품종을 구분하는 데 쓰는 것은 아닙니다. 걸어서 오셨어도 접수처에서 등록해 주세요. 그곳에서 과일 무게를 재고 번호표를 드립니다. 주스를 받아 갈 때까지 번호표를 보관하세요.",
+          "translationMode": "full",
+          "audio": "audio/d20261126-p2-v2-s1.mp3",
+          "start": 0,
+          "end": 32.254
+        },
+        {
+          "text": "At the sorting table, remove any apples with mould. A small bruise doesn't make an apple unsuitable; we can cut that part away. Size doesn't matter either, so please don't spend time dividing your fruit into large and small piles. Wash everything in the tubs provided, even if you've washed it at home. That lets our team check the fruit before it reaches the machinery. If you have more apples than you can carry, leave them in your vehicle and borrow a trolley from reception.",
+          "ko": "선별대에서는 곰팡이가 핀 사과를 골라내세요. 약간 멍든 사과는 사용할 수 없는 것이 아닙니다. 그 부분을 잘라내면 됩니다. 크기도 상관없으므로, 과일을 큰 것과 작은 것으로 나누는 데 시간을 쓰지 마세요. 집에서 씻어 왔더라도 준비된 통에서 전부 씻어 주세요. 그러면 기계에 들어가기 전에 저희 팀이 과일을 확인할 수 있습니다. 들고 올 수 있는 양보다 사과가 많다면 차량에 두고 접수처에서 운반용 수레를 빌리세요.",
+          "translationMode": "full",
+          "audio": "audio/d20261126-p2-v2-s2.mp3",
+          "start": 32.254,
+          "end": 62.871
+        },
+        {
+          "text": "You're welcome to watch the crushing stage from behind the yellow line. Children often want to turn the handle, but visitors must leave all machinery to trained staff. This applies to adults too, including anyone who has used a similar press before. Our staff can explain the process while they work, so there is no separate talk to book. Once your juice is ready, we'll pour it into the clean containers you've brought. It hasn't been heat treated, so refrigerate it straight away and drink it within two days. Freezing is an option if you want to keep it longer; simply leaving it in a cool cupboard isn't sufficient.",
+          "ko": "노란 선 뒤에서 분쇄 과정을 보셔도 됩니다. 아이들이 손잡이를 돌리고 싶어 하는 경우가 많지만, 방문객은 모든 기계 조작을 교육받은 직원에게 맡겨야 합니다. 비슷한 착즙기를 사용해 본 분을 포함해 어른에게도 적용됩니다. 직원이 작업하며 과정을 설명할 수 있으므로 별도로 예약할 설명회는 없습니다. 주스가 준비되면 가져오신 깨끗한 용기에 담아 드립니다. 열처리를 하지 않았으므로 즉시 냉장 보관하고 이틀 안에 마시세요. 더 오래 보관하고 싶다면 냉동할 수 있습니다. 단순히 서늘한 찬장에 두는 것만으로는 충분하지 않습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261126-p2-v2-s3.mp3",
+          "start": 62.871,
+          "end": 101.985
+        },
+        {
+          "text": "Finally, we're outdoors under a canopy. Light rain won't stop the event. If strong winds force us to cancel, we'll email you before you set off. Your payment will become a voucher for another pressing day. We won't automatically move your booking to a new date, because you may no longer have suitable fruit. You can choose when to use the voucher yourself.",
+          "ko": "마지막으로 행사는 야외 천막 아래에서 진행합니다. 가벼운 비가 와도 중단하지 않습니다. 강풍 때문에 취소해야 한다면 출발하시기 전에 이메일을 보내 드립니다. 지불하신 금액은 다른 착즙 행사에서 사용할 수 있는 이용권으로 전환됩니다. 적합한 과일이 더는 없을 수도 있으므로 예약을 새 날짜로 자동 변경하지는 않습니다. 이용권을 언제 쓸지는 직접 선택하실 수 있습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261126-p2-v2-s4.mp3",
+          "start": 101.985,
+          "end": 125.186
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261126-p2-q1",
+          "segment": 0,
+          "prompt": "Why are households given different arrival slots?",
+          "options": [
+            "A. To guarantee immediate use of the press",
+            "B. To prevent congestion at the entrance",
+            "C. To keep apple varieties apart"
+          ],
+          "answer": "B",
+          "evidence": "The slots spread out vehicle arrivals so that the narrow entrance doesn't become blocked.",
+          "why": "도착 시간대를 나누는 목적은 좁은 입구의 차량 혼잡 방지입니다. 즉시 착즙을 보장하거나 품종을 구분하기 위한 것은 아닙니다.",
+          "pair": [
+            "prevent congestion",
+            "the narrow entrance doesn't become blocked"
+          ],
+          "trap": "도착 시간은 즉시 착즙을 보장하지 않으며 품종 구분에도 사용하지 않습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261126-p2-q2",
+          "segment": 1,
+          "prompt": "Which apples should visitors take out at the sorting table?",
+          "options": [
+            "A. Those with small bruises",
+            "B. Those which are particularly small",
+            "C. Those showing signs of mould"
+          ],
+          "answer": "C",
+          "evidence": "At the sorting table, remove any apples with mould.",
+          "why": "곰팡이가 핀 사과를 제거합니다. 약간 멍든 부분은 잘라낼 수 있고 크기는 상관없습니다.",
+          "pair": [
+            "take out",
+            "remove"
+          ],
+          "trap": "멍과 작은 크기는 버릴 사유가 아닙니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261126-p2-q3",
+          "segment": 2,
+          "prompt": "Who is allowed to operate the machinery?",
+          "options": [
+            "A. Only staff who have been trained",
+            "B. Any adult with experience of a similar press",
+            "C. Children supervised by an adult"
+          ],
+          "answer": "A",
+          "evidence": "visitors must leave all machinery to trained staff.",
+          "why": "기계는 교육받은 직원만 조작하며, 경험 있는 어른을 포함한 방문객은 조작할 수 없습니다.",
+          "pair": [
+            "operate the machinery",
+            "leave all machinery to trained staff"
+          ],
+          "trap": "아이의 손잡이 조작은 허용되지 않으며 유사 장비 경험이 있는 어른도 직원에게 맡겨야 합니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261126-p2-q4",
+          "segment": 2,
+          "prompt": "What must visitors do if they intend to drink the juice the next day?",
+          "options": [
+            "A. Heat it before taking it home",
+            "B. Store it immediately in a refrigerator",
+            "C. Put it in a cool cupboard"
+          ],
+          "answer": "B",
+          "evidence": "refrigerate it straight away and drink it within two days.",
+          "why": "다음 날 마실 경우에도 즉시 냉장해야 합니다. 열처리나 찬장 보관을 지시하지 않습니다.",
+          "pair": [
+            "Store it immediately in a refrigerator",
+            "refrigerate it straight away"
+          ],
+          "trap": "냉동은 더 오래 보관할 때의 선택지이며 서늘한 찬장만으로는 충분하지 않습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261126-p2-q5",
+          "segment": 3,
+          "prompt": "If strong winds cause cancellation, what happens to the payment?",
+          "options": [
+            "A. It is automatically refunded",
+            "B. It pays for a booking on a fixed replacement date",
+            "C. It can be used for a future event of the visitor's choice"
+          ],
+          "answer": "C",
+          "evidence": "Your payment will become a voucher for another pressing day.",
+          "why": "금액은 다음 행사 이용권으로 전환되고 사용 날짜는 방문객이 직접 선택합니다. 환불이나 대체일 자동 예약은 아닙니다.",
+          "pair": [
+            "a future event of the visitor's choice",
+            "You can choose when to use the voucher yourself"
+          ],
+          "trap": "새 날짜로 자동 예약하지 않는다고 명시하며 금액은 환불 대신 이용권으로 전환합니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "공공 행사 진행자의 연속 안내. 도착 시간대의 목적, 허용되는 과일 상태, 안전 조작 자격, 보관 조건, 취소 후 이용권 선택을 경쟁 정보와 구별하는 객관식 5문항입니다.",
+        "items": [
+          {
+            "qid": "d20261126-p2-q1",
+            "skill": "방문 시간 배정의 실제 목적과 부수적 추측 구별",
+            "paraphrase": "문항의 prevent congestion는 대본의 the narrow entrance doesn't become blocked와 같은 의미입니다. 도착 시간대를 나누는 목적은 좁은 입구의 차량 혼잡 방지입니다. 즉시 착즙을 보장하거나 품종을 구분하기 위한 것은 아닙니다.",
+            "distractor": "도착 시간은 즉시 착즙을 보장하지 않으며 품종 구분에도 사용하지 않습니다.",
+            "distractorEvidence": "that isn't a promise that your apples will enter the press immediately"
+          },
+          {
+            "qid": "d20261126-p2-q2",
+            "skill": "과일 선별 기준에서 제외 대상과 허용 조건 구별",
+            "paraphrase": "문항의 take out는 대본의 remove와 같은 의미입니다. 곰팡이가 핀 사과를 제거합니다. 약간 멍든 부분은 잘라낼 수 있고 크기는 상관없습니다.",
+            "distractor": "멍과 작은 크기는 버릴 사유가 아닙니다.",
+            "distractorEvidence": "A small bruise doesn't make an apple unsuitable"
+          },
+          {
+            "qid": "d20261126-p2-q3",
+            "skill": "안전 규칙의 적용 범위와 자격 예외 여부 파악",
+            "paraphrase": "문항의 operate the machinery는 대본의 leave all machinery to trained staff와 같은 의미입니다. 기계는 교육받은 직원만 조작하며, 경험 있는 어른을 포함한 방문객은 조작할 수 없습니다.",
+            "distractor": "아이의 손잡이 조작은 허용되지 않으며 유사 장비 경험이 있는 어른도 직원에게 맡겨야 합니다.",
+            "distractorEvidence": "This applies to adults too, including anyone who has used a similar press before."
+          },
+          {
+            "qid": "d20261126-p2-q4",
+            "skill": "보관 기간 조건에 맞는 필수 행동 식별",
+            "paraphrase": "문항의 Store it immediately in a refrigerator는 대본의 refrigerate it straight away와 같은 의미입니다. 다음 날 마실 경우에도 즉시 냉장해야 합니다. 열처리나 찬장 보관을 지시하지 않습니다.",
+            "distractor": "냉동은 더 오래 보관할 때의 선택지이며 서늘한 찬장만으로는 충분하지 않습니다.",
+            "distractorEvidence": "simply leaving it in a cool cupboard isn't sufficient."
+          },
+          {
+            "qid": "d20261126-p2-q5",
+            "skill": "취소 시 결제금 처리 방식과 날짜 선택권 구별",
+            "paraphrase": "문항의 a future event of the visitor's choice는 대본의 You can choose when to use the voucher yourself와 같은 의미입니다. 금액은 다음 행사 이용권으로 전환되고 사용 날짜는 방문객이 직접 선택합니다. 환불이나 대체일 자동 예약은 아닙니다.",
+            "distractor": "새 날짜로 자동 예약하지 않는다고 명시하며 금액은 환불 대신 이용권으로 전환합니다.",
+            "distractorEvidence": "We won't automatically move your booking to a new date"
+          }
+        ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "M",
+          "voice": "p226"
+        }
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "p226"
+        ],
+        "lengthScale": {
+          "A": 1.2
+        }
+      }
+    }
+  ],
+  "fingerprint": "e2659faee5ce8271982df418c520aa15ab3d6cd3b9674a47724083806eb72563",
+  "publishedAt": "2026-11-23T20:03:00.524Z"
+}

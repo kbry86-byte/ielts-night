@@ -1,1 +1,211 @@
-{"date": "2026-12-23", "schemaVersion": 2, "tracks": [{"id": "d20261223-p1", "part": 1, "title": "Renting a storage unit between flats", "context": "이사 공백 기간에 가구를 맡기려는 고객이 전화로 보관실 크기, 이용 계획, 요금, 보험, 성을 확인합니다.", "source": "Original IELTS-style fictional practice material", "qualityReview": "두 화자의 예약 통화. 작은 보관실→중형, 일요일 하역장 제한과 토요일 계획, 정상가와 할인가, 저장소 보험과 본인 주택 보험을 경쟁 정보로 구분합니다. 숫자 답은 1개로 제한했고 정답 순서·철자·전체 문장별 번역을 검토했습니다.", "audio": "audio/d20261223-p1.mp3", "segments": [{"text": "A: Good afternoon, Northgate Self Storage. Kim speaking.\nB: Hi. I'm moving flats next month, and there's a gap of about three weeks between leaving my old place and getting the keys to the new one. So I need somewhere to keep my furniture for a while.\nA: No problem. Roughly how much do you have?\nB: A sofa, a bed, a desk and maybe twenty boxes. I was thinking of your smallest unit.\nA: The small one is really meant for boxes only. With a sofa and a bed, I'd suggest the medium unit. It's about the size of a garage for one car.", "ko": "A: 안녕하세요, 노스게이트 셀프 스토리지입니다. 저는 킴입니다.\nB: 안녕하세요. 다음 달에 집을 옮기는데, 예전 집에서 나오는 날과 새집 열쇠를 받는 날 사이에 3주 정도 공백이 있어요. 그래서 한동안 가구를 둘 곳이 필요합니다.\nA: 문제없습니다. 짐이 대략 얼마나 되세요?\nB: 소파, 침대, 책상 하나씩에 상자가 스무 개쯤 돼요. 가장 작은 보관실을 생각하고 있었어요.\nA: 작은 보관실은 사실 상자 전용이에요. 소파와 침대가 있으면 중형 보관실을 권해 드립니다. 대략 차 한 대용 차고 크기예요.", "translationMode": "full", "audio": "audio/d20261223-p1-s1.mp3", "start": 0, "end": 37.358}, {"text": "B: OK, medium, then. Can I get in at weekends? I'll be working during the week.\nA: The site is open every day from seven in the morning until ten at night. You just use the code on the gate. The only restriction is on Sundays, when the loading bay closes at four, so you'd have to carry things in by hand after that.\nB: That should be fine. A friend's lending me a van for the Saturday anyway, so I'll do everything then.", "ko": "B: 좋아요, 그럼 중형으로 할게요. 주말에도 들어갈 수 있나요? 주중에는 일을 하거든요.\nA: 시설은 매일 아침 7시부터 밤 10시까지 열려 있어요. 출입문에서 비밀번호만 누르시면 됩니다. 유일한 제한은 일요일인데, 그날은 하역장이 4시에 닫혀서 그 이후에는 짐을 손으로 날라야 해요.\nB: 그건 괜찮을 거예요. 어차피 친구가 토요일에 밴을 빌려주기로 해서 그날 다 옮길 거예요.", "translationMode": "full", "audio": "audio/d20261223-p1-s2.mp3", "start": 37.358, "end": 65.452}, {"text": "B: And what does it cost?\nA: The medium unit is normally thirty-two pounds a week. But we have an offer for new customers at the moment, so for the first four weeks it's twenty-five.\nB: Great, that should cover the whole gap. Is insurance included?\nA: You do need cover for the contents. If your own policy doesn't include items in storage, we can add ours. It's three pounds a week.\nB: I'll check my home policy first, then. I think it might already cover it.", "ko": "B: 그리고 비용은 얼마인가요?\nA: 중형 보관실은 보통 주당 32파운드예요. 그런데 지금 신규 고객 할인 행사가 있어서 처음 4주 동안은 25파운드입니다.\nB: 잘됐네요. 공백 기간 전체가 해결되겠어요. 보험도 포함되나요?\nA: 보관 물품에 대한 보험은 꼭 있어야 해요. 고객님 보험이 보관 중인 물건을 보장하지 않으면 저희 보험을 추가할 수 있어요. 주당 3파운드입니다.\nB: 그럼 먼저 제 주택 보험부터 확인해 볼게요. 이미 보장될 수도 있을 것 같아요.", "translationMode": "full", "audio": "audio/d20261223-p1-s3.mp3", "start": 65.452, "end": 95.693}, {"text": "A: Let me take a few details. Could I have your surname?\nB: It's Galloway. G, A, double L, O, W, A, Y.\nA: Thanks. And which day would you like to move in?\nB: The fourteenth of March, if that's possible.\nA: That's fine. I'll reserve a medium unit for you from then, and we'll send a confirmation by text.", "ko": "A: 몇 가지 정보를 받을게요. 성이 어떻게 되세요?\nB: 갤러웨이예요. G, A, L 두 개, O, W, A, Y입니다.\nA: 감사합니다. 입고는 며칠에 하고 싶으세요?\nB: 가능하다면 3월 14일이요.\nA: 괜찮습니다. 그날부터 중형 보관실을 예약해 두고 문자로 확인 메시지를 보내 드릴게요.", "translationMode": "full", "audio": "audio/d20261223-p1-s4.mp3", "start": 95.693, "end": 117.773}], "questions": [{"id": "d20261223-p1-q1", "segment": 0, "prompt": "Size of unit booked: ______", "answer": "medium", "evidence": "I'd suggest the medium unit.", "why": "소파와 침대가 있어 직원이 중형을 권했고 고객이 받아들였습니다.", "pair": ["Size of unit booked", "I'd suggest the medium unit"], "trap": "고객은 처음에 가장 작은 보관실을 생각했지만 그것은 상자 전용입니다.", "type": "completion", "format": "form-completion", "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER", "limit": 2}, {"id": "d20261223-p1-q2", "segment": 1, "prompt": "Customer will move items on Saturday using a borrowed ______", "answer": "van", "evidence": "A friend's lending me a van for the Saturday anyway", "why": "친구가 토요일에 밴을 빌려주기로 해서 그날 짐을 옮깁니다.", "pair": ["using a borrowed van", "A friend's lending me a van"], "trap": "일요일 하역장 제한(4시)이 바로 앞에 나오지만 고객은 토요일에 옮기므로 해당되지 않습니다.", "type": "completion", "format": "form-completion", "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER", "limit": 2}, {"id": "d20261223-p1-q3", "segment": 2, "prompt": "Weekly price for the first month: £______", "answer": "25", "evidence": "for the first four weeks it's twenty-five", "why": "평소 32파운드지만 신규 고객은 처음 4주 동안 25파운드입니다.", "pair": ["first month", "first four weeks"], "trap": "먼저 들리는 32파운드는 정상 요금입니다.", "type": "completion", "format": "form-completion", "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER", "limit": 2}, {"id": "d20261223-p1-q4", "segment": 2, "prompt": "Insurance: customer will first check own ______ policy", "answer": "home", "evidence": "I'll check my home policy first", "why": "고객은 저장소 보험을 추가하기 전에 본인의 주택 보험을 먼저 확인하겠다고 합니다.", "pair": ["own ... policy", "my home policy"], "trap": "저장소 자체 보험(주당 3파운드)이 제안되지만 고객은 아직 가입하지 않았습니다.", "type": "completion", "format": "form-completion", "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER", "limit": 2}, {"id": "d20261223-p1-q5", "segment": 3, "prompt": "Surname: ______", "answer": "Galloway", "evidence": "It's Galloway. G, A, double L, O, W, A, Y.", "why": "철자로 불러 준 성은 Galloway이며 L이 두 개입니다.", "pair": ["Surname", "Could I have your surname?"], "trap": "", "type": "completion", "format": "form-completion", "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER", "limit": 2}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "일상적인 거래 통화(두 화자)에서 보관실 크기 변경, 운반 계획, 할인 요금, 보험 결정, 성의 철자를 양식 완성으로 확인합니다. 정정·경쟁 숫자·제안과 결정의 구별을 포함합니다.", "items": [{"qid": "d20261223-p1-q1", "skill": "고객의 첫 선택과 직원의 권고로 바뀐 최종 선택 구별", "paraphrase": "문항의 ‘Size of unit booked’는 대본에서 직원의 ‘I'd suggest the medium unit’과 고객의 수락(OK, medium, then)으로 확정됩니다.", "distractor": "고객이 처음 말한 가장 작은 보관실은 상자 전용이라 부적합합니다.", "distractorEvidence": "The small one is really meant for boxes only."}, {"qid": "d20261223-p1-q2", "skill": "제한 조건 설명 뒤에 나오는 실제 계획 세부를 포착", "paraphrase": "문항의 ‘using a borrowed van’은 대본의 ‘A friend's lending me a van’에 대응합니다.", "distractor": "일요일 하역장 마감이 언급되지만 고객은 토요일에 옮기므로 무관합니다.", "distractorEvidence": "the loading bay closes at four"}, {"qid": "d20261223-p1-q3", "skill": "정상가와 할인가 두 숫자 가운데 조건에 맞는 금액 선택", "paraphrase": "문항의 ‘first month’는 대본의 ‘first four weeks’에 대응합니다.", "distractor": "32파운드는 할인 전 정상 요금입니다.", "distractorEvidence": "normally thirty-two pounds a week"}, {"qid": "d20261223-p1-q4", "skill": "제안된 선택지와 화자의 실제 결정을 구별", "paraphrase": "문항의 ‘own ... policy’는 대본의 ‘my home policy’와 ‘your own policy’에 대응합니다.", "distractor": "저장소 보험(주당 3파운드)은 제안일 뿐 고객이 선택하지 않았습니다.", "distractorEvidence": "It's three pounds a week."}, {"qid": "d20261223-p1-q5", "skill": "double L이 포함된 성의 철자 받아쓰기", "paraphrase": "문항의 ‘Surname’은 대본의 질문 ‘Could I have your surname?’과 대응하며 철자로 확정됩니다.", "distractor": "", "distractorEvidence": ""}]}, "duration": 117.77, "audioGeneration": {"engine": "Piper local neural TTS", "externalScriptTransfer": false, "voices": ["en_GB-alba-medium", "en_GB-alan-medium"], "lengthScale": 1.0}}], "fingerprint": "9b7624361eafc5c5bb265cc5e0fc464dd1066e679063f355424b874096e95ffe", "publishedAt": "2026-12-21T23:57:14.263Z"}
+{
+  "date": "2026-12-23",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261223-p1",
+      "part": 1,
+      "title": "Renting a storage unit between flats",
+      "context": "이사 공백 기간에 가구를 맡기려는 고객이 전화로 보관실 크기, 이용 계획, 요금, 보험, 성을 확인합니다.",
+      "source": "Original IELTS-style fictional practice material",
+      "qualityReview": "두 화자의 예약 통화. 작은 보관실→중형, 일요일 하역장 제한과 토요일 계획, 정상가와 할인가, 저장소 보험과 본인 주택 보험을 경쟁 정보로 구분합니다. 숫자 답은 1개로 제한했고 정답 순서·철자·전체 문장별 번역을 검토했습니다.",
+      "audio": "audio/d20261223-p1-v2.mp3",
+      "segments": [
+        {
+          "text": "A: Good afternoon, Northgate Self Storage. Kim speaking.\nB: Hi. I'm moving flats next month, and there's a gap of about three weeks between leaving my old place and getting the keys to the new one. So I need somewhere to keep my furniture for a while.\nA: No problem. Roughly how much do you have?\nB: A sofa, a bed, a desk and maybe twenty boxes. I was thinking of your smallest unit.\nA: The small one is really meant for boxes only. With a sofa and a bed, I'd suggest the medium unit. It's about the size of a garage for one car.",
+          "ko": "A: 안녕하세요, 노스게이트 셀프 스토리지입니다. 저는 킴입니다.\nB: 안녕하세요. 다음 달에 집을 옮기는데, 예전 집에서 나오는 날과 새집 열쇠를 받는 날 사이에 3주 정도 공백이 있어요. 그래서 한동안 가구를 둘 곳이 필요합니다.\nA: 문제없습니다. 짐이 대략 얼마나 되세요?\nB: 소파, 침대, 책상 하나씩에 상자가 스무 개쯤 돼요. 가장 작은 보관실을 생각하고 있었어요.\nA: 작은 보관실은 사실 상자 전용이에요. 소파와 침대가 있으면 중형 보관실을 권해 드립니다. 대략 차 한 대용 차고 크기예요.",
+          "translationMode": "full",
+          "audio": "audio/d20261223-p1-v2-s1.mp3",
+          "start": 0,
+          "end": 35.05
+        },
+        {
+          "text": "B: OK, medium, then. Can I get in at weekends? I'll be working during the week.\nA: The site is open every day from seven in the morning until ten at night. You just use the code on the gate. The only restriction is on Sundays, when the loading bay closes at four, so you'd have to carry things in by hand after that.\nB: That should be fine. A friend's lending me a van for the Saturday anyway, so I'll do everything then.",
+          "ko": "B: 좋아요, 그럼 중형으로 할게요. 주말에도 들어갈 수 있나요? 주중에는 일을 하거든요.\nA: 시설은 매일 아침 7시부터 밤 10시까지 열려 있어요. 출입문에서 비밀번호만 누르시면 됩니다. 유일한 제한은 일요일인데, 그날은 하역장이 4시에 닫혀서 그 이후에는 짐을 손으로 날라야 해요.\nB: 그건 괜찮을 거예요. 어차피 친구가 토요일에 밴을 빌려주기로 해서 그날 다 옮길 거예요.",
+          "translationMode": "full",
+          "audio": "audio/d20261223-p1-v2-s2.mp3",
+          "start": 35.05,
+          "end": 62.684
+        },
+        {
+          "text": "B: And what does it cost?\nA: The medium unit is normally thirty-two pounds a week. But we have an offer for new customers at the moment, so for the first four weeks it's twenty-five.\nB: Great, that should cover the whole gap. Is insurance included?\nA: You do need cover for the contents. If your own policy doesn't include items in storage, we can add ours. It's three pounds a week.\nB: I'll check my home policy first, then. I think it might already cover it.",
+          "ko": "B: 그리고 비용은 얼마인가요?\nA: 중형 보관실은 보통 주당 32파운드예요. 그런데 지금 신규 고객 할인 행사가 있어서 처음 4주 동안은 25파운드입니다.\nB: 잘됐네요. 공백 기간 전체가 해결되겠어요. 보험도 포함되나요?\nA: 보관 물품에 대한 보험은 꼭 있어야 해요. 고객님 보험이 보관 중인 물건을 보장하지 않으면 저희 보험을 추가할 수 있어요. 주당 3파운드입니다.\nB: 그럼 먼저 제 주택 보험부터 확인해 볼게요. 이미 보장될 수도 있을 것 같아요.",
+          "translationMode": "full",
+          "audio": "audio/d20261223-p1-v2-s3.mp3",
+          "start": 62.684,
+          "end": 95.054
+        },
+        {
+          "text": "A: Let me take a few details. Could I have your surname?\nB: It's Galloway. G, A, double L, O, W, A, Y.\nA: Thanks. And which day would you like to move in?\nB: The fourteenth of March, if that's possible.\nA: That's fine. I'll reserve a medium unit for you from then, and we'll send a confirmation by text.",
+          "ko": "A: 몇 가지 정보를 받을게요. 성이 어떻게 되세요?\nB: 갤러웨이예요. G, A, L 두 개, O, W, A, Y입니다.\nA: 감사합니다. 입고는 며칠에 하고 싶으세요?\nB: 가능하다면 3월 14일이요.\nA: 괜찮습니다. 그날부터 중형 보관실을 예약해 두고 문자로 확인 메시지를 보내 드릴게요.",
+          "translationMode": "full",
+          "audio": "audio/d20261223-p1-v2-s4.mp3",
+          "start": 95.054,
+          "end": 117.627
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261223-p1-q1",
+          "segment": 0,
+          "prompt": "Size of unit booked: ______",
+          "answer": "medium",
+          "evidence": "I'd suggest the medium unit.",
+          "why": "소파와 침대가 있어 직원이 중형을 권했고 고객이 받아들였습니다.",
+          "pair": [
+            "Size of unit booked",
+            "I'd suggest the medium unit"
+          ],
+          "trap": "고객은 처음에 가장 작은 보관실을 생각했지만 그것은 상자 전용입니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        },
+        {
+          "id": "d20261223-p1-q2",
+          "segment": 1,
+          "prompt": "Customer will move items on Saturday using a borrowed ______",
+          "answer": "van",
+          "evidence": "A friend's lending me a van for the Saturday anyway",
+          "why": "친구가 토요일에 밴을 빌려주기로 해서 그날 짐을 옮깁니다.",
+          "pair": [
+            "using a borrowed van",
+            "A friend's lending me a van"
+          ],
+          "trap": "일요일 하역장 제한(4시)이 바로 앞에 나오지만 고객은 토요일에 옮기므로 해당되지 않습니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        },
+        {
+          "id": "d20261223-p1-q3",
+          "segment": 2,
+          "prompt": "Weekly price for the first month: £______",
+          "answer": "25",
+          "evidence": "for the first four weeks it's twenty-five",
+          "why": "평소 32파운드지만 신규 고객은 처음 4주 동안 25파운드입니다.",
+          "pair": [
+            "first month",
+            "first four weeks"
+          ],
+          "trap": "먼저 들리는 32파운드는 정상 요금입니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        },
+        {
+          "id": "d20261223-p1-q4",
+          "segment": 2,
+          "prompt": "Insurance: customer will first check own ______ policy",
+          "answer": "home",
+          "evidence": "I'll check my home policy first",
+          "why": "고객은 저장소 보험을 추가하기 전에 본인의 주택 보험을 먼저 확인하겠다고 합니다.",
+          "pair": [
+            "own ... policy",
+            "my home policy"
+          ],
+          "trap": "저장소 자체 보험(주당 3파운드)이 제안되지만 고객은 아직 가입하지 않았습니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        },
+        {
+          "id": "d20261223-p1-q5",
+          "segment": 3,
+          "prompt": "Surname: ______",
+          "answer": "Galloway",
+          "evidence": "It's Galloway. G, A, double L, O, W, A, Y.",
+          "why": "철자로 불러 준 성은 Galloway이며 L이 두 개입니다.",
+          "pair": [
+            "Surname",
+            "Could I have your surname?"
+          ],
+          "trap": "",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "일상적인 거래 통화(두 화자)에서 보관실 크기 변경, 운반 계획, 할인 요금, 보험 결정, 성의 철자를 양식 완성으로 확인합니다. 정정·경쟁 숫자·제안과 결정의 구별을 포함합니다.",
+        "items": [
+          {
+            "qid": "d20261223-p1-q1",
+            "skill": "고객의 첫 선택과 직원의 권고로 바뀐 최종 선택 구별",
+            "paraphrase": "문항의 ‘Size of unit booked’는 대본에서 직원의 ‘I'd suggest the medium unit’과 고객의 수락(OK, medium, then)으로 확정됩니다.",
+            "distractor": "고객이 처음 말한 가장 작은 보관실은 상자 전용이라 부적합합니다.",
+            "distractorEvidence": "The small one is really meant for boxes only."
+          },
+          {
+            "qid": "d20261223-p1-q2",
+            "skill": "제한 조건 설명 뒤에 나오는 실제 계획 세부를 포착",
+            "paraphrase": "문항의 ‘using a borrowed van’은 대본의 ‘A friend's lending me a van’에 대응합니다.",
+            "distractor": "일요일 하역장 마감이 언급되지만 고객은 토요일에 옮기므로 무관합니다.",
+            "distractorEvidence": "the loading bay closes at four"
+          },
+          {
+            "qid": "d20261223-p1-q3",
+            "skill": "정상가와 할인가 두 숫자 가운데 조건에 맞는 금액 선택",
+            "paraphrase": "문항의 ‘first month’는 대본의 ‘first four weeks’에 대응합니다.",
+            "distractor": "32파운드는 할인 전 정상 요금입니다.",
+            "distractorEvidence": "normally thirty-two pounds a week"
+          },
+          {
+            "qid": "d20261223-p1-q4",
+            "skill": "제안된 선택지와 화자의 실제 결정을 구별",
+            "paraphrase": "문항의 ‘own ... policy’는 대본의 ‘my home policy’와 ‘your own policy’에 대응합니다.",
+            "distractor": "저장소 보험(주당 3파운드)은 제안일 뿐 고객이 선택하지 않았습니다.",
+            "distractorEvidence": "It's three pounds a week."
+          },
+          {
+            "qid": "d20261223-p1-q5",
+            "skill": "double L이 포함된 성의 철자 받아쓰기",
+            "paraphrase": "문항의 ‘Surname’은 대본의 질문 ‘Could I have your surname?’과 대응하며 철자로 확정됩니다.",
+            "distractor": "",
+            "distractorEvidence": ""
+          }
+        ]
+      },
+      "duration": 117.63,
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "sof8886",
+          "p279"
+        ],
+        "lengthScale": {
+          "A": 1.38,
+          "B": 1.4
+        }
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "sof8886"
+        },
+        "B": {
+          "gender": "M",
+          "voice": "p279"
+        }
+      }
+    }
+  ],
+  "fingerprint": "9b7624361eafc5c5bb265cc5e0fc464dd1066e679063f355424b874096e95ffe",
+  "publishedAt": "2026-12-21T23:57:14.263Z"
+}

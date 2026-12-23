@@ -1,1 +1,170 @@
-{"date": "2026-10-28", "schemaVersion": 2, "tracks": [{"id": "d20261029-p1", "part": 1, "title": "Hiring a bicycle for a coastal weekend", "context": "새로 제작한 IELTS 형식 연습 · 진행 안내 제외", "source": "original", "qualityReview": "5문항 순서·단일 정답·근거 원문·전체 번역·오답유도 수동 검토; 음원과 채점은 별도 자동 검증", "segments": [{"text": "A: Good morning, Bay Cycle Hire. What can I arrange for you?\nB: I'd like a bike for a weekend trip. My surname is Fenwick, F E N W I C K.\nA: Thank you.\nB: A colleague recommended you. I'm staying nearby, so collecting it should be easy.\nA: Lovely. I'll open a new customer record for you now.", "ko": "직원: 안녕하세요, 베이 자전거 대여점입니다. 무엇을 도와드릴까요?\n고객: 주말 여행용 자전거를 빌리고 싶어요. 제 성은 펜윅, F-E-N-W-I-C-K입니다.\n직원: 감사합니다.\n고객: 동료가 추천했어요. 근처에 묵어서 받으러 가기는 쉬울 거예요.\n직원: 좋습니다. 지금 신규 고객 기록을 만들겠습니다.", "translationMode": "full", "audio": "audio/d20261029-p1-s1.mp3", "start": 0, "end": 26.012}, {"text": "A: Were you thinking of Friday collection?\nB: Initially, yes, but our train now arrives late. Can I collect it on Saturday morning instead?\nA: Certainly. We open at eight, but booked bikes are ready from nine.\nB: Nine is fine. I'll return it on Sunday afternoon.\nA: That's within our weekend hire period. Just be back before five, because we lock the yard then.", "ko": "직원: 금요일에 받으실 생각이셨나요?\n고객: 처음에는 그랬는데 열차가 늦게 도착하게 됐어요. 대신 토요일 아침에 받아도 될까요?\n직원: 물론입니다. 문은 8시에 열지만 예약 자전거는 9시부터 준비됩니다.\n고객: 9시 좋습니다. 일요일 오후에 돌려드릴게요.\n직원: 주말 대여 기간에 해당합니다. 5시에 마당을 잠그니 그전까지 오세요.", "translationMode": "full", "audio": "audio/d20261029-p1-s2.mp3", "start": 26.012, "end": 54.688}, {"text": "B: Is the standard bike suitable for the hills?\nA: It's fine on flat paths. For the coastal road, I'd suggest the touring model; it has lower gears. The electric bikes are all reserved.\nB: Then I'll take the touring one.\nA: Good choice. We'll adjust the saddle when you arrive, so you don't need to give measurements now.", "ko": "고객: 일반 자전거가 언덕에도 적합한가요?\n직원: 평지 길에는 좋습니다. 해안 도로라면 더 낮은 기어가 있는 투어링 모델을 권합니다. 전기 자전거는 모두 예약됐어요.\n고객: 그러면 투어링 모델로 할게요.\n직원: 좋은 선택입니다. 도착하시면 안장을 조정하니 지금 치수를 알려 주실 필요는 없습니다.", "translationMode": "full", "audio": "audio/d20261029-p1-s3.mp3", "start": 54.688, "end": 77.576}, {"text": "B: What will the two days cost?\nA: Forty-six pounds for that model. A helmet is included, but a lock costs four pounds extra for the whole hire.\nB: I'll need the lock too. So fifty pounds altogether?\nA: Correct. There's also a refundable deposit, but that isn't part of the hire charge.\nB: Understood. I'll pay the hire charge now and arrange the deposit at collection.", "ko": "고객: 이틀 비용이 얼마인가요?\n직원: 그 모델은 46파운드입니다. 헬멧은 포함되지만 자물쇠는 전체 대여 기간에 4파운드 추가입니다.\n고객: 자물쇠도 필요해요. 그러면 모두 50파운드죠?\n직원: 맞습니다. 환불 가능한 보증금도 있지만 대여료에 포함되는 것은 아닙니다.\n고객: 알겠습니다. 대여료는 지금 내고 보증금은 받을 때 처리하겠습니다.", "translationMode": "full", "audio": "audio/d20261029-p1-s4.mp3", "start": 77.576, "end": 106.228}, {"text": "A: Please bring photographic identification when you collect the bike.\nB: Would my passport be suitable? I won't have my driving licence with me.\nA: Yes, your passport is ideal. We only check it; we don't keep it during the hire.\nB: That's reassuring. Could you email the booking details?\nA: Of course.", "ko": "직원: 자전거를 받으실 때 사진이 있는 신분증을 가져오세요.\n고객: 여권이면 될까요? 운전면허증은 없을 거예요.\n직원: 네, 여권이면 좋습니다. 확인만 하며 대여 중 보관하지 않습니다.\n고객: 안심이 되네요. 예약 내용을 이메일로 보내 주실래요?\n직원: 물론입니다.", "translationMode": "full", "audio": "audio/d20261029-p1-s5.mp3", "start": 106.228, "end": 130.992}], "questions": [{"id": "d20261029-p1-q1", "segment": 0, "prompt": "Customer surname: ______", "answer": "Fenwick", "evidence": "My surname is Fenwick", "why": "동료의 이름이 아닌 고객의 성을 적습니다.", "pair": ["surname → Fenwick", "My surname is Fenwick"], "type": "completion", "format": "form", "tag": "패러프레이징", "limit": 1}, {"id": "d20261029-p1-q2", "segment": 1, "prompt": "Collection day: ______", "answer": "Saturday", "evidence": "on Saturday morning instead", "why": "금요일 계획을 바꿔 토요일에 수령합니다.", "pair": ["collection day → Saturday", "on Saturday morning instead"], "type": "completion", "format": "form", "tag": "패러프레이징", "limit": 1}, {"id": "d20261029-p1-q3", "segment": 2, "prompt": "Which bicycle does the customer choose?", "answer": "B", "evidence": "I'll take the touring one", "why": "전기 자전거는 예약됐고 고객은 투어링 모델을 선택합니다.", "pair": ["chosen bicycle → touring one", "I'll take the touring one"], "type": "choice", "format": "multiple-choice", "tag": "패러프레이징", "limit": 1, "options": ["A. Standard", "B. Touring", "C. Electric"]}, {"id": "d20261029-p1-q4", "segment": 3, "prompt": "Total hire charge including a lock: £______", "answer": "50/fifty", "evidence": "fifty pounds altogether", "why": "46파운드에 자물쇠 4파운드를 더한 대여료이며 보증금은 별도입니다.", "pair": ["total hire charge → fifty pounds altogether", "fifty pounds altogether"], "type": "completion", "format": "form", "tag": "패러프레이징", "limit": 1}, {"id": "d20261029-p1-q5", "segment": 4, "prompt": "Which identification will the customer bring?", "answer": "passport/a passport", "evidence": "your passport is ideal", "why": "고객은 면허증이 없으며 여권을 가져올 예정입니다.", "pair": ["photographic identification → passport", "your passport is ideal"], "type": "completion", "format": "short-answer", "tag": "패러프레이징", "limit": 2}], "audio": "audio/d20261029-p1.mp3", "duration": 130.99}], "sourceStagedDate": "2026-10-29", "fingerprint": "7f8e522f8dfee02d2749bdea2b688f7280bddabc1014142eec2dfd46b7d2ce05", "publishedAt": "2026-10-28T04:27:00.314Z"}
+{
+  "date": "2026-10-28",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261029-p1",
+      "part": 1,
+      "title": "Hiring a bicycle for a coastal weekend",
+      "context": "새로 제작한 IELTS 형식 연습 · 진행 안내 제외",
+      "source": "original",
+      "qualityReview": "5문항 순서·단일 정답·근거 원문·전체 번역·오답유도 수동 검토; 음원과 채점은 별도 자동 검증",
+      "segments": [
+        {
+          "text": "A: Good morning, Bay Cycle Hire. What can I arrange for you?\nB: I'd like a bike for a weekend trip. My surname is Fenwick, F E N W I C K.\nA: Thank you.\nB: A colleague recommended you. I'm staying nearby, so collecting it should be easy.\nA: Lovely. I'll open a new customer record for you now.",
+          "ko": "직원: 안녕하세요, 베이 자전거 대여점입니다. 무엇을 도와드릴까요?\n고객: 주말 여행용 자전거를 빌리고 싶어요. 제 성은 펜윅, F-E-N-W-I-C-K입니다.\n직원: 감사합니다.\n고객: 동료가 추천했어요. 근처에 묵어서 받으러 가기는 쉬울 거예요.\n직원: 좋습니다. 지금 신규 고객 기록을 만들겠습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261029-p1-v2-s1.mp3",
+          "start": 0,
+          "end": 19.515
+        },
+        {
+          "text": "A: Were you thinking of Friday collection?\nB: Initially, yes, but our train now arrives late. Can I collect it on Saturday morning instead?\nA: Certainly. We open at eight, but booked bikes are ready from nine.\nB: Nine is fine. I'll return it on Sunday afternoon.\nA: That's within our weekend hire period. Just be back before five, because we lock the yard then.",
+          "ko": "직원: 금요일에 받으실 생각이셨나요?\n고객: 처음에는 그랬는데 열차가 늦게 도착하게 됐어요. 대신 토요일 아침에 받아도 될까요?\n직원: 물론입니다. 문은 8시에 열지만 예약 자전거는 9시부터 준비됩니다.\n고객: 9시 좋습니다. 일요일 오후에 돌려드릴게요.\n직원: 주말 대여 기간에 해당합니다. 5시에 마당을 잠그니 그전까지 오세요.",
+          "translationMode": "full",
+          "audio": "audio/d20261029-p1-v2-s2.mp3",
+          "start": 19.515,
+          "end": 41.332
+        },
+        {
+          "text": "B: Is the standard bike suitable for the hills?\nA: It's fine on flat paths. For the coastal road, I'd suggest the touring model; it has lower gears. The electric bikes are all reserved.\nB: Then I'll take the touring one.\nA: Good choice. We'll adjust the saddle when you arrive, so you don't need to give measurements now.",
+          "ko": "고객: 일반 자전거가 언덕에도 적합한가요?\n직원: 평지 길에는 좋습니다. 해안 도로라면 더 낮은 기어가 있는 투어링 모델을 권합니다. 전기 자전거는 모두 예약됐어요.\n고객: 그러면 투어링 모델로 할게요.\n직원: 좋은 선택입니다. 도착하시면 안장을 조정하니 지금 치수를 알려 주실 필요는 없습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261029-p1-v2-s3.mp3",
+          "start": 41.332,
+          "end": 61.083
+        },
+        {
+          "text": "B: What will the two days cost?\nA: Forty-six pounds for that model. A helmet is included, but a lock costs four pounds extra for the whole hire.\nB: I'll need the lock too. So fifty pounds altogether?\nA: Correct. There's also a refundable deposit, but that isn't part of the hire charge.\nB: Understood. I'll pay the hire charge now and arrange the deposit at collection.",
+          "ko": "고객: 이틀 비용이 얼마인가요?\n직원: 그 모델은 46파운드입니다. 헬멧은 포함되지만 자물쇠는 전체 대여 기간에 4파운드 추가입니다.\n고객: 자물쇠도 필요해요. 그러면 모두 50파운드죠?\n직원: 맞습니다. 환불 가능한 보증금도 있지만 대여료에 포함되는 것은 아닙니다.\n고객: 알겠습니다. 대여료는 지금 내고 보증금은 받을 때 처리하겠습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261029-p1-v2-s4.mp3",
+          "start": 61.083,
+          "end": 85.408
+        },
+        {
+          "text": "A: Please bring photographic identification when you collect the bike.\nB: Would my passport be suitable? I won't have my driving licence with me.\nA: Yes, your passport is ideal. We only check it; we don't keep it during the hire.\nB: That's reassuring. Could you email the booking details?\nA: Of course.",
+          "ko": "직원: 자전거를 받으실 때 사진이 있는 신분증을 가져오세요.\n고객: 여권이면 될까요? 운전면허증은 없을 거예요.\n직원: 네, 여권이면 좋습니다. 확인만 하며 대여 중 보관하지 않습니다.\n고객: 안심이 되네요. 예약 내용을 이메일로 보내 주실래요?\n직원: 물론입니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261029-p1-v2-s5.mp3",
+          "start": 85.408,
+          "end": 104.335
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261029-p1-q1",
+          "segment": 0,
+          "prompt": "Customer surname: ______",
+          "answer": "Fenwick",
+          "evidence": "My surname is Fenwick",
+          "why": "동료의 이름이 아닌 고객의 성을 적습니다.",
+          "pair": [
+            "surname → Fenwick",
+            "My surname is Fenwick"
+          ],
+          "type": "completion",
+          "format": "form",
+          "tag": "패러프레이징",
+          "limit": 1
+        },
+        {
+          "id": "d20261029-p1-q2",
+          "segment": 1,
+          "prompt": "Collection day: ______",
+          "answer": "Saturday",
+          "evidence": "on Saturday morning instead",
+          "why": "금요일 계획을 바꿔 토요일에 수령합니다.",
+          "pair": [
+            "collection day → Saturday",
+            "on Saturday morning instead"
+          ],
+          "type": "completion",
+          "format": "form",
+          "tag": "패러프레이징",
+          "limit": 1
+        },
+        {
+          "id": "d20261029-p1-q3",
+          "segment": 2,
+          "prompt": "Which bicycle does the customer choose?",
+          "answer": "B",
+          "evidence": "I'll take the touring one",
+          "why": "전기 자전거는 예약됐고 고객은 투어링 모델을 선택합니다.",
+          "pair": [
+            "chosen bicycle → touring one",
+            "I'll take the touring one"
+          ],
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "패러프레이징",
+          "limit": 1,
+          "options": [
+            "A. Standard",
+            "B. Touring",
+            "C. Electric"
+          ]
+        },
+        {
+          "id": "d20261029-p1-q4",
+          "segment": 3,
+          "prompt": "Total hire charge including a lock: £______",
+          "answer": "50/fifty",
+          "evidence": "fifty pounds altogether",
+          "why": "46파운드에 자물쇠 4파운드를 더한 대여료이며 보증금은 별도입니다.",
+          "pair": [
+            "total hire charge → fifty pounds altogether",
+            "fifty pounds altogether"
+          ],
+          "type": "completion",
+          "format": "form",
+          "tag": "패러프레이징",
+          "limit": 1
+        },
+        {
+          "id": "d20261029-p1-q5",
+          "segment": 4,
+          "prompt": "Which identification will the customer bring?",
+          "answer": "passport/a passport",
+          "evidence": "your passport is ideal",
+          "why": "고객은 면허증이 없으며 여권을 가져올 예정입니다.",
+          "pair": [
+            "photographic identification → passport",
+            "your passport is ideal"
+          ],
+          "type": "completion",
+          "format": "short-answer",
+          "tag": "패러프레이징",
+          "limit": 2
+        }
+      ],
+      "audio": "audio/d20261029-p1-v2.mp3",
+      "duration": 104.33,
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "sof4415"
+        },
+        "B": {
+          "gender": "M",
+          "voice": "p259"
+        }
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "sof4415",
+          "p259"
+        ],
+        "lengthScale": {
+          "A": 1.34,
+          "B": 1.03
+        }
+      }
+    }
+  ],
+  "sourceStagedDate": "2026-10-29",
+  "fingerprint": "7f8e522f8dfee02d2749bdea2b688f7280bddabc1014142eec2dfd46b7d2ce05",
+  "publishedAt": "2026-10-28T04:27:00.314Z"
+}

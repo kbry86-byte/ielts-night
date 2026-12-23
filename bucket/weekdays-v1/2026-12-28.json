@@ -9,40 +9,40 @@
       "context": "두 학생이 신입생용 실험실 안전 영상의 촬영 방식, 소리, 시험 대상과 장면 구성을 협의합니다.",
       "source": "Original IELTS-style fictional practice material",
       "qualityReview": "두 학생의 과제 협의. 실제 수업 촬영에서 연출 촬영으로, 규칙별 내레이션에서 짧은 도입부+자막으로, 반 친구 시험에서 방문 고교생 시험으로 의견이 바뀝니다. 정답 순서, 지시문과 근거, 매칭 보기의 단일 정답, 전체 문장별 번역을 검토했습니다.",
-      "audio": "audio/d20261228-p3.mp3",
-      "duration": 141.25,
+      "audio": "audio/d20261228-p3-v2.mp3",
+      "duration": 145.18,
       "segments": [
         {
           "text": "A: So, for our media project we agreed to make a short video about lab safety for new first-years. My first idea was to film one of the real Tuesday practical sessions, so that it would look authentic.\nB: I liked that at first, but I've changed my mind. Editing wouldn't really be a problem; we'd have hours of footage to choose from. The trouble is that nobody in a real session would make the mistakes we actually want to show.\nA: That's true. If we stage it with a few volunteers instead, we can decide exactly what goes wrong and film each scene as many times as we need.\nB: Exactly. Kasia and Tom have already said they'll help.",
           "ko": "A: 그러니까 미디어 과제로 신입 1학년을 위한 실험실 안전에 관한 짧은 영상을 만들기로 했잖아. 내 첫 아이디어는 실제 화요일 실습 수업 중 하나를 촬영해서 진짜처럼 보이게 하는 거였어.\nB: 처음엔 나도 그게 좋았는데 생각이 바뀌었어. 편집은 별문제가 아닐 거야. 고를 수 있는 촬영분이 몇 시간씩 생길 테니까. 문제는 실제 수업에서는 우리가 정작 보여 주고 싶은 실수를 아무도 하지 않는다는 거야.\nA: 맞아. 대신 자원봉사자 몇 명과 연출해서 찍으면 무엇이 잘못되는지를 정확히 정할 수 있고, 장면마다 필요한 만큼 여러 번 촬영할 수 있지.\nB: 바로 그거야. 카샤와 톰이 이미 돕겠다고 했어.",
           "translationMode": "full",
-          "audio": "audio/d20261228-p3-s1.mp3",
+          "audio": "audio/d20261228-p3-v2-s1.mp3",
           "start": 0,
-          "end": 39.123
+          "end": 40.536
         },
         {
           "text": "A: Next, the sound. I'd assumed we'd record a voice-over explaining each rule.\nB: So had I, but when I looked at the department's survey, lots of first-years said they watch induction videos on their phones on the bus, often with the sound off. So I'd rather make captions on the screen the main channel.\nA: Fair enough, but captions on their own can feel rather flat. What if we keep a short spoken introduction and put every safety instruction in text?\nB: That works for me.",
           "ko": "A: 다음은 소리야. 나는 규칙 하나하나를 설명하는 내레이션을 녹음할 거라고 생각하고 있었어.\nB: 나도 그랬는데, 학과 설문조사를 보니 1학년 중 많은 학생이 오리엔테이션 영상을 버스에서 휴대전화로, 그것도 소리를 끈 채로 본다고 답했더라. 그래서 화면 자막을 주된 전달 수단으로 하고 싶어.\nA: 일리가 있어. 하지만 자막만 있으면 좀 밋밋하게 느껴질 수 있어. 짧은 말로 된 도입부는 남기고 안전 지침은 전부 글자로 넣으면 어때?\nB: 나는 그거 좋아.",
           "translationMode": "full",
-          "audio": "audio/d20261228-p3-s2.mp3",
-          "start": 39.123,
-          "end": 69.853
+          "audio": "audio/d20261228-p3-v2-s2.mp3",
+          "start": 40.536,
+          "end": 71.768
         },
         {
           "text": "A: How long should it be? The tutor mentioned ten minutes as a maximum.\nB: That's an upper limit, not a target. I'd aim for about four, so that people actually watch to the end.\nA: And who do we test it on? I was going to ask our own classmates.\nB: The problem is that they already know the rules, so they wouldn't notice what's confusing. It would be better to show a draft to the sixth-form students who are visiting on the open day.\nA: Good idea. They're more or less the audience we're making it for.",
           "ko": "A: 길이는 얼마나 해야 할까? 지도교수님이 최대 10분이라고 하셨어.\nB: 그건 상한선이지 목표가 아니야. 사람들이 실제로 끝까지 보도록 4분 정도를 목표로 하고 싶어.\nA: 그리고 누구에게 시험해 보지? 나는 우리 반 친구들에게 부탁하려고 했어.\nB: 문제는 걔들은 이미 규칙을 알고 있어서 무엇이 헷갈리는지 알아차리지 못한다는 거야. 오픈데이에 방문하는 고등학교 3학년(식스폼) 학생들에게 초안을 보여 주는 게 더 나을 거야.\nA: 좋은 생각이야. 그 학생들이 거의 우리가 영상을 만들어 주려는 바로 그 시청자니까.",
           "translationMode": "full",
-          "audio": "audio/d20261228-p3-s3.mp3",
-          "start": 69.853,
-          "end": 101.568
+          "audio": "audio/d20261228-p3-v2-s3.mp3",
+          "start": 71.768,
+          "end": 104.723
         },
         {
           "text": "A: Now, the sections in our storyboard. What about the fire blanket demonstration? It's quite long.\nB: It is, but it's the one thing most people have never seen done properly. I wouldn't cut a second of it.\nA: OK. And the part about chemical spills? I filmed someone wiping one up, but you can't really see what's happening on the bench.\nB: Then let's not film it again. A simple drawing showing the steps would be clearer.\nA: Right. And the eye-wash station? I'm not sure it belongs at the end.\nB: No, I'd show that first. If someone only watches thirty seconds, that's what they should remember.",
           "ko": "A: 이제 스토리보드의 각 부분을 보자. 방화 담요 시연은 어떻게 할까? 꽤 길어.\nB: 길긴 하지만, 그건 대부분의 사람이 제대로 하는 걸 한 번도 본 적 없는 유일한 거야. 나라면 1초도 자르지 않겠어.\nA: 알았어. 그리고 화학물질 유출 부분은? 누군가 그걸 닦아 내는 장면을 찍었는데, 실험대 위에서 무슨 일이 일어나는지 잘 안 보여.\nB: 그럼 다시 촬영하지는 말자. 단계를 보여 주는 간단한 그림이 더 명확할 거야.\nA: 그래. 그리고 세안기 부분은? 그게 마지막에 있어야 하는지 잘 모르겠어.\nB: 아니, 나라면 그걸 맨 먼저 보여 주겠어. 누군가 30초만 본다면 그게 기억해야 할 내용이니까.",
           "translationMode": "full",
-          "audio": "audio/d20261228-p3-s4.mp3",
-          "start": 101.568,
-          "end": 141.247
+          "audio": "audio/d20261228-p3-v2-s4.mp3",
+          "start": 104.723,
+          "end": 145.178
         }
       ],
       "questions": [
@@ -210,9 +210,23 @@
         "engine": "Piper local neural TTS",
         "externalScriptTransfer": false,
         "voices": [
-          "alba",
-          "alan"
-        ]
+          "p268",
+          "p287"
+        ],
+        "lengthScale": {
+          "A": 1.15,
+          "B": 1.4
+        }
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "p268"
+        },
+        "B": {
+          "gender": "M",
+          "voice": "p287"
+        }
       }
     }
   ],

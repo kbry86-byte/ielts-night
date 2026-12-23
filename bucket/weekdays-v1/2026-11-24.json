@@ -1,1 +1,205 @@
-{"date": "2026-11-24", "schemaVersion": 2, "tracks": [{"id": "d20261124-p4", "part": 4, "title": "Evaluating waiting-time information in a dining hall", "context": "가상의 대학 식당 사례로 대기시간 안내의 효과를 측정하고 확대 도입 전 정확도를 검증하는 방법을 설명하는 강의입니다.", "source": "Original IELTS-style practice using an explicitly hypothetical university dining-hall study", "qualityReview": "단일 화자가 병목 식별, 실제 대기시간 측정, 안내 화면 비교와 결과 해석, 예측 검증을 연결합니다. 노트 완성 5문항의 정답 유일성·순서·단어 제한과 문장별 전체 번역을 검토했습니다.", "audio": "audio/d20261124-p4.mp3", "duration": 135.04, "segments": [{"text": "Today I'll use a hypothetical university dining hall to show how researchers can separate the length of a wait from the experience of waiting. Imagine that students complain about lunchtime queues. Managers might assume they need more people serving food, yet observation could reveal a different problem. In our example, meals were handed over quickly, while customers accumulated just before payment. Adding another cook would therefore have done little to shorten the queue. Before testing any improvement to information, the team had to identify that bottleneck and keep the number of open tills constant.", "ko": "오늘은 가상의 대학 식당을 예로 들어, 연구자가 실제 대기시간과 기다림의 경험을 어떻게 구분할 수 있는지 설명하겠습니다. 학생들이 점심시간 줄에 불만을 제기한다고 가정해 보세요. 관리자는 음식을 나눠 주는 인력을 늘려야 한다고 생각할 수 있지만, 관찰해 보면 다른 문제가 드러날 수도 있습니다. 이 예시에서는 음식 전달은 빨랐지만, 결제 직전에 손님이 몰렸습니다. 따라서 조리사를 한 명 더 배치해도 줄을 줄이는 데 큰 도움이 되지 않았을 것입니다. 정보 제공 방식을 개선하는 실험에 앞서, 연구팀은 이 병목 지점을 파악하고 운영하는 계산대 수를 일정하게 유지해야 했습니다.", "translationMode": "full", "audio": "audio/d20261124-p4-s1.mp3", "start": 0, "end": 34.972}, {"text": "The measurement began at a line marked on the floor. As each person crossed it, an assistant issued a ticket bearing the current time. The tickets were collected at the till, allowing the team to calculate the actual wait without asking customers to watch a clock. Keeping the ticket also prevented the same customer from being counted twice if they briefly stepped out of line. Lunch periods were divided into equal blocks, and the two versions of the display were alternated between blocks. That reduced the risk of confusing a display effect with a particularly busy period.", "ko": "측정은 바닥에 표시한 선에서 시작했습니다. 각 사람이 그 선을 지날 때 조사 보조원이 현재 시간이 찍힌 표를 나눠 줬습니다. 계산대에서 표를 회수했기 때문에, 손님에게 시계를 보라고 하지 않고도 실제 대기시간을 계산할 수 있었습니다. 잠시 줄에서 나갔다 돌아온 손님이 같은 표를 가지고 있으면, 동일인을 두 번 집계하는 일도 방지할 수 있었습니다. 점심시간을 길이가 같은 구간으로 나누고, 구간마다 두 가지 안내 화면을 번갈아 표시했습니다. 이렇게 하면 안내 화면의 효과를 유난히 붐비는 시간대의 영향과 혼동할 위험이 줄어듭니다.", "translationMode": "full", "audio": "audio/d20261124-p4-s2.mp3", "start": 34.972, "end": 67.712}, {"text": "Both displays gave an estimate in minutes, calculated from the number of customers ahead. One also used a colour to indicate how uncertain that estimate was. This was not a warning about the temperature of the food or the availability of a dish. Immediately after paying, customers completed a short questionnaire about their experience. The largest difference between the two groups concerned uncertainty: people who saw the extra information felt better able to judge whether they would be late. Their estimates of how long they had personally waited, however, were similar.", "ko": "두 화면은 모두 앞서 기다리는 손님 수를 바탕으로 예상 대기시간을 분 단위로 안내했습니다. 한 화면에서는 예상치의 불확실성이 어느 정도인지를 색깔로도 표시했습니다. 그 표시는 음식 온도나 특정 메뉴의 품절 여부에 관한 경고가 아니었습니다. 결제 직후 손님들은 이용 경험에 관한 짧은 설문에 응답했습니다. 두 집단 사이에서 가장 큰 차이를 보인 항목은 불확실성이었습니다. 추가 정보를 본 사람들은 자신이 늦을지를 더 잘 판단할 수 있다고 느꼈습니다. 하지만 자신이 실제로 얼마나 기다렸는지 추정한 시간은 두 집단이 비슷했습니다.", "translationMode": "full", "audio": "audio/d20261124-p4-s3.mp3", "start": 67.712, "end": 101.34}, {"text": "The example illustrates a useful distinction. An information system may improve confidence without making a service faster. It also creates a new responsibility. If the forecast is repeatedly wrong, a clear display could simply communicate misleading information more efficiently. Before expanding the scheme, the researchers therefore recommended checking its accuracy under different levels of demand. They proposed repeating those checks during the term, rather than assuming that a calculation developed on a quiet day would remain reliable when the dining hall filled up.", "ko": "이 예시는 중요한 구분을 보여 줍니다. 정보 시스템은 서비스 속도를 높이지 않고도 이용자의 확신을 높일 수 있습니다. 동시에 새로운 책임도 생깁니다. 예상이 반복해서 틀린다면, 보기 쉬운 화면이 잘못된 정보를 더 효율적으로 전달하는 결과만 낳을 수도 있습니다. 그래서 연구자들은 확대 도입에 앞서, 수요 수준이 달라질 때 예상치의 정확도를 확인하도록 권고했습니다. 한산한 날에 만든 계산 방식이 식당이 가득 찼을 때도 계속 믿을 만할 것이라고 가정하는 대신, 학기 중에 그 검증을 반복하자고 제안했습니다.", "translationMode": "full", "audio": "audio/d20261124-p4-s4.mp3", "start": 101.34, "end": 135.04}], "questions": [{"id": "d20261124-p4-q1", "segment": 0, "prompt": "The main bottleneck occurred just before ______.", "answer": "payment", "evidence": "customers accumulated just before payment", "why": "음식 전달은 빨랐고, 결제 직전에 손님이 쌓이는 것이 병목 지점이었습니다.", "pair": ["main bottleneck", "customers accumulated just before payment"], "trap": "음식을 만드는 조리사를 늘리는 것은 확인된 결제 병목을 직접 해소하지 못합니다.", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}, {"id": "d20261124-p4-q2", "segment": 1, "prompt": "Actual waiting times were calculated using time-stamped ______.", "answer": "tickets", "evidence": "an assistant issued a ticket bearing the current time", "why": "현재 시간이 찍힌 표를 나눠 주고 계산대에서 회수해 실제 대기시간을 계산합니다. 문항의 복수형 문맥에 맞춰 tickets로 답합니다.", "pair": ["time-stamped tickets", "a ticket bearing the current time"], "trap": "손님이 직접 시계를 보는 방식이 아니라 표에 기록된 시간을 사용합니다.", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}, {"id": "d20261124-p4-q3", "segment": 2, "prompt": "The second display used a ______ to show the reliability of its estimate.", "answer": "colour", "evidence": "One also used a colour to indicate how uncertain that estimate was.", "why": "추가 화면에서는 예상 대기시간의 불확실성을 색깔로 표시합니다. 확실성의 정도는 예상치의 신뢰성과 연결됩니다.", "pair": ["show the reliability of its estimate", "indicate how uncertain that estimate was"], "trap": "색깔은 음식의 온도나 메뉴의 품절 여부를 표시하는 것이 아닙니다.", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}, {"id": "d20261124-p4-q4", "segment": 2, "prompt": "The largest reported difference between the groups was in their sense of ______.", "answer": "uncertainty", "evidence": "The largest difference between the two groups concerned uncertainty", "why": "설문에서 가장 큰 집단 차이는 불확실성에 관한 것이며, 본인이 얼마나 기다렸는지의 추정치는 비슷했습니다.", "pair": ["largest reported difference between the groups", "largest difference between the two groups"], "trap": "개인이 추정한 실제 대기시간은 집단 간 비슷하다고 하므로, 그 항목을 개선 효과로 해석하지 않습니다.", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}, {"id": "d20261124-p4-q5", "segment": 3, "prompt": "Before wider use, the researchers advised testing the forecast’s ______ at different demand levels.", "answer": "accuracy", "evidence": "recommended checking its accuracy under different levels of demand", "why": "화면 확대 도입 전에 수요 수준별 예상치의 정확도를 검증하도록 권고했습니다.", "pair": ["before wider use", "Before expanding the scheme"], "trap": "한산한 날의 계산 방식이 혼잡할 때도 신뢰할 만하다고 가정하지 않고 학기 중 반복 검증을 권합니다.", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "연속된 학술 강의에서 명시적으로 가상의 서비스 실험을 설명합니다. 결제 병목과 인력, 시간표를 통한 실제 대기 측정, 색상으로 표시한 불확실성, 설문 집단 비교, 수요별 예측 정확도 검증을 순서대로 파악해야 합니다.", "items": [{"qid": "d20261124-p4-q1", "skill": "서비스 과정의 병목 위치 파악", "paraphrase": "“main bottleneck”는 대본의 “customers accumulated just before payment”와 연결됩니다. 음식 전달은 빨랐고, 결제 직전에 손님이 쌓이는 것이 병목 지점이었습니다.", "distractor": "음식을 만드는 조리사를 늘리는 것은 확인된 결제 병목을 직접 해소하지 못합니다.", "distractorEvidence": "Adding another cook would therefore have done little to shorten the queue."}, {"qid": "d20261124-p4-q2", "skill": "측정 도구와 시간 기록 방식 연결", "paraphrase": "“time-stamped tickets”는 대본의 “a ticket bearing the current time”와 연결됩니다. 현재 시간이 찍힌 표를 나눠 주고 계산대에서 회수해 실제 대기시간을 계산합니다. 문항의 복수형 문맥에 맞춰 tickets로 답합니다.", "distractor": "손님이 직접 시계를 보는 방식이 아니라 표에 기록된 시간을 사용합니다.", "distractorEvidence": "without asking customers to watch a clock"}, {"qid": "d20261124-p4-q3", "skill": "추가 시각 정보가 나타내는 의미 식별", "paraphrase": "“show the reliability of its estimate”는 대본의 “indicate how uncertain that estimate was”와 연결됩니다. 추가 화면에서는 예상 대기시간의 불확실성을 색깔로 표시합니다. 확실성의 정도는 예상치의 신뢰성과 연결됩니다.", "distractor": "색깔은 음식의 온도나 메뉴의 품절 여부를 표시하는 것이 아닙니다.", "distractorEvidence": "This was not a warning about the temperature of the food or the availability of a dish."}, {"qid": "d20261124-p4-q4", "skill": "설문 결과의 차이와 유사성 구분", "paraphrase": "“largest reported difference between the groups”는 대본의 “largest difference between the two groups”와 연결됩니다. 설문에서 가장 큰 집단 차이는 불확실성에 관한 것이며, 본인이 얼마나 기다렸는지의 추정치는 비슷했습니다.", "distractor": "개인이 추정한 실제 대기시간은 집단 간 비슷하다고 하므로, 그 항목을 개선 효과로 해석하지 않습니다.", "distractorEvidence": "Their estimates of how long they had personally waited, however, were similar."}, {"qid": "d20261124-p4-q5", "skill": "확대 도입 전 검증 대상과 조건 파악", "paraphrase": "“before wider use”는 대본의 “Before expanding the scheme”와 연결됩니다. 화면 확대 도입 전에 수요 수준별 예상치의 정확도를 검증하도록 권고했습니다.", "distractor": "한산한 날의 계산 방식이 혼잡할 때도 신뢰할 만하다고 가정하지 않고 학기 중 반복 검증을 권합니다.", "distractorEvidence": "rather than assuming that a calculation developed on a quiet day would remain reliable"}]}}], "fingerprint": "fa82e4adb1e2d4cf2e4885efc15363ee3b02b401d4b56c3b9330f099396710d2", "publishedAt": "2026-11-19T20:07:15.193Z"}
+{
+  "date": "2026-11-24",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261124-p4",
+      "part": 4,
+      "title": "Evaluating waiting-time information in a dining hall",
+      "context": "가상의 대학 식당 사례로 대기시간 안내의 효과를 측정하고 확대 도입 전 정확도를 검증하는 방법을 설명하는 강의입니다.",
+      "source": "Original IELTS-style practice using an explicitly hypothetical university dining-hall study",
+      "qualityReview": "단일 화자가 병목 식별, 실제 대기시간 측정, 안내 화면 비교와 결과 해석, 예측 검증을 연결합니다. 노트 완성 5문항의 정답 유일성·순서·단어 제한과 문장별 전체 번역을 검토했습니다.",
+      "audio": "audio/d20261124-p4-v2.mp3",
+      "duration": 135.18,
+      "segments": [
+        {
+          "text": "Today I'll use a hypothetical university dining hall to show how researchers can separate the length of a wait from the experience of waiting. Imagine that students complain about lunchtime queues. Managers might assume they need more people serving food, yet observation could reveal a different problem. In our example, meals were handed over quickly, while customers accumulated just before payment. Adding another cook would therefore have done little to shorten the queue. Before testing any improvement to information, the team had to identify that bottleneck and keep the number of open tills constant.",
+          "ko": "오늘은 가상의 대학 식당을 예로 들어, 연구자가 실제 대기시간과 기다림의 경험을 어떻게 구분할 수 있는지 설명하겠습니다. 학생들이 점심시간 줄에 불만을 제기한다고 가정해 보세요. 관리자는 음식을 나눠 주는 인력을 늘려야 한다고 생각할 수 있지만, 관찰해 보면 다른 문제가 드러날 수도 있습니다. 이 예시에서는 음식 전달은 빨랐지만, 결제 직전에 손님이 몰렸습니다. 따라서 조리사를 한 명 더 배치해도 줄을 줄이는 데 큰 도움이 되지 않았을 것입니다. 정보 제공 방식을 개선하는 실험에 앞서, 연구팀은 이 병목 지점을 파악하고 운영하는 계산대 수를 일정하게 유지해야 했습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261124-p4-v2-s1.mp3",
+          "start": 0,
+          "end": 37.052
+        },
+        {
+          "text": "The measurement began at a line marked on the floor. As each person crossed it, an assistant issued a ticket bearing the current time. The tickets were collected at the till, allowing the team to calculate the actual wait without asking customers to watch a clock. Keeping the ticket also prevented the same customer from being counted twice if they briefly stepped out of line. Lunch periods were divided into equal blocks, and the two versions of the display were alternated between blocks. That reduced the risk of confusing a display effect with a particularly busy period.",
+          "ko": "측정은 바닥에 표시한 선에서 시작했습니다. 각 사람이 그 선을 지날 때 조사 보조원이 현재 시간이 찍힌 표를 나눠 줬습니다. 계산대에서 표를 회수했기 때문에, 손님에게 시계를 보라고 하지 않고도 실제 대기시간을 계산할 수 있었습니다. 잠시 줄에서 나갔다 돌아온 손님이 같은 표를 가지고 있으면, 동일인을 두 번 집계하는 일도 방지할 수 있었습니다. 점심시간을 길이가 같은 구간으로 나누고, 구간마다 두 가지 안내 화면을 번갈아 표시했습니다. 이렇게 하면 안내 화면의 효과를 유난히 붐비는 시간대의 영향과 혼동할 위험이 줄어듭니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261124-p4-v2-s2.mp3",
+          "start": 37.052,
+          "end": 68.99
+        },
+        {
+          "text": "Both displays gave an estimate in minutes, calculated from the number of customers ahead. One also used a colour to indicate how uncertain that estimate was. This was not a warning about the temperature of the food or the availability of a dish. Immediately after paying, customers completed a short questionnaire about their experience. The largest difference between the two groups concerned uncertainty: people who saw the extra information felt better able to judge whether they would be late. Their estimates of how long they had personally waited, however, were similar.",
+          "ko": "두 화면은 모두 앞서 기다리는 손님 수를 바탕으로 예상 대기시간을 분 단위로 안내했습니다. 한 화면에서는 예상치의 불확실성이 어느 정도인지를 색깔로도 표시했습니다. 그 표시는 음식 온도나 특정 메뉴의 품절 여부에 관한 경고가 아니었습니다. 결제 직후 손님들은 이용 경험에 관한 짧은 설문에 응답했습니다. 두 집단 사이에서 가장 큰 차이를 보인 항목은 불확실성이었습니다. 추가 정보를 본 사람들은 자신이 늦을지를 더 잘 판단할 수 있다고 느꼈습니다. 하지만 자신이 실제로 얼마나 기다렸는지 추정한 시간은 두 집단이 비슷했습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261124-p4-v2-s3.mp3",
+          "start": 68.99,
+          "end": 101.713
+        },
+        {
+          "text": "The example illustrates a useful distinction. An information system may improve confidence without making a service faster. It also creates a new responsibility. If the forecast is repeatedly wrong, a clear display could simply communicate misleading information more efficiently. Before expanding the scheme, the researchers therefore recommended checking its accuracy under different levels of demand. They proposed repeating those checks during the term, rather than assuming that a calculation developed on a quiet day would remain reliable when the dining hall filled up.",
+          "ko": "이 예시는 중요한 구분을 보여 줍니다. 정보 시스템은 서비스 속도를 높이지 않고도 이용자의 확신을 높일 수 있습니다. 동시에 새로운 책임도 생깁니다. 예상이 반복해서 틀린다면, 보기 쉬운 화면이 잘못된 정보를 더 효율적으로 전달하는 결과만 낳을 수도 있습니다. 그래서 연구자들은 확대 도입에 앞서, 수요 수준이 달라질 때 예상치의 정확도를 확인하도록 권고했습니다. 한산한 날에 만든 계산 방식이 식당이 가득 찼을 때도 계속 믿을 만할 것이라고 가정하는 대신, 학기 중에 그 검증을 반복하자고 제안했습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261124-p4-v2-s4.mp3",
+          "start": 101.713,
+          "end": 135.179
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261124-p4-q1",
+          "segment": 0,
+          "prompt": "The main bottleneck occurred just before ______.",
+          "answer": "payment",
+          "evidence": "customers accumulated just before payment",
+          "why": "음식 전달은 빨랐고, 결제 직전에 손님이 쌓이는 것이 병목 지점이었습니다.",
+          "pair": [
+            "main bottleneck",
+            "customers accumulated just before payment"
+          ],
+          "trap": "음식을 만드는 조리사를 늘리는 것은 확인된 결제 병목을 직접 해소하지 못합니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261124-p4-q2",
+          "segment": 1,
+          "prompt": "Actual waiting times were calculated using time-stamped ______.",
+          "answer": "tickets",
+          "evidence": "an assistant issued a ticket bearing the current time",
+          "why": "현재 시간이 찍힌 표를 나눠 주고 계산대에서 회수해 실제 대기시간을 계산합니다. 문항의 복수형 문맥에 맞춰 tickets로 답합니다.",
+          "pair": [
+            "time-stamped tickets",
+            "a ticket bearing the current time"
+          ],
+          "trap": "손님이 직접 시계를 보는 방식이 아니라 표에 기록된 시간을 사용합니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261124-p4-q3",
+          "segment": 2,
+          "prompt": "The second display used a ______ to show the reliability of its estimate.",
+          "answer": "colour",
+          "evidence": "One also used a colour to indicate how uncertain that estimate was.",
+          "why": "추가 화면에서는 예상 대기시간의 불확실성을 색깔로 표시합니다. 확실성의 정도는 예상치의 신뢰성과 연결됩니다.",
+          "pair": [
+            "show the reliability of its estimate",
+            "indicate how uncertain that estimate was"
+          ],
+          "trap": "색깔은 음식의 온도나 메뉴의 품절 여부를 표시하는 것이 아닙니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261124-p4-q4",
+          "segment": 2,
+          "prompt": "The largest reported difference between the groups was in their sense of ______.",
+          "answer": "uncertainty",
+          "evidence": "The largest difference between the two groups concerned uncertainty",
+          "why": "설문에서 가장 큰 집단 차이는 불확실성에 관한 것이며, 본인이 얼마나 기다렸는지의 추정치는 비슷했습니다.",
+          "pair": [
+            "largest reported difference between the groups",
+            "largest difference between the two groups"
+          ],
+          "trap": "개인이 추정한 실제 대기시간은 집단 간 비슷하다고 하므로, 그 항목을 개선 효과로 해석하지 않습니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261124-p4-q5",
+          "segment": 3,
+          "prompt": "Before wider use, the researchers advised testing the forecast’s ______ at different demand levels.",
+          "answer": "accuracy",
+          "evidence": "recommended checking its accuracy under different levels of demand",
+          "why": "화면 확대 도입 전에 수요 수준별 예상치의 정확도를 검증하도록 권고했습니다.",
+          "pair": [
+            "before wider use",
+            "Before expanding the scheme"
+          ],
+          "trap": "한산한 날의 계산 방식이 혼잡할 때도 신뢰할 만하다고 가정하지 않고 학기 중 반복 검증을 권합니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "연속된 학술 강의에서 명시적으로 가상의 서비스 실험을 설명합니다. 결제 병목과 인력, 시간표를 통한 실제 대기 측정, 색상으로 표시한 불확실성, 설문 집단 비교, 수요별 예측 정확도 검증을 순서대로 파악해야 합니다.",
+        "items": [
+          {
+            "qid": "d20261124-p4-q1",
+            "skill": "서비스 과정의 병목 위치 파악",
+            "paraphrase": "“main bottleneck”는 대본의 “customers accumulated just before payment”와 연결됩니다. 음식 전달은 빨랐고, 결제 직전에 손님이 쌓이는 것이 병목 지점이었습니다.",
+            "distractor": "음식을 만드는 조리사를 늘리는 것은 확인된 결제 병목을 직접 해소하지 못합니다.",
+            "distractorEvidence": "Adding another cook would therefore have done little to shorten the queue."
+          },
+          {
+            "qid": "d20261124-p4-q2",
+            "skill": "측정 도구와 시간 기록 방식 연결",
+            "paraphrase": "“time-stamped tickets”는 대본의 “a ticket bearing the current time”와 연결됩니다. 현재 시간이 찍힌 표를 나눠 주고 계산대에서 회수해 실제 대기시간을 계산합니다. 문항의 복수형 문맥에 맞춰 tickets로 답합니다.",
+            "distractor": "손님이 직접 시계를 보는 방식이 아니라 표에 기록된 시간을 사용합니다.",
+            "distractorEvidence": "without asking customers to watch a clock"
+          },
+          {
+            "qid": "d20261124-p4-q3",
+            "skill": "추가 시각 정보가 나타내는 의미 식별",
+            "paraphrase": "“show the reliability of its estimate”는 대본의 “indicate how uncertain that estimate was”와 연결됩니다. 추가 화면에서는 예상 대기시간의 불확실성을 색깔로 표시합니다. 확실성의 정도는 예상치의 신뢰성과 연결됩니다.",
+            "distractor": "색깔은 음식의 온도나 메뉴의 품절 여부를 표시하는 것이 아닙니다.",
+            "distractorEvidence": "This was not a warning about the temperature of the food or the availability of a dish."
+          },
+          {
+            "qid": "d20261124-p4-q4",
+            "skill": "설문 결과의 차이와 유사성 구분",
+            "paraphrase": "“largest reported difference between the groups”는 대본의 “largest difference between the two groups”와 연결됩니다. 설문에서 가장 큰 집단 차이는 불확실성에 관한 것이며, 본인이 얼마나 기다렸는지의 추정치는 비슷했습니다.",
+            "distractor": "개인이 추정한 실제 대기시간은 집단 간 비슷하다고 하므로, 그 항목을 개선 효과로 해석하지 않습니다.",
+            "distractorEvidence": "Their estimates of how long they had personally waited, however, were similar."
+          },
+          {
+            "qid": "d20261124-p4-q5",
+            "skill": "확대 도입 전 검증 대상과 조건 파악",
+            "paraphrase": "“before wider use”는 대본의 “Before expanding the scheme”와 연결됩니다. 화면 확대 도입 전에 수요 수준별 예상치의 정확도를 검증하도록 권고했습니다.",
+            "distractor": "한산한 날의 계산 방식이 혼잡할 때도 신뢰할 만하다고 가정하지 않고 학기 중 반복 검증을 권합니다.",
+            "distractorEvidence": "rather than assuming that a calculation developed on a quiet day would remain reliable"
+          }
+        ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "M",
+          "voice": "north"
+        }
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "north"
+        ],
+        "lengthScale": {
+          "A": 1.46
+        }
+      }
+    }
+  ],
+  "fingerprint": "fa82e4adb1e2d4cf2e4885efc15363ee3b02b401d4b56c3b9330f099396710d2",
+  "publishedAt": "2026-11-19T20:07:15.193Z"
+}

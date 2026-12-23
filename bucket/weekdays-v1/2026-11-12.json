@@ -1,1 +1,189 @@
-{"date": "2026-11-12", "schemaVersion": 2, "tracks": [{"id": "d20261112-p4", "part": 4, "title": "How snow cover changes soil conditions", "context": "눈이 토양을 단열하는 원리와 적설 깊이·구조를 구분한 비교 실험을 설명하는 강의입니다.", "source": "Original IELTS-style practice with an illustrative field trial", "qualityReview": "단일 화자의 학술 강의입니다. 적설 구조와 단열의 원인, 실험 통제, 측정 방법 및 재결빙의 영향을 순서대로 설명합니다. 단어 한 개로 완성하는 문항 5개와 전체 문장별 번역을 검토했습니다.", "audio": "audio/d20261112-p4.mp3", "duration": 121.24, "segments": [{"text": "When we hear that a field has been covered by snow for weeks, we tend to assume that the ground underneath must be colder than an exposed field. In this lecture, I want to explain why the reverse can occur. The important thing about fresh snow is its structure. The crystals touch at relatively few points, leaving numerous pockets between them. These pockets contain air, which transfers heat rather poorly when it is held still. As a result, warmth stored in the ground escapes more slowly than it would from bare soil.", "ko": "들판이 몇 주 동안 눈에 덮여 있었다고 들으면, 우리는 그 아래 땅이 눈에 덮이지 않은 들판보다 더 차가울 것이라고 생각하기 쉽습니다. 이번 강의에서는 왜 그 반대의 일이 일어날 수 있는지 설명하겠습니다. 새로 내린 눈에서 중요한 것은 그 구조입니다. 눈 결정은 비교적 적은 지점에서 서로 맞닿기 때문에 그 사이에 수많은 빈 공간이 생깁니다. 이 빈 공간에는 공기가 들어 있는데, 공기는 움직이지 않을 때 열을 잘 전달하지 못합니다. 그 결과, 땅에 저장된 열은 눈이 없는 토양에서보다 더 느리게 빠져나갑니다.", "translationMode": "full", "audio": "audio/d20261112-p4-s1.mp3", "start": 0, "end": 32.935}, {"text": "To separate the effect of snow depth from the effect of its structure, our team prepared two neighbouring plots with identical depths of snow. We left one plot alone and pressed down the snow on the other. We then topped up the compressed layer so that both surfaces were at the same height. Before the trial, we had to make sure the sites would receive comparable amounts of sunlight. We ruled out the edge of the field because shadows from a nearby fence moved across it during the afternoon.", "ko": "눈 깊이의 영향과 눈 구조의 영향을 구분하기 위해, 우리 연구팀은 눈 깊이가 동일한 인접 시험구 두 곳을 마련했습니다. 한 시험구는 그대로 두고 다른 시험구의 눈은 눌렀습니다. 그런 다음 눌러 다진 층에 눈을 더 채워 두 표면의 높이를 같게 맞췄습니다. 실험에 앞서 두 장소에 비슷한 양의 햇빛이 들어오는지 확인해야 했습니다. 들판 가장자리는 오후에 인근 울타리의 그림자가 그 위를 지나가기 때문에 제외했습니다.", "translationMode": "full", "audio": "audio/d20261112-p4-s2.mp3", "start": 32.935, "end": 61.767}, {"text": "Rather than clearing the snow each morning to take a reading, we buried sensors just below the soil surface before the first snowfall. Each device sent its readings to a recorder at regular intervals. That way, we could see what happened during the night without disturbing either plot. On clear nights, the sharpest falls in soil temperature were recorded beneath the compressed snow. Pressing the crystals together had reduced the spaces between them, giving heat a more direct path towards the surface.", "ko": "매일 아침 눈을 치우고 측정하는 대신, 첫눈이 내리기 전에 토양 표면 바로 아래에 센서를 묻었습니다. 각 장치는 일정한 간격으로 측정값을 기록 장치에 보냈습니다. 그렇게 하면 어느 시험구도 건드리지 않고 밤사이에 어떤 일이 일어났는지 확인할 수 있었습니다. 맑은 밤에는 다져진 눈 아래에서 토양 온도가 가장 급격히 떨어졌습니다. 눈 결정을 서로 밀착시키자 결정 사이의 공간이 줄었고, 열이 표면을 향해 더 직접적으로 이동할 수 있었습니다.", "translationMode": "full", "audio": "audio/d20261112-p4-s3.mp3", "start": 61.767, "end": 92.741}, {"text": "Later in the trial, a brief thaw complicated the comparison. Meltwater travelled downwards and froze again near the base of the snow. In both plots it formed a thin sheet of ice. This was quite different from the original loose cover. It blocked much of the movement of gases between the soil and the atmosphere, even though there was still plenty of snow above it. That is why a measurement of depth alone tells us very little about conditions at ground level.", "ko": "실험 후반에는 잠시 기온이 올라 눈이 녹으면서 비교가 복잡해졌습니다. 녹은 물은 아래로 내려가 눈층 바닥 부근에서 다시 얼었습니다. 두 시험구 모두에서 그 물이 얇은 얼음층을 만들었습니다. 이 얼음층은 처음에 쌓여 있던 성긴 눈과 상당히 달랐습니다. 그 위에 눈이 여전히 많이 쌓여 있었지만, 얼음층은 토양과 대기 사이의 기체 이동을 상당 부분 막았습니다. 그래서 눈의 깊이만 측정해서는 지표면의 상태를 거의 알 수 없습니다.", "translationMode": "full", "audio": "audio/d20261112-p4-s4.mp3", "start": 92.741, "end": 121.237}], "questions": [{"id": "d20261112-p4-q1", "segment": 0, "prompt": "Fresh snow: ______ trapped in spaces between crystals slows heat loss.", "answer": "air", "evidence": "These pockets contain air", "why": "눈 결정 사이 빈 공간에 갇힌 공기가 열의 이동을 늦춥니다.", "pair": ["trapped in spaces between crystals", "These pockets contain air"], "trap": "", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}, {"id": "d20261112-p4-q2", "segment": 1, "prompt": "To test the effect of snow structure, both plots had the same snow ______.", "answer": "depth", "evidence": "two neighbouring plots with identical depths of snow", "why": "눈의 구조만 비교하기 위해 두 시험구의 눈 깊이를 같게 맞췄습니다.", "pair": ["the same snow depth", "identical depths of snow"], "trap": "", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}, {"id": "d20261112-p4-q3", "segment": 1, "prompt": "The field edge was unsuitable because a nearby ______ cast moving shadows.", "answer": "fence", "evidence": "shadows from a nearby fence moved across it", "why": "울타리 그림자가 오후에 들판 가장자리를 가로질러 일조 조건이 달라질 수 있었습니다.", "pair": ["a nearby fence cast moving shadows", "shadows from a nearby fence moved across it"], "trap": "", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}, {"id": "d20261112-p4-q4", "segment": 2, "prompt": "To take readings without moving the snow, the team placed ______ under the soil surface.", "answer": "sensors", "evidence": "we buried sensors just below the soil surface", "why": "눈을 치우지 않고 측정하기 위해 지표면 바로 아래에 센서를 묻었습니다.", "pair": ["placed under the soil surface", "buried just below the soil surface"], "trap": "", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}, {"id": "d20261112-p4-q5", "segment": 3, "prompt": "Meltwater refroze into a layer of ______ that restricted gas exchange.", "answer": "ice", "evidence": "In both plots it formed a thin sheet of ice.", "why": "녹은 물이 다시 얼어 얇은 얼음층을 형성했고, 이 층이 기체 이동을 막았습니다.", "pair": ["restricted gas exchange", "blocked much of the movement of gases"], "trap": "", "type": "completion", "format": "note-completion", "tag": "강의 노트 완성 · ONE WORD ONLY", "limit": 1}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "한 화자가 단열 원리에서 적설 구조의 비교 실험으로 넘어가고, 재결빙으로 인한 기체 교환의 변화까지 설명합니다. 개념, 통제 변수, 장소 제외 사유, 측정 장비와 물질 변화의 순서를 따라야 합니다.", "items": [{"qid": "d20261112-p4-q1", "skill": "눈의 구조와 단열 효과의 연결", "paraphrase": "“trapped in spaces between crystals”는 “These pockets contain air”에 해당합니다. 눈 결정 사이 빈 공간에 갇힌 공기가 열의 이동을 늦춥니다.", "distractor": "", "distractorEvidence": ""}, {"qid": "d20261112-p4-q2", "skill": "실험에서 일정하게 유지한 변수 식별", "paraphrase": "“the same snow depth”는 “identical depths of snow”에 해당합니다. 눈의 구조만 비교하기 위해 두 시험구의 눈 깊이를 같게 맞췄습니다.", "distractor": "", "distractorEvidence": ""}, {"qid": "d20261112-p4-q3", "skill": "조사 지점 제외 사유에서 그림자의 출처 파악", "paraphrase": "“a nearby fence cast moving shadows”는 “shadows from a nearby fence moved across it”에 해당합니다. 울타리 그림자가 오후에 들판 가장자리를 가로질러 일조 조건이 달라질 수 있었습니다.", "distractor": "", "distractorEvidence": ""}, {"qid": "d20261112-p4-q4", "skill": "측정 장비와 배치 위치 구분", "paraphrase": "“placed under the soil surface”는 “buried just below the soil surface”에 해당합니다. 눈을 치우지 않고 측정하기 위해 지표면 바로 아래에 센서를 묻었습니다.", "distractor": "", "distractorEvidence": ""}, {"qid": "d20261112-p4-q5", "skill": "재결빙 과정과 결과 연결", "paraphrase": "“restricted gas exchange”는 “blocked much of the movement of gases”에 해당합니다. 녹은 물이 다시 얼어 얇은 얼음층을 형성했고, 이 층이 기체 이동을 막았습니다.", "distractor": "", "distractorEvidence": ""}]}}], "fingerprint": "9c2583e8c40c29c7f81b9b09150e7cabc36fbb44e6d33245f40ab8aff7689759", "publishedAt": "2026-11-09T19:59:17.116Z"}
+{
+  "date": "2026-11-12",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261112-p4",
+      "part": 4,
+      "title": "How snow cover changes soil conditions",
+      "context": "눈이 토양을 단열하는 원리와 적설 깊이·구조를 구분한 비교 실험을 설명하는 강의입니다.",
+      "source": "Original IELTS-style practice with an illustrative field trial",
+      "qualityReview": "단일 화자의 학술 강의입니다. 적설 구조와 단열의 원인, 실험 통제, 측정 방법 및 재결빙의 영향을 순서대로 설명합니다. 단어 한 개로 완성하는 문항 5개와 전체 문장별 번역을 검토했습니다.",
+      "audio": "audio/d20261112-p4.mp3",
+      "duration": 121.24,
+      "segments": [
+        {
+          "text": "When we hear that a field has been covered by snow for weeks, we tend to assume that the ground underneath must be colder than an exposed field. In this lecture, I want to explain why the reverse can occur. The important thing about fresh snow is its structure. The crystals touch at relatively few points, leaving numerous pockets between them. These pockets contain air, which transfers heat rather poorly when it is held still. As a result, warmth stored in the ground escapes more slowly than it would from bare soil.",
+          "ko": "들판이 몇 주 동안 눈에 덮여 있었다고 들으면, 우리는 그 아래 땅이 눈에 덮이지 않은 들판보다 더 차가울 것이라고 생각하기 쉽습니다. 이번 강의에서는 왜 그 반대의 일이 일어날 수 있는지 설명하겠습니다. 새로 내린 눈에서 중요한 것은 그 구조입니다. 눈 결정은 비교적 적은 지점에서 서로 맞닿기 때문에 그 사이에 수많은 빈 공간이 생깁니다. 이 빈 공간에는 공기가 들어 있는데, 공기는 움직이지 않을 때 열을 잘 전달하지 못합니다. 그 결과, 땅에 저장된 열은 눈이 없는 토양에서보다 더 느리게 빠져나갑니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261112-p4-s1.mp3",
+          "start": 0,
+          "end": 32.935
+        },
+        {
+          "text": "To separate the effect of snow depth from the effect of its structure, our team prepared two neighbouring plots with identical depths of snow. We left one plot alone and pressed down the snow on the other. We then topped up the compressed layer so that both surfaces were at the same height. Before the trial, we had to make sure the sites would receive comparable amounts of sunlight. We ruled out the edge of the field because shadows from a nearby fence moved across it during the afternoon.",
+          "ko": "눈 깊이의 영향과 눈 구조의 영향을 구분하기 위해, 우리 연구팀은 눈 깊이가 동일한 인접 시험구 두 곳을 마련했습니다. 한 시험구는 그대로 두고 다른 시험구의 눈은 눌렀습니다. 그런 다음 눌러 다진 층에 눈을 더 채워 두 표면의 높이를 같게 맞췄습니다. 실험에 앞서 두 장소에 비슷한 양의 햇빛이 들어오는지 확인해야 했습니다. 들판 가장자리는 오후에 인근 울타리의 그림자가 그 위를 지나가기 때문에 제외했습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261112-p4-s2.mp3",
+          "start": 32.935,
+          "end": 61.767
+        },
+        {
+          "text": "Rather than clearing the snow each morning to take a reading, we buried sensors just below the soil surface before the first snowfall. Each device sent its readings to a recorder at regular intervals. That way, we could see what happened during the night without disturbing either plot. On clear nights, the sharpest falls in soil temperature were recorded beneath the compressed snow. Pressing the crystals together had reduced the spaces between them, giving heat a more direct path towards the surface.",
+          "ko": "매일 아침 눈을 치우고 측정하는 대신, 첫눈이 내리기 전에 토양 표면 바로 아래에 센서를 묻었습니다. 각 장치는 일정한 간격으로 측정값을 기록 장치에 보냈습니다. 그렇게 하면 어느 시험구도 건드리지 않고 밤사이에 어떤 일이 일어났는지 확인할 수 있었습니다. 맑은 밤에는 다져진 눈 아래에서 토양 온도가 가장 급격히 떨어졌습니다. 눈 결정을 서로 밀착시키자 결정 사이의 공간이 줄었고, 열이 표면을 향해 더 직접적으로 이동할 수 있었습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261112-p4-s3.mp3",
+          "start": 61.767,
+          "end": 92.741
+        },
+        {
+          "text": "Later in the trial, a brief thaw complicated the comparison. Meltwater travelled downwards and froze again near the base of the snow. In both plots it formed a thin sheet of ice. This was quite different from the original loose cover. It blocked much of the movement of gases between the soil and the atmosphere, even though there was still plenty of snow above it. That is why a measurement of depth alone tells us very little about conditions at ground level.",
+          "ko": "실험 후반에는 잠시 기온이 올라 눈이 녹으면서 비교가 복잡해졌습니다. 녹은 물은 아래로 내려가 눈층 바닥 부근에서 다시 얼었습니다. 두 시험구 모두에서 그 물이 얇은 얼음층을 만들었습니다. 이 얼음층은 처음에 쌓여 있던 성긴 눈과 상당히 달랐습니다. 그 위에 눈이 여전히 많이 쌓여 있었지만, 얼음층은 토양과 대기 사이의 기체 이동을 상당 부분 막았습니다. 그래서 눈의 깊이만 측정해서는 지표면의 상태를 거의 알 수 없습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261112-p4-s4.mp3",
+          "start": 92.741,
+          "end": 121.237
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261112-p4-q1",
+          "segment": 0,
+          "prompt": "Fresh snow: ______ trapped in spaces between crystals slows heat loss.",
+          "answer": "air",
+          "evidence": "These pockets contain air",
+          "why": "눈 결정 사이 빈 공간에 갇힌 공기가 열의 이동을 늦춥니다.",
+          "pair": [
+            "trapped in spaces between crystals",
+            "These pockets contain air"
+          ],
+          "trap": "",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261112-p4-q2",
+          "segment": 1,
+          "prompt": "To test the effect of snow structure, both plots had the same snow ______.",
+          "answer": "depth",
+          "evidence": "two neighbouring plots with identical depths of snow",
+          "why": "눈의 구조만 비교하기 위해 두 시험구의 눈 깊이를 같게 맞췄습니다.",
+          "pair": [
+            "the same snow depth",
+            "identical depths of snow"
+          ],
+          "trap": "",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261112-p4-q3",
+          "segment": 1,
+          "prompt": "The field edge was unsuitable because a nearby ______ cast moving shadows.",
+          "answer": "fence",
+          "evidence": "shadows from a nearby fence moved across it",
+          "why": "울타리 그림자가 오후에 들판 가장자리를 가로질러 일조 조건이 달라질 수 있었습니다.",
+          "pair": [
+            "a nearby fence cast moving shadows",
+            "shadows from a nearby fence moved across it"
+          ],
+          "trap": "",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261112-p4-q4",
+          "segment": 2,
+          "prompt": "To take readings without moving the snow, the team placed ______ under the soil surface.",
+          "answer": "sensors",
+          "evidence": "we buried sensors just below the soil surface",
+          "why": "눈을 치우지 않고 측정하기 위해 지표면 바로 아래에 센서를 묻었습니다.",
+          "pair": [
+            "placed under the soil surface",
+            "buried just below the soil surface"
+          ],
+          "trap": "",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261112-p4-q5",
+          "segment": 3,
+          "prompt": "Meltwater refroze into a layer of ______ that restricted gas exchange.",
+          "answer": "ice",
+          "evidence": "In both plots it formed a thin sheet of ice.",
+          "why": "녹은 물이 다시 얼어 얇은 얼음층을 형성했고, 이 층이 기체 이동을 막았습니다.",
+          "pair": [
+            "restricted gas exchange",
+            "blocked much of the movement of gases"
+          ],
+          "trap": "",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "한 화자가 단열 원리에서 적설 구조의 비교 실험으로 넘어가고, 재결빙으로 인한 기체 교환의 변화까지 설명합니다. 개념, 통제 변수, 장소 제외 사유, 측정 장비와 물질 변화의 순서를 따라야 합니다.",
+        "items": [
+          {
+            "qid": "d20261112-p4-q1",
+            "skill": "눈의 구조와 단열 효과의 연결",
+            "paraphrase": "“trapped in spaces between crystals”는 “These pockets contain air”에 해당합니다. 눈 결정 사이 빈 공간에 갇힌 공기가 열의 이동을 늦춥니다.",
+            "distractor": "",
+            "distractorEvidence": ""
+          },
+          {
+            "qid": "d20261112-p4-q2",
+            "skill": "실험에서 일정하게 유지한 변수 식별",
+            "paraphrase": "“the same snow depth”는 “identical depths of snow”에 해당합니다. 눈의 구조만 비교하기 위해 두 시험구의 눈 깊이를 같게 맞췄습니다.",
+            "distractor": "",
+            "distractorEvidence": ""
+          },
+          {
+            "qid": "d20261112-p4-q3",
+            "skill": "조사 지점 제외 사유에서 그림자의 출처 파악",
+            "paraphrase": "“a nearby fence cast moving shadows”는 “shadows from a nearby fence moved across it”에 해당합니다. 울타리 그림자가 오후에 들판 가장자리를 가로질러 일조 조건이 달라질 수 있었습니다.",
+            "distractor": "",
+            "distractorEvidence": ""
+          },
+          {
+            "qid": "d20261112-p4-q4",
+            "skill": "측정 장비와 배치 위치 구분",
+            "paraphrase": "“placed under the soil surface”는 “buried just below the soil surface”에 해당합니다. 눈을 치우지 않고 측정하기 위해 지표면 바로 아래에 센서를 묻었습니다.",
+            "distractor": "",
+            "distractorEvidence": ""
+          },
+          {
+            "qid": "d20261112-p4-q5",
+            "skill": "재결빙 과정과 결과 연결",
+            "paraphrase": "“restricted gas exchange”는 “blocked much of the movement of gases”에 해당합니다. 녹은 물이 다시 얼어 얇은 얼음층을 형성했고, 이 층이 기체 이동을 막았습니다.",
+            "distractor": "",
+            "distractorEvidence": ""
+          }
+        ]
+      }
+    }
+  ],
+  "fingerprint": "9c2583e8c40c29c7f81b9b09150e7cabc36fbb44e6d33245f40ab8aff7689759",
+  "publishedAt": "2026-11-09T19:59:17.116Z"
+}

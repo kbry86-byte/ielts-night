@@ -1,1 +1,237 @@
-{"date": "2026-11-17", "schemaVersion": 2, "tracks": [{"id": "d20261117-p3", "part": 3, "title": "Comparing recall after reading and listening", "context": "세 학생이 짧은 이야기를 읽거나 들은 뒤 기억하는 내용을 비교하는 심리학 과제를 설계합니다.", "source": "Original IELTS-style practice", "qualityReview": "세 학생의 심리학 과제 협의입니다. 정답이 나오는 순서, 대안 및 실제 선택 이유, 문장별 전체 번역을 검토했습니다.", "audio": "audio/d20261117-p3.mp3", "duration": 134.69, "segments": [{"text": "A: For our psychology project, I was going to compare how much of a short story people remember after reading it on paper or hearing it through headphones. We could give them a list of names and ask which ones appeared in the story.\nB: Didn't almost everyone get the names right in the pilot? I think we'd learn more by asking people to put five events in the order they happened. Someone can remember who was in the story and still be quite confused about what happened first.\nA: True. Let's make sequence our main measure. We can still ask about names as a warm-up, but we won't count those answers.", "ko": "A: 심리학 과제로, 사람들이 짧은 이야기를 종이로 읽었을 때와 헤드폰으로 들었을 때 얼마나 기억하는지 비교하려고 했어. 이름 목록을 주고 그중 어떤 이름이 이야기에 나왔는지 물어볼 수 있겠지.\nB: 예비 실험에서 거의 모두 이름을 맞히지 않았어? 사건 다섯 개를 실제로 일어난 순서대로 배열하게 하면 더 많은 걸 알 수 있을 것 같아. 누가 이야기에 나왔는지는 기억해도 무엇이 먼저 일어났는지는 꽤 헷갈릴 수 있잖아.\nA: 맞아. 사건 순서를 주요 측정 지표로 삼자. 이름은 준비 문제로 물어볼 수 있지만, 그 답은 점수에 넣지 말자.", "translationMode": "full", "audio": "audio/d20261117-p3-s1.mp3", "start": 0, "end": 37.668}, {"text": "B: I thought of using the story we read in last term's seminar. It has a recording already, and there aren't any unusual words to explain.\nC: That's handy, but some of our volunteers took that seminar. They might know the ending before we start. Could you write a story of about the same length and record it yourself? That would give both groups something unfamiliar.\nB: Yes, I can do that. I'll keep the language simple enough for people to follow on the first go.", "ko": "B: 지난 학기 세미나에서 읽은 이야기를 쓰려고 했어. 이미 녹음본이 있고, 따로 설명해야 할 낯선 단어도 없어.\nC: 편하긴 하겠지만, 자원자 중 일부가 그 세미나를 들었잖아. 시작하기 전부터 결말을 알고 있을 수도 있어. 비슷한 길이로 이야기를 하나 써서 직접 녹음할 수 있겠어? 그러면 두 집단 모두 처음 접하는 이야기를 받게 되겠지.\nB: 응, 할 수 있어. 처음 읽거나 듣는 것만으로도 줄거리를 따라갈 수 있게 표현은 충분히 쉽게 쓸게.", "translationMode": "full", "audio": "audio/d20261117-p3-s2.mp3", "start": 37.668, "end": 70.992}, {"text": "A: Should we give the readers the same number of minutes as the recording lasts? A couple of people in the pilot finished reading very quickly.\nC: A time limit sounds fair, but it might put slower readers under pressure. Let them finish at their own pace. We should stop them going back through the text, though, since the listeners won't be able to replay the recording.\nA: Right. So one pass for everyone, even if the time varies.", "ko": "A: 읽는 참가자들에게 녹음 길이만큼 시간을 줘야 할까? 예비 실험에서는 두어 명이 아주 빨리 읽었어.\nC: 시간 제한이 공평하게 들리지만, 읽는 속도가 느린 참가자에게는 부담을 줄 수 있어. 각자 속도에 맞춰 끝까지 읽게 하자. 다만 듣는 참가자는 녹음을 다시 재생할 수 없으니, 읽는 참가자도 앞부분으로 돌아가 다시 읽지 못하게 해야 해.\nA: 알겠어. 걸리는 시간이 달라도 모두 한 번씩만 접하는 거구나.", "translationMode": "full", "audio": "audio/d20261117-p3-s3.mp3", "start": 70.992, "end": 101.172}, {"text": "B: We were going to collect the answers online the following day. Is that still the plan?\nA: If they're at home, they could talk about the story with someone from the other group. Let's get them to do the task before they leave the room. That means we'll only be looking at what they can recall straight away.\nC: Exactly. In the report, make it clear we can't say which format helps people remember for longer. We can still compare immediate recall, which is a useful question in its own right.", "ko": "B: 답은 다음 날 온라인으로 받기로 했잖아. 그 계획은 그대로야?\nA: 집에 가면 다른 집단에 속한 사람과 그 이야기를 나눌 수 있잖아. 방을 나가기 전에 과제를 하게 하자. 그러면 방금 접한 이야기에서 무엇을 떠올릴 수 있는지만 보는 거야.\nC: 맞아. 어느 형식이 더 오래 기억하는 데 도움이 되는지는 판단할 수 없다고 보고서에 명확히 쓰자. 그래도 즉각적인 회상은 비교할 수 있고, 그 자체로 의미 있는 연구 질문이야.", "translationMode": "full", "audio": "audio/d20261117-p3-s4.mp3", "start": 101.172, "end": 134.688}], "questions": [{"id": "d20261117-p3-q1", "segment": 0, "prompt": "What will the students use as their main measure?", "options": ["A. Recognition of characters’ names", "B. Recall of the sequence of events", "C. Understanding of the characters’ motives"], "answer": "B", "evidence": "Let's make sequence our main measure.", "why": "사건 다섯 개를 실제 일어난 순서대로 배열하는 과제가 주 지표입니다.", "pair": ["recall of the sequence of events", "put five events in the order they happened"], "trap": "이름 문제는 준비용으로만 사용하며 점수에 반영하지 않습니다. 동기 이해를 평가한다는 언급도 없습니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261117-p3-q2", "segment": 1, "prompt": "Why do they decide to use a newly written story?", "options": ["A. To make sure the recording is a suitable length", "B. To replace a story containing difficult vocabulary", "C. To avoid giving some volunteers an advantage"], "answer": "C", "evidence": "That would give both groups something unfamiliar.", "why": "지난 학기 세미나에 참여한 일부 자원자가 결말을 이미 알 수 있으므로, 모두 처음 접하는 이야기를 사용합니다.", "pair": ["avoid giving some volunteers an advantage", "give both groups something unfamiliar"], "trap": "기존 이야기는 어려운 단어가 없고 녹음도 이미 있습니다. 교체 이유는 어휘나 녹음 길이가 아니라 일부 참가자의 사전 지식입니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261117-p3-q3", "segment": 2, "prompt": "What rule do they agree on for participants?", "options": ["A. They can read or listen to the story just once.", "B. They must finish the story in the same amount of time.", "C. They can revisit difficult sections of the story."], "answer": "A", "evidence": "So one pass for everyone, even if the time varies.", "why": "소요 시간은 다를 수 있지만, 모두 이야기를 한 번만 접하도록 합니다.", "pair": ["read or listen to the story just once", "one pass for everyone"], "trap": "동일한 시간 제한은 느리게 읽는 사람에게 부담이 됩니다. 다시 읽기와 다시 듣기도 허용하지 않습니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261117-p3-q4", "segment": 3, "prompt": "Why does A suggest collecting answers before participants leave?", "options": ["A. To avoid technical problems with an online task", "B. To prevent participants discussing the material in advance", "C. To make it easier to check that everybody has answered"], "answer": "B", "evidence": "they could talk about the story with someone from the other group.", "why": "방을 나가기 전에 답하게 하면 다른 집단 참가자와 이야기를 나눠 답에 영향을 받는 일을 막을 수 있습니다.", "pair": ["discussing the material in advance", "talk about the story with someone from the other group"], "trap": "다음 날 온라인 응답은 원래 계획이었습니다. 변경 이유로 기술 문제나 답안 제출 확인을 들지 않았습니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261117-p3-q5", "segment": 3, "prompt": "What limitation will the report acknowledge?", "options": ["A. The task cannot compare reading and listening.", "B. The findings apply only to people who read quickly.", "C. The study cannot show how well memories last."], "answer": "C", "evidence": "we can't say which format helps people remember for longer.", "why": "직후 회상은 비교할 수 있지만, 어느 형식에서 기억이 더 오래 지속되는지는 판단할 수 없습니다.", "pair": ["how well memories last", "which format helps people remember for longer"], "trap": "읽기와 듣기 간 즉각적인 회상은 비교할 수 있습니다. 읽는 속도가 빠른 사람에게만 결과를 적용한다는 한계는 언급되지 않습니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "학생들은 이름 인식에서 사건 순서 회상으로 측정 지표를 바꾸고, 익숙한 세미나 자료 대신 창작 이야기를 채택합니다. 동일한 시간 제한 대신 한 번만 접하는 조건으로 통제하고, 다음 날 조사에서 즉시 조사로 바꾸면서 장기 회상에 대한 결론을 유보합니다.", "items": [{"qid": "d20261117-p3-q1", "skill": "예비 실험 이후 수정된 핵심 측정 지표 파악", "paraphrase": "“recall of the sequence of events”는 대본의 “put five events in the order they happened”로 전달됩니다. 사건 다섯 개를 실제 일어난 순서대로 배열하는 과제가 주 지표입니다.", "distractor": "이름 문제는 준비용으로만 사용하며 점수에 반영하지 않습니다. 동기 이해를 평가한다는 언급도 없습니다.", "distractorEvidence": "We can still ask about names as a warm-up, but we won't count those answers."}, {"qid": "d20261117-p3-q2", "skill": "자료 교체를 결정한 이유와 경쟁 정보 구분", "paraphrase": "“avoid giving some volunteers an advantage”는 대본의 “give both groups something unfamiliar”로 전달됩니다. 지난 학기 세미나에 참여한 일부 자원자가 결말을 이미 알 수 있으므로, 모두 처음 접하는 이야기를 사용합니다.", "distractor": "기존 이야기는 어려운 단어가 없고 녹음도 이미 있습니다. 교체 이유는 어휘나 녹음 길이가 아니라 일부 참가자의 사전 지식입니다.", "distractorEvidence": "They might know the ending before we start."}, {"qid": "d20261117-p3-q3", "skill": "시간 조건과 이야기 노출 횟수 구분", "paraphrase": "“read or listen to the story just once”는 대본의 “one pass for everyone”로 전달됩니다. 소요 시간은 다를 수 있지만, 모두 이야기를 한 번만 접하도록 합니다.", "distractor": "동일한 시간 제한은 느리게 읽는 사람에게 부담이 됩니다. 다시 읽기와 다시 듣기도 허용하지 않습니다.", "distractorEvidence": "Let them finish at their own pace."}, {"qid": "d20261117-p3-q4", "skill": "변경된 답안 수집 시점의 직접적인 이유 파악", "paraphrase": "“discussing the material in advance”는 대본의 “talk about the story with someone from the other group”로 전달됩니다. 방을 나가기 전에 답하게 하면 다른 집단 참가자와 이야기를 나눠 답에 영향을 받는 일을 막을 수 있습니다.", "distractor": "다음 날 온라인 응답은 원래 계획이었습니다. 변경 이유로 기술 문제나 답안 제출 확인을 들지 않았습니다.", "distractorEvidence": "We were going to collect the answers online the following day."}, {"qid": "d20261117-p3-q5", "skill": "측정 가능한 결과와 해석 범위의 한계 구별", "paraphrase": "“how well memories last”는 대본의 “which format helps people remember for longer”로 전달됩니다. 직후 회상은 비교할 수 있지만, 어느 형식에서 기억이 더 오래 지속되는지는 판단할 수 없습니다.", "distractor": "읽기와 듣기 간 즉각적인 회상은 비교할 수 있습니다. 읽는 속도가 빠른 사람에게만 결과를 적용한다는 한계는 언급되지 않습니다.", "distractorEvidence": "We can still compare immediate recall"}]}}], "fingerprint": "64c300e0af75d6b19f763d8daf121bd878c5332d7fc58ae9fe775f1c349ddbb3", "publishedAt": "2026-11-12T20:05:44.623Z"}
+{
+  "date": "2026-11-17",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261117-p3",
+      "part": 3,
+      "title": "Comparing recall after reading and listening",
+      "context": "세 학생이 짧은 이야기를 읽거나 들은 뒤 기억하는 내용을 비교하는 심리학 과제를 설계합니다.",
+      "source": "Original IELTS-style practice",
+      "qualityReview": "세 학생의 심리학 과제 협의입니다. 정답이 나오는 순서, 대안 및 실제 선택 이유, 문장별 전체 번역을 검토했습니다.",
+      "audio": "audio/d20261117-p3-v2.mp3",
+      "duration": 131.82,
+      "segments": [
+        {
+          "text": "A: For our psychology project, I was going to compare how much of a short story people remember after reading it on paper or hearing it through headphones. We could give them a list of names and ask which ones appeared in the story.\nB: Didn't almost everyone get the names right in the pilot? I think we'd learn more by asking people to put five events in the order they happened. Someone can remember who was in the story and still be quite confused about what happened first.\nA: True. Let's make sequence our main measure. We can still ask about names as a warm-up, but we won't count those answers.",
+          "ko": "A: 심리학 과제로, 사람들이 짧은 이야기를 종이로 읽었을 때와 헤드폰으로 들었을 때 얼마나 기억하는지 비교하려고 했어. 이름 목록을 주고 그중 어떤 이름이 이야기에 나왔는지 물어볼 수 있겠지.\nB: 예비 실험에서 거의 모두 이름을 맞히지 않았어? 사건 다섯 개를 실제로 일어난 순서대로 배열하게 하면 더 많은 걸 알 수 있을 것 같아. 누가 이야기에 나왔는지는 기억해도 무엇이 먼저 일어났는지는 꽤 헷갈릴 수 있잖아.\nA: 맞아. 사건 순서를 주요 측정 지표로 삼자. 이름은 준비 문제로 물어볼 수 있지만, 그 답은 점수에 넣지 말자.",
+          "translationMode": "full",
+          "audio": "audio/d20261117-p3-v2-s1.mp3",
+          "start": 0,
+          "end": 40.253
+        },
+        {
+          "text": "B: I thought of using the story we read in last term's seminar. It has a recording already, and there aren't any unusual words to explain.\nC: That's handy, but some of our volunteers took that seminar. They might know the ending before we start. Could you write a story of about the same length and record it yourself? That would give both groups something unfamiliar.\nB: Yes, I can do that. I'll keep the language simple enough for people to follow on the first go.",
+          "ko": "B: 지난 학기 세미나에서 읽은 이야기를 쓰려고 했어. 이미 녹음본이 있고, 따로 설명해야 할 낯선 단어도 없어.\nC: 편하긴 하겠지만, 자원자 중 일부가 그 세미나를 들었잖아. 시작하기 전부터 결말을 알고 있을 수도 있어. 비슷한 길이로 이야기를 하나 써서 직접 녹음할 수 있겠어? 그러면 두 집단 모두 처음 접하는 이야기를 받게 되겠지.\nB: 응, 할 수 있어. 처음 읽거나 듣는 것만으로도 줄거리를 따라갈 수 있게 표현은 충분히 쉽게 쓸게.",
+          "translationMode": "full",
+          "audio": "audio/d20261117-p3-v2-s2.mp3",
+          "start": 40.253,
+          "end": 71.133
+        },
+        {
+          "text": "A: Should we give the readers the same number of minutes as the recording lasts? A couple of people in the pilot finished reading very quickly.\nC: A time limit sounds fair, but it might put slower readers under pressure. Let them finish at their own pace. We should stop them going back through the text, though, since the listeners won't be able to replay the recording.\nA: Right. So one pass for everyone, even if the time varies.",
+          "ko": "A: 읽는 참가자들에게 녹음 길이만큼 시간을 줘야 할까? 예비 실험에서는 두어 명이 아주 빨리 읽었어.\nC: 시간 제한이 공평하게 들리지만, 읽는 속도가 느린 참가자에게는 부담을 줄 수 있어. 각자 속도에 맞춰 끝까지 읽게 하자. 다만 듣는 참가자는 녹음을 다시 재생할 수 없으니, 읽는 참가자도 앞부분으로 돌아가 다시 읽지 못하게 해야 해.\nA: 알겠어. 걸리는 시간이 달라도 모두 한 번씩만 접하는 거구나.",
+          "translationMode": "full",
+          "audio": "audio/d20261117-p3-v2-s3.mp3",
+          "start": 71.133,
+          "end": 100.225
+        },
+        {
+          "text": "B: We were going to collect the answers online the following day. Is that still the plan?\nA: If they're at home, they could talk about the story with someone from the other group. Let's get them to do the task before they leave the room. That means we'll only be looking at what they can recall straight away.\nC: Exactly. In the report, make it clear we can't say which format helps people remember for longer. We can still compare immediate recall, which is a useful question in its own right.",
+          "ko": "B: 답은 다음 날 온라인으로 받기로 했잖아. 그 계획은 그대로야?\nA: 집에 가면 다른 집단에 속한 사람과 그 이야기를 나눌 수 있잖아. 방을 나가기 전에 과제를 하게 하자. 그러면 방금 접한 이야기에서 무엇을 떠올릴 수 있는지만 보는 거야.\nC: 맞아. 어느 형식이 더 오래 기억하는 데 도움이 되는지는 판단할 수 없다고 보고서에 명확히 쓰자. 그래도 즉각적인 회상은 비교할 수 있고, 그 자체로 의미 있는 연구 질문이야.",
+          "translationMode": "full",
+          "audio": "audio/d20261117-p3-v2-s4.mp3",
+          "start": 100.225,
+          "end": 131.82
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261117-p3-q1",
+          "segment": 0,
+          "prompt": "What will the students use as their main measure?",
+          "options": [
+            "A. Recognition of characters’ names",
+            "B. Recall of the sequence of events",
+            "C. Understanding of the characters’ motives"
+          ],
+          "answer": "B",
+          "evidence": "Let's make sequence our main measure.",
+          "why": "사건 다섯 개를 실제 일어난 순서대로 배열하는 과제가 주 지표입니다.",
+          "pair": [
+            "recall of the sequence of events",
+            "put five events in the order they happened"
+          ],
+          "trap": "이름 문제는 준비용으로만 사용하며 점수에 반영하지 않습니다. 동기 이해를 평가한다는 언급도 없습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261117-p3-q2",
+          "segment": 1,
+          "prompt": "Why do they decide to use a newly written story?",
+          "options": [
+            "A. To make sure the recording is a suitable length",
+            "B. To replace a story containing difficult vocabulary",
+            "C. To avoid giving some volunteers an advantage"
+          ],
+          "answer": "C",
+          "evidence": "That would give both groups something unfamiliar.",
+          "why": "지난 학기 세미나에 참여한 일부 자원자가 결말을 이미 알 수 있으므로, 모두 처음 접하는 이야기를 사용합니다.",
+          "pair": [
+            "avoid giving some volunteers an advantage",
+            "give both groups something unfamiliar"
+          ],
+          "trap": "기존 이야기는 어려운 단어가 없고 녹음도 이미 있습니다. 교체 이유는 어휘나 녹음 길이가 아니라 일부 참가자의 사전 지식입니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261117-p3-q3",
+          "segment": 2,
+          "prompt": "What rule do they agree on for participants?",
+          "options": [
+            "A. They can read or listen to the story just once.",
+            "B. They must finish the story in the same amount of time.",
+            "C. They can revisit difficult sections of the story."
+          ],
+          "answer": "A",
+          "evidence": "So one pass for everyone, even if the time varies.",
+          "why": "소요 시간은 다를 수 있지만, 모두 이야기를 한 번만 접하도록 합니다.",
+          "pair": [
+            "read or listen to the story just once",
+            "one pass for everyone"
+          ],
+          "trap": "동일한 시간 제한은 느리게 읽는 사람에게 부담이 됩니다. 다시 읽기와 다시 듣기도 허용하지 않습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261117-p3-q4",
+          "segment": 3,
+          "prompt": "Why does A suggest collecting answers before participants leave?",
+          "options": [
+            "A. To avoid technical problems with an online task",
+            "B. To prevent participants discussing the material in advance",
+            "C. To make it easier to check that everybody has answered"
+          ],
+          "answer": "B",
+          "evidence": "they could talk about the story with someone from the other group.",
+          "why": "방을 나가기 전에 답하게 하면 다른 집단 참가자와 이야기를 나눠 답에 영향을 받는 일을 막을 수 있습니다.",
+          "pair": [
+            "discussing the material in advance",
+            "talk about the story with someone from the other group"
+          ],
+          "trap": "다음 날 온라인 응답은 원래 계획이었습니다. 변경 이유로 기술 문제나 답안 제출 확인을 들지 않았습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261117-p3-q5",
+          "segment": 3,
+          "prompt": "What limitation will the report acknowledge?",
+          "options": [
+            "A. The task cannot compare reading and listening.",
+            "B. The findings apply only to people who read quickly.",
+            "C. The study cannot show how well memories last."
+          ],
+          "answer": "C",
+          "evidence": "we can't say which format helps people remember for longer.",
+          "why": "직후 회상은 비교할 수 있지만, 어느 형식에서 기억이 더 오래 지속되는지는 판단할 수 없습니다.",
+          "pair": [
+            "how well memories last",
+            "which format helps people remember for longer"
+          ],
+          "trap": "읽기와 듣기 간 즉각적인 회상은 비교할 수 있습니다. 읽는 속도가 빠른 사람에게만 결과를 적용한다는 한계는 언급되지 않습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "학생들은 이름 인식에서 사건 순서 회상으로 측정 지표를 바꾸고, 익숙한 세미나 자료 대신 창작 이야기를 채택합니다. 동일한 시간 제한 대신 한 번만 접하는 조건으로 통제하고, 다음 날 조사에서 즉시 조사로 바꾸면서 장기 회상에 대한 결론을 유보합니다.",
+        "items": [
+          {
+            "qid": "d20261117-p3-q1",
+            "skill": "예비 실험 이후 수정된 핵심 측정 지표 파악",
+            "paraphrase": "“recall of the sequence of events”는 대본의 “put five events in the order they happened”로 전달됩니다. 사건 다섯 개를 실제 일어난 순서대로 배열하는 과제가 주 지표입니다.",
+            "distractor": "이름 문제는 준비용으로만 사용하며 점수에 반영하지 않습니다. 동기 이해를 평가한다는 언급도 없습니다.",
+            "distractorEvidence": "We can still ask about names as a warm-up, but we won't count those answers."
+          },
+          {
+            "qid": "d20261117-p3-q2",
+            "skill": "자료 교체를 결정한 이유와 경쟁 정보 구분",
+            "paraphrase": "“avoid giving some volunteers an advantage”는 대본의 “give both groups something unfamiliar”로 전달됩니다. 지난 학기 세미나에 참여한 일부 자원자가 결말을 이미 알 수 있으므로, 모두 처음 접하는 이야기를 사용합니다.",
+            "distractor": "기존 이야기는 어려운 단어가 없고 녹음도 이미 있습니다. 교체 이유는 어휘나 녹음 길이가 아니라 일부 참가자의 사전 지식입니다.",
+            "distractorEvidence": "They might know the ending before we start."
+          },
+          {
+            "qid": "d20261117-p3-q3",
+            "skill": "시간 조건과 이야기 노출 횟수 구분",
+            "paraphrase": "“read or listen to the story just once”는 대본의 “one pass for everyone”로 전달됩니다. 소요 시간은 다를 수 있지만, 모두 이야기를 한 번만 접하도록 합니다.",
+            "distractor": "동일한 시간 제한은 느리게 읽는 사람에게 부담이 됩니다. 다시 읽기와 다시 듣기도 허용하지 않습니다.",
+            "distractorEvidence": "Let them finish at their own pace."
+          },
+          {
+            "qid": "d20261117-p3-q4",
+            "skill": "변경된 답안 수집 시점의 직접적인 이유 파악",
+            "paraphrase": "“discussing the material in advance”는 대본의 “talk about the story with someone from the other group”로 전달됩니다. 방을 나가기 전에 답하게 하면 다른 집단 참가자와 이야기를 나눠 답에 영향을 받는 일을 막을 수 있습니다.",
+            "distractor": "다음 날 온라인 응답은 원래 계획이었습니다. 변경 이유로 기술 문제나 답안 제출 확인을 들지 않았습니다.",
+            "distractorEvidence": "We were going to collect the answers online the following day."
+          },
+          {
+            "qid": "d20261117-p3-q5",
+            "skill": "측정 가능한 결과와 해석 범위의 한계 구별",
+            "paraphrase": "“how well memories last”는 대본의 “which format helps people remember for longer”로 전달됩니다. 직후 회상은 비교할 수 있지만, 어느 형식에서 기억이 더 오래 지속되는지는 판단할 수 없습니다.",
+            "distractor": "읽기와 듣기 간 즉각적인 회상은 비교할 수 있습니다. 읽는 속도가 빠른 사람에게만 결과를 적용한다는 한계는 언급되지 않습니다.",
+            "distractorEvidence": "We can still compare immediate recall"
+          }
+        ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "M",
+          "voice": "p247"
+        },
+        "B": {
+          "gender": "F",
+          "voice": "sof8886"
+        },
+        "C": {
+          "gender": "F",
+          "voice": "p268"
+        }
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "p247",
+          "sof8886",
+          "p268"
+        ],
+        "lengthScale": {
+          "A": 1.52,
+          "B": 1.35,
+          "C": 1.25
+        }
+      }
+    }
+  ],
+  "fingerprint": "64c300e0af75d6b19f763d8daf121bd878c5332d7fc58ae9fe775f1c349ddbb3",
+  "publishedAt": "2026-11-12T20:05:44.623Z"
+}

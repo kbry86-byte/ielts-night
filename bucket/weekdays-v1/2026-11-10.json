@@ -1,1 +1,228 @@
-{"date": "2026-11-10", "schemaVersion": 2, "tracks": [{"id": "d20261110-p2", "part": 2, "title": "A community costume exchange", "context": "직접 제작한 IELTS 형식 연습 · 지역사회 의상 교환 행사 안내", "source": "original", "qualityReview": "단일 화자의 공공행사 안내입니다. 연기 사유, 기부 표기, 휴식 공간, 봉사 인력과 잔여 의상 처리에 관한 선택형 5문항을 구성했습니다. 정답 순서·경쟁 정보·전체 문장별 번역을 검토했습니다. 공식 시험과 난도 동등성을 보증하지 않습니다.", "audio": "audio/d20261110-p2.mp3", "duration": 131.18, "segments": [{"text": "Good evening, everyone, and welcome to our first community costume exchange. I'm Elena, the event coordinator. Before you start looking through the rails, let me explain a few arrangements. Some of you registered for last month's event, which we had to postpone. We had already received plenty of costumes, and the hall was available, so neither of those was the problem. The difficulty was that several people trained to check electrical items were ill. Without them, we couldn't safely accept costumes with lights or batteries. Fortunately, they're all here tonight.\nWhen you hand over a costume, please attach a label stating which character it represents. Don't worry about identifying the maker; a lot of these outfits were made at home. We can measure garments ourselves, so a size isn't essential either. Knowing the character helps us group unfamiliar costumes correctly, particularly when they come from local theatre productions.", "ko": "여러분, 안녕하세요. 첫 지역사회 의상 교환 행사에 오신 것을 환영합니다. 저는 행사 담당자 엘레나입니다. 옷걸이에 걸린 의상들을 살펴보시기 전에 몇 가지 운영 사항을 설명드리겠습니다. 여러분 중 일부는 지난달 행사에 신청하셨지만, 저희가 행사를 연기해야 했습니다. 의상은 이미 충분히 받았고 행사장도 사용할 수 있었으므로, 그 두 가지는 문제가 아니었습니다. 문제는 전기용품 점검 교육을 받은 분들 여러 명이 아프셨다는 것입니다. 그분들 없이는 조명이나 배터리가 들어간 의상을 안전하게 받을 수 없었습니다. 다행히 오늘 밤에는 모두 오셨습니다.\n의상을 건네실 때에는 어떤 등장인물을 표현한 것인지 적은 표를 붙여 주세요. 상당수 의상이 집에서 만들어졌으므로 제작자를 밝히려고 애쓰실 필요는 없습니다. 옷의 치수는 저희가 직접 잴 수 있어 크기 표시도 필수는 아닙니다. 등장인물을 알면 생소한 의상들을 올바르게 분류하는 데 도움이 되며, 특히 지역 극단 공연에 사용된 의상일 때 그렇습니다.", "translationMode": "full", "audio": "audio/d20261110-p2-s1.mp3", "start": 0, "end": 61.496}, {"text": "Once your donation has been checked, you'll receive exchange tokens. There is no charge for admission, but tokens cannot be bought, so please don't offer cash at the desk. Before making a choice, you can use the fitting area behind the stage. The small room beside the entrance looks suitable, but we're keeping it clear for people who need a quiet place to sit. We've put screens around the stage area, and a volunteer will direct you there.\nIf you'd like to help, we're especially short of people who can repair loose fastenings. You don't need professional experience; being able to sew on a button is enough. We have plenty of helpers carrying boxes and welcoming visitors, so please leave those jobs to the existing team.", "ko": "기부하신 물품의 점검이 끝나면 교환용 토큰을 받으십니다. 입장료는 없지만 토큰은 구매하실 수 없으므로 안내대에서 현금을 내려고 하지 말아 주세요. 선택하기 전에 무대 뒤의 탈의 공간을 이용하실 수 있습니다. 입구 옆의 작은 방이 적당해 보이지만, 조용히 앉아 쉴 곳이 필요한 분들을 위해 비워 두고 있습니다. 무대 쪽 공간에는 가림막을 설치했으며 자원봉사자가 안내해 드릴 것입니다.\n도움을 주고 싶으시다면, 저희는 특히 헐거워진 잠금장치를 수선할 분들이 부족합니다. 전문 경력은 필요 없으며 단추를 달 수 있으면 충분합니다. 상자를 나르고 방문객을 맞이하는 봉사자는 충분하므로, 그 일은 기존 봉사팀에 맡겨 주세요.", "translationMode": "full", "audio": "audio/d20261110-p2-s2.mp3", "start": 61.496, "end": 107.728}, {"text": "Finally, what happens to anything left over? We considered donating everything to schools, but their storage space is limited. Instead, a theatre group has agreed to collect the remaining outfits tomorrow. They will keep them for future performances rather than sell them. Please take home any bags you brought, and enjoy finding something unexpected.", "ko": "마지막으로, 남은 물건들은 어떻게 될까요? 모든 의상을 학교에 기부하는 방안을 고려했지만, 학교의 보관 공간이 제한적입니다. 대신 한 극단이 내일 남은 의상을 수거하기로 했습니다. 극단은 판매하는 대신 앞으로의 공연에 쓰기 위해 보관할 것입니다. 가져오신 가방은 집으로 가져가 주시고, 뜻밖의 물건을 발견하는 즐거움을 누려 보세요.", "translationMode": "full", "audio": "audio/d20261110-p2-s3.mp3", "start": 107.728, "end": 131.18}], "questions": [{"id": "d20261110-p2-q1", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C", "segment": 0, "prompt": "Why was the original event postponed?", "options": ["A. Too few costumes had been donated.", "B. Qualified safety checkers were unavailable.", "C. The venue could not be used."], "answer": "B", "evidence": "several people trained to check electrical items were ill.", "why": "전기용품 점검 교육을 받은 사람들이 아파 안전 점검 인력이 없었기 때문입니다.", "pair": ["Qualified safety checkers were unavailable", "people trained to check electrical items were ill"], "trap": "의상 부족과 행사장 문제도 언급되지만 두 조건 모두 충족되었다고 명시합니다."}, {"id": "d20261110-p2-q2", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C", "segment": 0, "prompt": "What information must donors put on a label?", "options": ["A. The identity of the character", "B. The name of the costume maker", "C. The measurements of the garment"], "answer": "A", "evidence": "attach a label stating which character it represents.", "why": "표에는 의상이 표현하는 등장인물을 적어야 합니다.", "pair": ["The identity of the character", "which character it represents"], "trap": "제작자는 확인할 필요가 없고 치수는 운영진이 직접 측정하므로 필수 표시가 아닙니다."}, {"id": "d20261110-p2-q3", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C", "segment": 1, "prompt": "What is the small room beside the entrance reserved for?", "options": ["A. Trying on costumes", "B. Purchasing exchange tokens", "C. Resting away from noise"], "answer": "C", "evidence": "we're keeping it clear for people who need a quiet place to sit.", "why": "입구 옆 방은 조용히 앉아서 쉴 공간으로 확보합니다.", "pair": ["Resting away from noise", "a quiet place to sit"], "trap": "입구 옆 방이 탈의에 적당해 보인다는 말만 듣고 고르면 오답입니다. 탈의 공간은 무대 뒤입니다."}, {"id": "d20261110-p2-q4", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C", "segment": 1, "prompt": "Which volunteers are most needed tonight?", "options": ["A. People to transport donated items", "B. People to do simple sewing repairs", "C. People to greet new arrivals"], "answer": "B", "evidence": "we're especially short of people who can repair loose fastenings.", "why": "단추 등 헐거워진 잠금장치를 수선할 봉사자가 특히 부족합니다.", "pair": ["do simple sewing repairs", "repair loose fastenings"], "trap": "상자 운반과 방문객 맞이는 이미 인력이 충분해 추가로 필요한 역할이 아닙니다."}, {"id": "d20261110-p2-q5", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C", "segment": 2, "prompt": "What will happen to the remaining costumes?", "options": ["A. A theatre group will store them for later use.", "B. Schools will distribute them to pupils.", "C. They will be sold to raise money."], "answer": "A", "evidence": "They will keep them for future performances rather than sell them.", "why": "극단이 수거해 향후 공연용으로 보관합니다.", "pair": ["store them for later use", "keep them for future performances"], "trap": "학교 기부는 공간 부족으로 채택되지 않았으며 극단도 판매하지 않는다고 합니다."}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "공공행사 담당자 한 명의 자연스러운 안내. 연기 원인, 의무 안내, 공간 용도, 부족한 봉사 역할, 잔여물 처리에 대한 바꿔쓰기와 경쟁 정보를 구분합니다.", "items": [{"qid": "d20261110-p2-q1", "skill": "원인과 명시적으로 배제된 두 사유 구분하기", "paraphrase": "문항의 Qualified safety checkers were unavailable를 대본의 people trained to check electrical items were ill와 연결합니다. 전기용품 점검 교육을 받은 사람들이 아파 안전 점검 인력이 없었기 때문입니다.", "distractor": "의상 부족과 행사장 문제도 언급되지만 두 조건 모두 충족되었다고 명시합니다.", "distractorEvidence": "We had already received plenty of costumes, and the hall was available"}, {"qid": "d20261110-p2-q2", "skill": "필수 기재 사항과 선택 사항 구분하기", "paraphrase": "문항의 The identity of the character를 대본의 which character it represents와 연결합니다. 표에는 의상이 표현하는 등장인물을 적어야 합니다.", "distractor": "제작자는 확인할 필요가 없고 치수는 운영진이 직접 측정하므로 필수 표시가 아닙니다.", "distractorEvidence": "We can measure garments ourselves, so a size isn't essential either."}, {"qid": "d20261110-p2-q3", "skill": "장소의 겉보기 용도와 실제 지정 용도 구분하기", "paraphrase": "문항의 Resting away from noise를 대본의 a quiet place to sit와 연결합니다. 입구 옆 방은 조용히 앉아서 쉴 공간으로 확보합니다.", "distractor": "입구 옆 방이 탈의에 적당해 보인다는 말만 듣고 고르면 오답입니다. 탈의 공간은 무대 뒤입니다.", "distractorEvidence": "you can use the fitting area behind the stage."}, {"qid": "d20261110-p2-q4", "skill": "부족한 역할과 이미 충족된 역할을 구분하기", "paraphrase": "문항의 do simple sewing repairs를 대본의 repair loose fastenings와 연결합니다. 단추 등 헐거워진 잠금장치를 수선할 봉사자가 특히 부족합니다.", "distractor": "상자 운반과 방문객 맞이는 이미 인력이 충분해 추가로 필요한 역할이 아닙니다.", "distractorEvidence": "We have plenty of helpers carrying boxes and welcoming visitors"}, {"qid": "d20261110-p2-q5", "skill": "검토한 방안과 최종 처분 계획을 구분하기", "paraphrase": "문항의 store them for later use를 대본의 keep them for future performances와 연결합니다. 극단이 수거해 향후 공연용으로 보관합니다.", "distractor": "학교 기부는 공간 부족으로 채택되지 않았으며 극단도 판매하지 않는다고 합니다.", "distractorEvidence": "We considered donating everything to schools, but their storage space is limited."}]}, "audioReview": {"engine": "Microsoft Edge neural TTS", "voices": ["en-GB-SoniaNeural"], "rate": "-5%", "spokenWords": 328, "measuredDurationSeconds": 131.232, "approxWordsPerMinute": 150, "checks": "Full MP3 decoded with ffmpeg; aligned segment timing and five scoring keys checked. Full Korean translation and supporting evidence reviewed. No independent human listening assessment."}}], "fingerprint": "f179d27ea2c273e5b3ca3aa3c164fb6dbe30775082dc5e4cb8a1e42135c2e22b", "publishedAt": "2026-11-05T20:09:02.017Z"}
+{
+  "date": "2026-11-10",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261110-p2",
+      "part": 2,
+      "title": "A community costume exchange",
+      "context": "직접 제작한 IELTS 형식 연습 · 지역사회 의상 교환 행사 안내",
+      "source": "original",
+      "qualityReview": "단일 화자의 공공행사 안내입니다. 연기 사유, 기부 표기, 휴식 공간, 봉사 인력과 잔여 의상 처리에 관한 선택형 5문항을 구성했습니다. 정답 순서·경쟁 정보·전체 문장별 번역을 검토했습니다. 공식 시험과 난도 동등성을 보증하지 않습니다.",
+      "audio": "audio/d20261110-p2-v2.mp3",
+      "duration": 117.24,
+      "segments": [
+        {
+          "text": "Good evening, everyone, and welcome to our first community costume exchange. I'm Elena, the event coordinator. Before you start looking through the rails, let me explain a few arrangements. Some of you registered for last month's event, which we had to postpone. We had already received plenty of costumes, and the hall was available, so neither of those was the problem. The difficulty was that several people trained to check electrical items were ill. Without them, we couldn't safely accept costumes with lights or batteries. Fortunately, they're all here tonight.\nWhen you hand over a costume, please attach a label stating which character it represents. Don't worry about identifying the maker; a lot of these outfits were made at home. We can measure garments ourselves, so a size isn't essential either. Knowing the character helps us group unfamiliar costumes correctly, particularly when they come from local theatre productions.",
+          "ko": "여러분, 안녕하세요. 첫 지역사회 의상 교환 행사에 오신 것을 환영합니다. 저는 행사 담당자 엘레나입니다. 옷걸이에 걸린 의상들을 살펴보시기 전에 몇 가지 운영 사항을 설명드리겠습니다. 여러분 중 일부는 지난달 행사에 신청하셨지만, 저희가 행사를 연기해야 했습니다. 의상은 이미 충분히 받았고 행사장도 사용할 수 있었으므로, 그 두 가지는 문제가 아니었습니다. 문제는 전기용품 점검 교육을 받은 분들 여러 명이 아프셨다는 것입니다. 그분들 없이는 조명이나 배터리가 들어간 의상을 안전하게 받을 수 없었습니다. 다행히 오늘 밤에는 모두 오셨습니다.\n의상을 건네실 때에는 어떤 등장인물을 표현한 것인지 적은 표를 붙여 주세요. 상당수 의상이 집에서 만들어졌으므로 제작자를 밝히려고 애쓰실 필요는 없습니다. 옷의 치수는 저희가 직접 잴 수 있어 크기 표시도 필수는 아닙니다. 등장인물을 알면 생소한 의상들을 올바르게 분류하는 데 도움이 되며, 특히 지역 극단 공연에 사용된 의상일 때 그렇습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261110-p2-v2-s1.mp3",
+          "start": 0,
+          "end": 55.473
+        },
+        {
+          "text": "Once your donation has been checked, you'll receive exchange tokens. There is no charge for admission, but tokens cannot be bought, so please don't offer cash at the desk. Before making a choice, you can use the fitting area behind the stage. The small room beside the entrance looks suitable, but we're keeping it clear for people who need a quiet place to sit. We've put screens around the stage area, and a volunteer will direct you there.\nIf you'd like to help, we're especially short of people who can repair loose fastenings. You don't need professional experience; being able to sew on a button is enough. We have plenty of helpers carrying boxes and welcoming visitors, so please leave those jobs to the existing team.",
+          "ko": "기부하신 물품의 점검이 끝나면 교환용 토큰을 받으십니다. 입장료는 없지만 토큰은 구매하실 수 없으므로 안내대에서 현금을 내려고 하지 말아 주세요. 선택하기 전에 무대 뒤의 탈의 공간을 이용하실 수 있습니다. 입구 옆의 작은 방이 적당해 보이지만, 조용히 앉아 쉴 곳이 필요한 분들을 위해 비워 두고 있습니다. 무대 쪽 공간에는 가림막을 설치했으며 자원봉사자가 안내해 드릴 것입니다.\n도움을 주고 싶으시다면, 저희는 특히 헐거워진 잠금장치를 수선할 분들이 부족합니다. 전문 경력은 필요 없으며 단추를 달 수 있으면 충분합니다. 상자를 나르고 방문객을 맞이하는 봉사자는 충분하므로, 그 일은 기존 봉사팀에 맡겨 주세요.",
+          "translationMode": "full",
+          "audio": "audio/d20261110-p2-v2-s2.mp3",
+          "start": 55.473,
+          "end": 95.298
+        },
+        {
+          "text": "Finally, what happens to anything left over? We considered donating everything to schools, but their storage space is limited. Instead, a theatre group has agreed to collect the remaining outfits tomorrow. They will keep them for future performances rather than sell them. Please take home any bags you brought, and enjoy finding something unexpected.",
+          "ko": "마지막으로, 남은 물건들은 어떻게 될까요? 모든 의상을 학교에 기부하는 방안을 고려했지만, 학교의 보관 공간이 제한적입니다. 대신 한 극단이 내일 남은 의상을 수거하기로 했습니다. 극단은 판매하는 대신 앞으로의 공연에 쓰기 위해 보관할 것입니다. 가져오신 가방은 집으로 가져가 주시고, 뜻밖의 물건을 발견하는 즐거움을 누려 보세요.",
+          "translationMode": "full",
+          "audio": "audio/d20261110-p2-v2-s3.mp3",
+          "start": 95.298,
+          "end": 117.237
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261110-p2-q1",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C",
+          "segment": 0,
+          "prompt": "Why was the original event postponed?",
+          "options": [
+            "A. Too few costumes had been donated.",
+            "B. Qualified safety checkers were unavailable.",
+            "C. The venue could not be used."
+          ],
+          "answer": "B",
+          "evidence": "several people trained to check electrical items were ill.",
+          "why": "전기용품 점검 교육을 받은 사람들이 아파 안전 점검 인력이 없었기 때문입니다.",
+          "pair": [
+            "Qualified safety checkers were unavailable",
+            "people trained to check electrical items were ill"
+          ],
+          "trap": "의상 부족과 행사장 문제도 언급되지만 두 조건 모두 충족되었다고 명시합니다."
+        },
+        {
+          "id": "d20261110-p2-q2",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C",
+          "segment": 0,
+          "prompt": "What information must donors put on a label?",
+          "options": [
+            "A. The identity of the character",
+            "B. The name of the costume maker",
+            "C. The measurements of the garment"
+          ],
+          "answer": "A",
+          "evidence": "attach a label stating which character it represents.",
+          "why": "표에는 의상이 표현하는 등장인물을 적어야 합니다.",
+          "pair": [
+            "The identity of the character",
+            "which character it represents"
+          ],
+          "trap": "제작자는 확인할 필요가 없고 치수는 운영진이 직접 측정하므로 필수 표시가 아닙니다."
+        },
+        {
+          "id": "d20261110-p2-q3",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C",
+          "segment": 1,
+          "prompt": "What is the small room beside the entrance reserved for?",
+          "options": [
+            "A. Trying on costumes",
+            "B. Purchasing exchange tokens",
+            "C. Resting away from noise"
+          ],
+          "answer": "C",
+          "evidence": "we're keeping it clear for people who need a quiet place to sit.",
+          "why": "입구 옆 방은 조용히 앉아서 쉴 공간으로 확보합니다.",
+          "pair": [
+            "Resting away from noise",
+            "a quiet place to sit"
+          ],
+          "trap": "입구 옆 방이 탈의에 적당해 보인다는 말만 듣고 고르면 오답입니다. 탈의 공간은 무대 뒤입니다."
+        },
+        {
+          "id": "d20261110-p2-q4",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C",
+          "segment": 1,
+          "prompt": "Which volunteers are most needed tonight?",
+          "options": [
+            "A. People to transport donated items",
+            "B. People to do simple sewing repairs",
+            "C. People to greet new arrivals"
+          ],
+          "answer": "B",
+          "evidence": "we're especially short of people who can repair loose fastenings.",
+          "why": "단추 등 헐거워진 잠금장치를 수선할 봉사자가 특히 부족합니다.",
+          "pair": [
+            "do simple sewing repairs",
+            "repair loose fastenings"
+          ],
+          "trap": "상자 운반과 방문객 맞이는 이미 인력이 충분해 추가로 필요한 역할이 아닙니다."
+        },
+        {
+          "id": "d20261110-p2-q5",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C",
+          "segment": 2,
+          "prompt": "What will happen to the remaining costumes?",
+          "options": [
+            "A. A theatre group will store them for later use.",
+            "B. Schools will distribute them to pupils.",
+            "C. They will be sold to raise money."
+          ],
+          "answer": "A",
+          "evidence": "They will keep them for future performances rather than sell them.",
+          "why": "극단이 수거해 향후 공연용으로 보관합니다.",
+          "pair": [
+            "store them for later use",
+            "keep them for future performances"
+          ],
+          "trap": "학교 기부는 공간 부족으로 채택되지 않았으며 극단도 판매하지 않는다고 합니다."
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "공공행사 담당자 한 명의 자연스러운 안내. 연기 원인, 의무 안내, 공간 용도, 부족한 봉사 역할, 잔여물 처리에 대한 바꿔쓰기와 경쟁 정보를 구분합니다.",
+        "items": [
+          {
+            "qid": "d20261110-p2-q1",
+            "skill": "원인과 명시적으로 배제된 두 사유 구분하기",
+            "paraphrase": "문항의 Qualified safety checkers were unavailable를 대본의 people trained to check electrical items were ill와 연결합니다. 전기용품 점검 교육을 받은 사람들이 아파 안전 점검 인력이 없었기 때문입니다.",
+            "distractor": "의상 부족과 행사장 문제도 언급되지만 두 조건 모두 충족되었다고 명시합니다.",
+            "distractorEvidence": "We had already received plenty of costumes, and the hall was available"
+          },
+          {
+            "qid": "d20261110-p2-q2",
+            "skill": "필수 기재 사항과 선택 사항 구분하기",
+            "paraphrase": "문항의 The identity of the character를 대본의 which character it represents와 연결합니다. 표에는 의상이 표현하는 등장인물을 적어야 합니다.",
+            "distractor": "제작자는 확인할 필요가 없고 치수는 운영진이 직접 측정하므로 필수 표시가 아닙니다.",
+            "distractorEvidence": "We can measure garments ourselves, so a size isn't essential either."
+          },
+          {
+            "qid": "d20261110-p2-q3",
+            "skill": "장소의 겉보기 용도와 실제 지정 용도 구분하기",
+            "paraphrase": "문항의 Resting away from noise를 대본의 a quiet place to sit와 연결합니다. 입구 옆 방은 조용히 앉아서 쉴 공간으로 확보합니다.",
+            "distractor": "입구 옆 방이 탈의에 적당해 보인다는 말만 듣고 고르면 오답입니다. 탈의 공간은 무대 뒤입니다.",
+            "distractorEvidence": "you can use the fitting area behind the stage."
+          },
+          {
+            "qid": "d20261110-p2-q4",
+            "skill": "부족한 역할과 이미 충족된 역할을 구분하기",
+            "paraphrase": "문항의 do simple sewing repairs를 대본의 repair loose fastenings와 연결합니다. 단추 등 헐거워진 잠금장치를 수선할 봉사자가 특히 부족합니다.",
+            "distractor": "상자 운반과 방문객 맞이는 이미 인력이 충분해 추가로 필요한 역할이 아닙니다.",
+            "distractorEvidence": "We have plenty of helpers carrying boxes and welcoming visitors"
+          },
+          {
+            "qid": "d20261110-p2-q5",
+            "skill": "검토한 방안과 최종 처분 계획을 구분하기",
+            "paraphrase": "문항의 store them for later use를 대본의 keep them for future performances와 연결합니다. 극단이 수거해 향후 공연용으로 보관합니다.",
+            "distractor": "학교 기부는 공간 부족으로 채택되지 않았으며 극단도 판매하지 않는다고 합니다.",
+            "distractorEvidence": "We considered donating everything to schools, but their storage space is limited."
+          }
+        ]
+      },
+      "audioReview": {
+        "engine": "Microsoft Edge neural TTS",
+        "voices": [
+          "en-GB-SoniaNeural"
+        ],
+        "rate": "-5%",
+        "spokenWords": 328,
+        "measuredDurationSeconds": 131.232,
+        "approxWordsPerMinute": 150,
+        "checks": "Full MP3 decoded with ffmpeg; aligned segment timing and five scoring keys checked. Full Korean translation and supporting evidence reviewed. No independent human listening assessment."
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "cori"
+        }
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "cori"
+        ],
+        "lengthScale": {
+          "A": 0.99
+        }
+      }
+    }
+  ],
+  "fingerprint": "f179d27ea2c273e5b3ca3aa3c164fb6dbe30775082dc5e4cb8a1e42135c2e22b",
+  "publishedAt": "2026-11-05T20:09:02.017Z"
+}

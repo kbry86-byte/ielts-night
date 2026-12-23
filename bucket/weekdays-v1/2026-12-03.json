@@ -1,1 +1,231 @@
-{"date": "2026-12-03", "schemaVersion": 2, "tracks": [{"id": "d20261203-p3", "part": 3, "title": "Designing a study of campus parcel lockers", "context": "두 학생이 대학 택배 보관함의 이용 경험을 조사할 방법을 협의합니다.", "source": "Original IELTS-style fictional practice material", "qualityReview": "두 학생의 연구 협의. 사진 점검에서 방문 일지로, 평균 거래시간에서 실패한 시도 분석으로 방향을 바꿉니다. 정답 순서, 지시문과 근거, 전체 문장별 번역을 검토했습니다.", "audio": "audio/d20261203-p3.mp3", "duration": 134.63, "segments": [{"text": "A: We need to narrow our project on the university's parcel lockers. I suggested photographing the lockers at lunchtime for a week. We'd have something comparable across all three residences, and the fieldwork would be quick.\nB: Quick, yes, but a photograph only tells you whether anyone was there at that instant. Someone who walks away after an unsuccessful attempt won't be visible in the next picture. What if residents kept a brief diary of each visit?\nA: I was worried nobody would write much. But if we just ask them to record the outcome and the reason for their visit, that should do. Let's use diaries instead of photographs.", "ko": "A: 대학 택배 보관함 연구 범위를 좁혀야 해. 일주일 동안 점심시간마다 보관함을 찍자고 했잖아. 기숙사 세 곳에서 비교할 자료를 얻을 수 있고 현장 조사도 빨리 끝날 거야.\nB: 빠르기는 하지. 하지만 사진은 그 순간 거기에 사람이 있었는지만 알려줘. 이용에 실패해서 돌아간 사람은 다음 사진에 나오지 않을 거야. 학생들이 방문할 때마다 짧은 일지를 쓰면 어떨까?\nA: 다들 별로 쓰지 않을까 봐 걱정했어. 그래도 방문 결과와 이유만 기록하게 하면 되겠네. 사진 대신 일지를 쓰자.", "translationMode": "full", "audio": "audio/d20261203-p3-s1.mp3", "start": 0, "end": 38.381}, {"text": "A: For recruitment, I can put a sign on the busiest locker unit. We could fill our sample by Wednesday.\nB: That would mainly reach people who are already comfortable using it. I'd send the invitation with the residence newsletter, so students who collect parcels at the staffed desk get the same opportunity.\nA: Good point. Let's aim for twelve volunteers per residence, but we won't reject a residence just because its numbers are lower. What matters is recording which collection method each person normally uses.", "ko": "A: 참가자를 모집하려면 가장 붐비는 보관함에 안내문을 붙일 수 있어. 수요일까지 인원을 채울 수도 있겠어.\nB: 그러면 이미 그 보관함을 편하게 쓰는 사람들에게 주로 알려지겠지. 직원이 있는 창구에서 택배를 찾는 학생에게도 같은 기회가 가도록 기숙사 소식지에 모집 안내를 넣겠어.\nA: 좋은 지적이야. 기숙사당 열두 명을 목표로 하되 인원이 적다는 이유로 어느 기숙사를 빼지는 말자. 각 사람이 평소 어떤 수령 방식을 쓰는지 기록하는 게 중요해.", "translationMode": "full", "audio": "audio/d20261203-p3-s2.mp3", "start": 38.381, "end": 69.401}, {"text": "A: I originally thought we'd compare average transaction times. That sounds straightforward enough to report.\nB: Except that people who never open a door have no completed transaction to time. You'd get a tidy average by leaving out precisely the cases we're interested in.\nA: Right. We shouldn't make speed the headline. Let's classify the unsuccessful attempts by what stopped the visitor. We can record time separately when a pickup actually succeeds.\nB: And in the pilot, let's ask volunteers to talk through an example entry while we watch. We might discover that 'failed visit' means something different to them, especially if they go to the desk and get their parcel there.", "ko": "A: 처음엔 평균 처리 시간을 비교할 생각이었어. 보고하기에도 간단해 보이잖아.\nB: 하지만 보관함 문을 열지 못한 사람은 완료된 거래가 없으니 시간을 잴 수도 없어. 정작 관심 있는 사례를 빼고 깔끔한 평균을 얻게 되는 거지.\nA: 그렇네. 속도를 핵심 결과로 내세우면 안 되겠어. 방문자가 무엇 때문에 이용하지 못했는지에 따라 실패한 시도를 분류하자. 실제로 수령에 성공한 경우 시간은 따로 기록하고.\nB: 그리고 예비조사 때 우리가 보는 앞에서 자원자들이 예시 항목을 작성하면서 생각을 말하게 하자. 특히 창구로 가서 결국 택배를 찾은 경우에 ‘실패한 방문’의 뜻을 우리와 다르게 이해한다는 걸 발견할 수도 있어.", "translationMode": "full", "audio": "audio/d20261203-p3-s3.mp3", "start": 69.401, "end": 110.927}, {"text": "A: In the report, can we recommend which residence should get more lockers?\nB: Not from this. We'd have a snapshot of students' experiences, not delivery volumes or reliable evidence about capacity. We could suggest which steps in the collection process deserve a closer look.\nA: Fair enough. The facilities team could then decide whether to run a larger study.", "ko": "A: 보고서에서 어느 기숙사에 보관함을 추가해야 할지 권고할 수 있을까?\nB: 이 조사만으로는 안 돼. 학생들의 경험을 한 시점에서 살펴본 것일 뿐, 배송 물량이나 수용 규모에 관한 신뢰할 만한 근거는 아니니까. 대신 수령 과정의 어느 단계를 더 자세히 볼 필요가 있는지는 제안할 수 있겠어.\nA: 그 정도가 맞겠네. 그러면 시설팀이 더 큰 조사를 할지 결정할 수 있겠지.", "translationMode": "full", "audio": "audio/d20261203-p3-s4.mp3", "start": 110.927, "end": 134.633}], "questions": [{"id": "d20261203-p3-q1", "segment": 0, "prompt": "Why do the students decide to use diaries?", "answer": "A", "options": ["A. To capture visits that end without a pickup", "B. To compare the appearance of different locker units", "C. To cut the time needed for fieldwork"], "evidence": "Someone who walks away after an unsuccessful attempt won't be visible in the next picture.", "why": "일지는 수령에 실패해 떠난 방문도 기록할 수 있습니다.", "pair": ["visits that end without a pickup", "an unsuccessful attempt"], "trap": "조사가 빠르다는 점은 사진 촬영의 장점입니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261203-p3-q2", "segment": 1, "prompt": "Why does B propose advertising in the residence newsletter?", "answer": "B", "options": ["A. To reach the target number by Wednesday", "B. To include people who use another collection method", "C. To guarantee equal numbers from each residence"], "evidence": "so students who collect parcels at the staffed desk get the same opportunity", "why": "창구 이용자도 같은 모집 기회를 얻기 때문입니다.", "pair": ["people who use another collection method", "students who collect parcels at the staffed desk"], "trap": "수요일까지 인원을 채우는 것은 보관함 안내문의 장점으로 제시됩니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261203-p3-q3", "segment": 2, "prompt": "What will be the main focus of the analysis?", "answer": "C", "options": ["A. How long successful pickups take", "B. How many parcels each visitor collects", "C. The barriers behind failed attempts"], "evidence": "Let's classify the unsuccessful attempts by what stopped the visitor.", "why": "실패한 시도를 이용을 막은 원인별로 분류하는 것이 핵심입니다.", "pair": ["the barriers behind failed attempts", "what stopped the visitor"], "trap": "성공한 수령의 소요시간은 별도로 기록할 보조 자료입니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261203-p3-q4", "segment": 2, "prompt": "What is B trying to find out in the pilot?", "answer": "A", "options": ["A. Whether volunteers interpret a key label as intended", "B. Whether volunteers can operate the locker unaided", "C. Whether desk staff give consistent instructions"], "evidence": "We might discover that 'failed visit' means something different to them", "why": "참가자가 조사팀과 같은 의미로 ‘실패한 방문’을 이해하는지 살핍니다.", "pair": ["interpret a key label as intended", "means something different to them"], "trap": "창구는 표현을 다르게 이해할 수 있는 상황의 예일 뿐, 직원 안내를 평가하는 것이 아닙니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}, {"id": "d20261203-p3-q5", "segment": 3, "prompt": "What can the report reasonably recommend?", "answer": "B", "options": ["A. Which residence needs additional units", "B. Which stages of pickup need further investigation", "C. What quantity of deliveries each site can handle"], "evidence": "We could suggest which steps in the collection process deserve a closer look.", "why": "수령 과정의 어떤 단계를 추가 조사할지 제안할 수 있습니다.", "pair": ["need further investigation", "deserve a closer look"], "trap": "기숙사별 추가 설치 제안은 자료의 범위를 넘어섭니다.", "type": "choice", "format": "multiple-choice", "tag": "객관식 · Choose ONE letter, A, B or C"}], "difficultyReview": {"standard": "cambridge-17-21-v1", "referenceBooks": [17, 18, 19, 20, 21], "reviewed": true, "answerOrderChecked": true, "partFit": "두 학생의 연구 협의. 사진 점검에서 방문 일지로, 평균 거래시간에서 실패한 시도 분석으로 방향을 바꿉니다.", "items": [{"qid": "d20261203-p3-q1", "skill": "도입부에서 핵심 개념과 경쟁 정보 구별", "paraphrase": "문항의 ‘visits that end without a pickup’는 대본의 ‘an unsuccessful attempt’에 대응합니다. 일지는 수령에 실패해 떠난 방문도 기록할 수 있습니다.", "distractor": "조사가 빠르다는 점은 사진 촬영의 장점입니다.", "distractorEvidence": "the fieldwork would be quick"}, {"qid": "d20261203-p3-q2", "skill": "대안 선정 또는 절차를 뒷받침하는 이유 확인", "paraphrase": "문항의 ‘people who use another collection method’는 대본의 ‘students who collect parcels at the staffed desk’에 대응합니다. 창구 이용자도 같은 모집 기회를 얻기 때문입니다.", "distractor": "수요일까지 인원을 채우는 것은 보관함 안내문의 장점으로 제시됩니다.", "distractorEvidence": "We could fill our sample by Wednesday."}, {"qid": "d20261203-p3-q3", "skill": "자료와 분석의 용도를 구분해 핵심 세부 포착", "paraphrase": "문항의 ‘the barriers behind failed attempts’는 대본의 ‘what stopped the visitor’에 대응합니다. 실패한 시도를 이용을 막은 원인별로 분류하는 것이 핵심입니다.", "distractor": "성공한 수령의 소요시간은 별도로 기록할 보조 자료입니다.", "distractorEvidence": "We can record time separately when a pickup actually succeeds."}, {"qid": "d20261203-p3-q4", "skill": "구체적인 사례를 추상적 질문과 연결", "paraphrase": "문항의 ‘interpret a key label as intended’는 대본의 ‘means something different to them’에 대응합니다. 참가자가 조사팀과 같은 의미로 ‘실패한 방문’을 이해하는지 살핍니다.", "distractor": "창구는 표현을 다르게 이해할 수 있는 상황의 예일 뿐, 직원 안내를 평가하는 것이 아닙니다.", "distractorEvidence": "if they go to the desk and get their parcel there"}, {"qid": "d20261203-p3-q5", "skill": "결론에서 자료가 뒷받침하는 범위 파악", "paraphrase": "문항의 ‘need further investigation’는 대본의 ‘deserve a closer look’에 대응합니다. 수령 과정의 어떤 단계를 추가 조사할지 제안할 수 있습니다.", "distractor": "기숙사별 추가 설치 제안은 자료의 범위를 넘어섭니다.", "distractorEvidence": "not delivery volumes or reliable evidence about capacity"}]}, "audioGeneration": {"engine": "Piper local neural TTS", "externalScriptTransfer": false, "voices": ["alba", "alan"]}}], "fingerprint": "f819b5b607b4a32d8ee78b4c2b99b5291c18af77270122b6a8fd213a2aa737a1", "publishedAt": "2026-12-06T01:33:19.633Z"}
+{
+  "date": "2026-12-03",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261203-p3",
+      "part": 3,
+      "title": "Designing a study of campus parcel lockers",
+      "context": "두 학생이 대학 택배 보관함의 이용 경험을 조사할 방법을 협의합니다.",
+      "source": "Original IELTS-style fictional practice material",
+      "qualityReview": "두 학생의 연구 협의. 사진 점검에서 방문 일지로, 평균 거래시간에서 실패한 시도 분석으로 방향을 바꿉니다. 정답 순서, 지시문과 근거, 전체 문장별 번역을 검토했습니다.",
+      "audio": "audio/d20261203-p3-v2.mp3",
+      "duration": 125.94,
+      "segments": [
+        {
+          "text": "A: We need to narrow our project on the university's parcel lockers. I suggested photographing the lockers at lunchtime for a week. We'd have something comparable across all three residences, and the fieldwork would be quick.\nB: Quick, yes, but a photograph only tells you whether anyone was there at that instant. Someone who walks away after an unsuccessful attempt won't be visible in the next picture. What if residents kept a brief diary of each visit?\nA: I was worried nobody would write much. But if we just ask them to record the outcome and the reason for their visit, that should do. Let's use diaries instead of photographs.",
+          "ko": "A: 대학 택배 보관함 연구 범위를 좁혀야 해. 일주일 동안 점심시간마다 보관함을 찍자고 했잖아. 기숙사 세 곳에서 비교할 자료를 얻을 수 있고 현장 조사도 빨리 끝날 거야.\nB: 빠르기는 하지. 하지만 사진은 그 순간 거기에 사람이 있었는지만 알려줘. 이용에 실패해서 돌아간 사람은 다음 사진에 나오지 않을 거야. 학생들이 방문할 때마다 짧은 일지를 쓰면 어떨까?\nA: 다들 별로 쓰지 않을까 봐 걱정했어. 그래도 방문 결과와 이유만 기록하게 하면 되겠네. 사진 대신 일지를 쓰자.",
+          "translationMode": "full",
+          "audio": "audio/d20261203-p3-v2-s1.mp3",
+          "start": 0,
+          "end": 35.797
+        },
+        {
+          "text": "A: For recruitment, I can put a sign on the busiest locker unit. We could fill our sample by Wednesday.\nB: That would mainly reach people who are already comfortable using it. I'd send the invitation with the residence newsletter, so students who collect parcels at the staffed desk get the same opportunity.\nA: Good point. Let's aim for twelve volunteers per residence, but we won't reject a residence just because its numbers are lower. What matters is recording which collection method each person normally uses.",
+          "ko": "A: 참가자를 모집하려면 가장 붐비는 보관함에 안내문을 붙일 수 있어. 수요일까지 인원을 채울 수도 있겠어.\nB: 그러면 이미 그 보관함을 편하게 쓰는 사람들에게 주로 알려지겠지. 직원이 있는 창구에서 택배를 찾는 학생에게도 같은 기회가 가도록 기숙사 소식지에 모집 안내를 넣겠어.\nA: 좋은 지적이야. 기숙사당 열두 명을 목표로 하되 인원이 적다는 이유로 어느 기숙사를 빼지는 말자. 각 사람이 평소 어떤 수령 방식을 쓰는지 기록하는 게 중요해.",
+          "translationMode": "full",
+          "audio": "audio/d20261203-p3-v2-s2.mp3",
+          "start": 35.797,
+          "end": 64.809
+        },
+        {
+          "text": "A: I originally thought we'd compare average transaction times. That sounds straightforward enough to report.\nB: Except that people who never open a door have no completed transaction to time. You'd get a tidy average by leaving out precisely the cases we're interested in.\nA: Right. We shouldn't make speed the headline. Let's classify the unsuccessful attempts by what stopped the visitor. We can record time separately when a pickup actually succeeds.\nB: And in the pilot, let's ask volunteers to talk through an example entry while we watch. We might discover that 'failed visit' means something different to them, especially if they go to the desk and get their parcel there.",
+          "ko": "A: 처음엔 평균 처리 시간을 비교할 생각이었어. 보고하기에도 간단해 보이잖아.\nB: 하지만 보관함 문을 열지 못한 사람은 완료된 거래가 없으니 시간을 잴 수도 없어. 정작 관심 있는 사례를 빼고 깔끔한 평균을 얻게 되는 거지.\nA: 그렇네. 속도를 핵심 결과로 내세우면 안 되겠어. 방문자가 무엇 때문에 이용하지 못했는지에 따라 실패한 시도를 분류하자. 실제로 수령에 성공한 경우 시간은 따로 기록하고.\nB: 그리고 예비조사 때 우리가 보는 앞에서 자원자들이 예시 항목을 작성하면서 생각을 말하게 하자. 특히 창구로 가서 결국 택배를 찾은 경우에 ‘실패한 방문’의 뜻을 우리와 다르게 이해한다는 걸 발견할 수도 있어.",
+          "translationMode": "full",
+          "audio": "audio/d20261203-p3-v2-s3.mp3",
+          "start": 64.809,
+          "end": 104.081
+        },
+        {
+          "text": "A: In the report, can we recommend which residence should get more lockers?\nB: Not from this. We'd have a snapshot of students' experiences, not delivery volumes or reliable evidence about capacity. We could suggest which steps in the collection process deserve a closer look.\nA: Fair enough. The facilities team could then decide whether to run a larger study.",
+          "ko": "A: 보고서에서 어느 기숙사에 보관함을 추가해야 할지 권고할 수 있을까?\nB: 이 조사만으로는 안 돼. 학생들의 경험을 한 시점에서 살펴본 것일 뿐, 배송 물량이나 수용 규모에 관한 신뢰할 만한 근거는 아니니까. 대신 수령 과정의 어느 단계를 더 자세히 볼 필요가 있는지는 제안할 수 있겠어.\nA: 그 정도가 맞겠네. 그러면 시설팀이 더 큰 조사를 할지 결정할 수 있겠지.",
+          "translationMode": "full",
+          "audio": "audio/d20261203-p3-v2-s4.mp3",
+          "start": 104.081,
+          "end": 125.937
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261203-p3-q1",
+          "segment": 0,
+          "prompt": "Why do the students decide to use diaries?",
+          "answer": "A",
+          "options": [
+            "A. To capture visits that end without a pickup",
+            "B. To compare the appearance of different locker units",
+            "C. To cut the time needed for fieldwork"
+          ],
+          "evidence": "Someone who walks away after an unsuccessful attempt won't be visible in the next picture.",
+          "why": "일지는 수령에 실패해 떠난 방문도 기록할 수 있습니다.",
+          "pair": [
+            "visits that end without a pickup",
+            "an unsuccessful attempt"
+          ],
+          "trap": "조사가 빠르다는 점은 사진 촬영의 장점입니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261203-p3-q2",
+          "segment": 1,
+          "prompt": "Why does B propose advertising in the residence newsletter?",
+          "answer": "B",
+          "options": [
+            "A. To reach the target number by Wednesday",
+            "B. To include people who use another collection method",
+            "C. To guarantee equal numbers from each residence"
+          ],
+          "evidence": "so students who collect parcels at the staffed desk get the same opportunity",
+          "why": "창구 이용자도 같은 모집 기회를 얻기 때문입니다.",
+          "pair": [
+            "people who use another collection method",
+            "students who collect parcels at the staffed desk"
+          ],
+          "trap": "수요일까지 인원을 채우는 것은 보관함 안내문의 장점으로 제시됩니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261203-p3-q3",
+          "segment": 2,
+          "prompt": "What will be the main focus of the analysis?",
+          "answer": "C",
+          "options": [
+            "A. How long successful pickups take",
+            "B. How many parcels each visitor collects",
+            "C. The barriers behind failed attempts"
+          ],
+          "evidence": "Let's classify the unsuccessful attempts by what stopped the visitor.",
+          "why": "실패한 시도를 이용을 막은 원인별로 분류하는 것이 핵심입니다.",
+          "pair": [
+            "the barriers behind failed attempts",
+            "what stopped the visitor"
+          ],
+          "trap": "성공한 수령의 소요시간은 별도로 기록할 보조 자료입니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261203-p3-q4",
+          "segment": 2,
+          "prompt": "What is B trying to find out in the pilot?",
+          "answer": "A",
+          "options": [
+            "A. Whether volunteers interpret a key label as intended",
+            "B. Whether volunteers can operate the locker unaided",
+            "C. Whether desk staff give consistent instructions"
+          ],
+          "evidence": "We might discover that 'failed visit' means something different to them",
+          "why": "참가자가 조사팀과 같은 의미로 ‘실패한 방문’을 이해하는지 살핍니다.",
+          "pair": [
+            "interpret a key label as intended",
+            "means something different to them"
+          ],
+          "trap": "창구는 표현을 다르게 이해할 수 있는 상황의 예일 뿐, 직원 안내를 평가하는 것이 아닙니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261203-p3-q5",
+          "segment": 3,
+          "prompt": "What can the report reasonably recommend?",
+          "answer": "B",
+          "options": [
+            "A. Which residence needs additional units",
+            "B. Which stages of pickup need further investigation",
+            "C. What quantity of deliveries each site can handle"
+          ],
+          "evidence": "We could suggest which steps in the collection process deserve a closer look.",
+          "why": "수령 과정의 어떤 단계를 추가 조사할지 제안할 수 있습니다.",
+          "pair": [
+            "need further investigation",
+            "deserve a closer look"
+          ],
+          "trap": "기숙사별 추가 설치 제안은 자료의 범위를 넘어섭니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "두 학생의 연구 협의. 사진 점검에서 방문 일지로, 평균 거래시간에서 실패한 시도 분석으로 방향을 바꿉니다.",
+        "items": [
+          {
+            "qid": "d20261203-p3-q1",
+            "skill": "도입부에서 핵심 개념과 경쟁 정보 구별",
+            "paraphrase": "문항의 ‘visits that end without a pickup’는 대본의 ‘an unsuccessful attempt’에 대응합니다. 일지는 수령에 실패해 떠난 방문도 기록할 수 있습니다.",
+            "distractor": "조사가 빠르다는 점은 사진 촬영의 장점입니다.",
+            "distractorEvidence": "the fieldwork would be quick"
+          },
+          {
+            "qid": "d20261203-p3-q2",
+            "skill": "대안 선정 또는 절차를 뒷받침하는 이유 확인",
+            "paraphrase": "문항의 ‘people who use another collection method’는 대본의 ‘students who collect parcels at the staffed desk’에 대응합니다. 창구 이용자도 같은 모집 기회를 얻기 때문입니다.",
+            "distractor": "수요일까지 인원을 채우는 것은 보관함 안내문의 장점으로 제시됩니다.",
+            "distractorEvidence": "We could fill our sample by Wednesday."
+          },
+          {
+            "qid": "d20261203-p3-q3",
+            "skill": "자료와 분석의 용도를 구분해 핵심 세부 포착",
+            "paraphrase": "문항의 ‘the barriers behind failed attempts’는 대본의 ‘what stopped the visitor’에 대응합니다. 실패한 시도를 이용을 막은 원인별로 분류하는 것이 핵심입니다.",
+            "distractor": "성공한 수령의 소요시간은 별도로 기록할 보조 자료입니다.",
+            "distractorEvidence": "We can record time separately when a pickup actually succeeds."
+          },
+          {
+            "qid": "d20261203-p3-q4",
+            "skill": "구체적인 사례를 추상적 질문과 연결",
+            "paraphrase": "문항의 ‘interpret a key label as intended’는 대본의 ‘means something different to them’에 대응합니다. 참가자가 조사팀과 같은 의미로 ‘실패한 방문’을 이해하는지 살핍니다.",
+            "distractor": "창구는 표현을 다르게 이해할 수 있는 상황의 예일 뿐, 직원 안내를 평가하는 것이 아닙니다.",
+            "distractorEvidence": "if they go to the desk and get their parcel there"
+          },
+          {
+            "qid": "d20261203-p3-q5",
+            "skill": "결론에서 자료가 뒷받침하는 범위 파악",
+            "paraphrase": "문항의 ‘need further investigation’는 대본의 ‘deserve a closer look’에 대응합니다. 수령 과정의 어떤 단계를 추가 조사할지 제안할 수 있습니다.",
+            "distractor": "기숙사별 추가 설치 제안은 자료의 범위를 넘어섭니다.",
+            "distractorEvidence": "not delivery volumes or reliable evidence about capacity"
+          }
+        ]
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "sof6136",
+          "p270"
+        ],
+        "lengthScale": {
+          "A": 1.09,
+          "B": 1.24
+        }
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "sof6136"
+        },
+        "B": {
+          "gender": "M",
+          "voice": "p270"
+        }
+      }
+    }
+  ],
+  "fingerprint": "f819b5b607b4a32d8ee78b4c2b99b5291c18af77270122b6a8fd213a2aa737a1",
+  "publishedAt": "2026-12-06T01:33:19.633Z"
+}
