@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-29",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261229-p4",
+      "part": 4,
+      "title": "How windcatcher towers cooled desert houses",
+      "context": "전기 냉방 이전 건조 지역 주택에서 쓰인 윈드캐처(바람 탑)가 바람·열에 의한 상승기류·증발을 이용해 집을 식힌 원리와 한계를 설명하는 가상의 강의입니다.",
+      "source": "Original IELTS-style fictional practice material",
+      "qualityReview": "단일 화자(여성)의 학술 강의. 필요성 → 구조와 높이 → 바람 없는 날의 작동 → 약점과 현대 응용의 원인·결과 구조로 전개합니다. 시대 비교·부의 상징·장소 명사·개구부를 자연스러운 경쟁 정보로 두었고, 정답 순서·ONE WORD ONLY·복수형(channels, screens)·구간별 전체 번역을 검토했습니다.",
+      "audio": "audio/d20261229-p4.mp3",
+      "segments": [
+        {
+          "text": "In today's session I'd like to look at the windcatcher, a tower that has been used to cool buildings in hot, dry regions for many centuries. Long before electric fans, families living in desert towns needed a way to make their homes bearable in summer. Fuel was scarce and expensive, so the solution had to rely on something free. The answer was the wind itself, together with the simple fact that warm air rises.",
+          "ko": "오늘 수업에서는 윈드캐처, 즉 덥고 건조한 지역에서 수백 년 동안 건물을 시원하게 하는 데 쓰여 온 탑을 살펴보려 합니다. 전기 선풍기가 나오기 훨씬 전부터, 사막 도시에 사는 가족들은 여름에 집을 견딜 만한 곳으로 만들 방법이 필요했습니다. 연료는 귀하고 비쌌기 때문에, 해결책은 공짜인 무언가에 의존해야 했습니다. 그 답은 바로 바람 자체였고, 여기에 따뜻한 공기는 위로 올라간다는 단순한 사실이 더해졌습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261229-p4-s1.mp3",
+          "start": 0,
+          "end": 26.865
+        },
+        {
+          "text": "A windcatcher is basically a tall tower on the roof, open at the top on one or more sides. You might assume the tallest towers were simply a sign of wealth, and to some extent they were. But height also mattered for a practical reason: higher up, the wind is stronger and carries less dust from the street. Inside, the tower is divided into vertical channels by thin walls. When the breeze blows, air is pushed down one channel into the rooms below, while warm air escapes up another.",
+          "ko": "윈드캐처는 기본적으로 지붕 위에 세운 높은 탑으로, 꼭대기의 한쪽 또는 여러 면이 열려 있습니다. 가장 높은 탑은 그저 부의 상징이었다고 생각하실 수도 있고, 어느 정도는 실제로 그랬습니다. 하지만 높이는 실용적인 이유로도 중요했습니다. 더 높은 곳에서는 바람이 더 세고 거리에서 날아오는 먼지를 덜 싣고 오기 때문입니다. 탑 내부는 얇은 벽으로 여러 개의 수직 통로로 나뉘어 있습니다. 산들바람이 불면 공기가 한 통로를 따라 아래 방들로 밀려 내려가고, 따뜻한 공기는 다른 통로로 빠져 올라갑니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261229-p4-s2.mp3",
+          "start": 26.865,
+          "end": 58.862
+        },
+        {
+          "text": "But what happens on still days, when there's no wind at all? Here the design becomes rather clever. During the day the sun heats the walls of the tower, and that warm air rises out of the top, drawing air up from the house. This movement pulls in replacement air through the lower part of the building, often from a shaded courtyard. In some houses the incoming air first passed over a pool, or a channel of underground water, and evaporation lowered its temperature by several degrees.",
+          "ko": "그렇다면 바람이 전혀 없는 잔잔한 날에는 어떻게 될까요? 여기서 이 설계는 꽤 영리해집니다. 낮 동안 햇볕이 탑의 벽을 데우고, 그 따뜻한 공기가 꼭대기 밖으로 올라가면서 집 안의 공기를 위로 끌어올립니다. 이 움직임은 건물 아래쪽을 통해, 흔히 그늘진 안뜰에서, 빈자리를 채울 공기를 끌어들입니다. 일부 집에서는 들어오는 공기가 먼저 연못이나 지하수가 흐르는 수로 위를 지나갔고, 증발 작용이 공기의 온도를 몇 도 낮춰 주었습니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261229-p4-s3.mp3",
+          "start": 58.862,
+          "end": 90.393
+        },
+        {
+          "text": "Of course, the system had weaknesses. Sand and insects could get in through the openings, so many towers were fitted with screens, although these also reduced the airflow. Surveys of surviving buildings suggest the cooling effect could reach ten degrees, though figures nearer five are more typical. Today, architects are borrowing the principle for schools and offices, where it can cut the energy used for air conditioning, but only, they warn, if the building is designed around it from the start.",
+          "ko": "물론 이 방식에는 약점도 있었습니다. 모래와 곤충이 개구부를 통해 들어올 수 있었기 때문에 많은 탑에 차단망을 달았지만, 이 차단망은 공기 흐름도 줄였습니다. 남아 있는 건물들을 조사한 결과에 따르면 냉각 효과는 10도에 이를 수도 있었지만, 5도 가까운 수치가 더 일반적입니다. 오늘날 건축가들은 이 원리를 학교와 사무실에 빌려 쓰고 있는데, 그곳에서 냉방에 쓰이는 에너지를 줄일 수 있습니다. 다만 건축가들은 건물을 처음부터 이 원리에 맞춰 설계해야만 그렇다고 경고합니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261229-p4-s4.mp3",
+          "start": 90.393,
+          "end": 123.566
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261229-p4-q1",
+          "segment": 0,
+          "prompt": "Designs relied on free resources because ______ was costly.",
+          "answer": "fuel",
+          "evidence": "Fuel was scarce and expensive",
+          "why": "연료가 귀하고 비쌌기 때문에 바람처럼 공짜인 것에 의존해야 했습니다.",
+          "pair": [
+            "relied on free resources because ... was costly",
+            "Fuel was scarce and expensive, so the solution had to rely on something free"
+          ],
+          "trap": "‘electric fans’가 먼저 들리지만 이는 시대 비교일 뿐, 비쌌던 것은 연료(fuel)입니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261229-p4-q2",
+          "segment": 1,
+          "prompt": "Taller towers reached wind that carried less ______.",
+          "answer": "dust",
+          "evidence": "carries less dust from the street",
+          "why": "높은 곳의 바람은 더 세고 거리 먼지를 덜 실어 옵니다.",
+          "pair": [
+            "taller towers reached wind",
+            "higher up, the wind is stronger"
+          ],
+          "trap": "‘a sign of wealth’도 높이의 이유로 나오지만 실용적 이유(practical reason)는 먼지가 적은 바람입니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261229-p4-q3",
+          "segment": 1,
+          "prompt": "Thin walls split the inside into vertical ______.",
+          "answer": "channels",
+          "evidence": "the tower is divided into vertical channels by thin walls",
+          "why": "탑 내부는 얇은 벽으로 수직 통로들로 나뉩니다. 복수형 channels에 주의합니다.",
+          "pair": [
+            "thin walls split the inside",
+            "divided into vertical channels by thin walls"
+          ],
+          "trap": "",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261229-p4-q4",
+          "segment": 2,
+          "prompt": "On calm days, air flowing over water was cooled by ______.",
+          "answer": "evaporation",
+          "evidence": "evaporation lowered its temperature",
+          "why": "연못이나 지하 수로 위를 지난 공기는 증발 작용으로 온도가 몇 도 낮아졌습니다.",
+          "pair": [
+            "calm days ... cooled",
+            "still days ... lowered its temperature"
+          ],
+          "trap": "‘shaded courtyard’, ‘pool’, ‘underground water’ 등 명사가 연달아 나오지만 온도를 낮춘 원인은 evaporation입니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20261229-p4-q5",
+          "segment": 3,
+          "prompt": "______ kept out sand and insects but reduced airflow.",
+          "answer": "screens",
+          "evidence": "many towers were fitted with screens",
+          "why": "모래와 곤충을 막으려고 탑에 차단망을 달았고, 이것이 공기 흐름도 줄였습니다.",
+          "pair": [
+            "kept out sand and insects",
+            "Sand and insects could get in through the openings, so many towers were fitted with screens"
+          ],
+          "trap": "앞의 ‘openings’를 답으로 착각하기 쉽지만 openings는 모래가 들어오는 통로이고, 막는 장치는 screens입니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "끊기지 않는 단일 화자 강의로, 윈드캐처의 필요성·구조·바람이 없을 때의 상승기류와 증발 냉각·약점을 원인과 결과로 설명합니다. 노트 완성 5문항(ONE WORD ONLY)이며 일상 어휘 정답이 학술적 설명 안에 들어 있고, 수동태·비교급 paraphrase를 포함합니다.",
+        "items": [
+          {
+            "qid": "d20261229-p4-q1",
+            "skill": "원인(scarce and expensive)과 결과(rely on something free)를 연결해 핵심 명사 포착",
+            "paraphrase": "문항의 ‘was costly’는 대본의 ‘was scarce and expensive’에, ‘relied on free resources’는 ‘had to rely on something free’에 대응합니다.",
+            "distractor": "앞 문장의 electric fans는 시대를 비교하는 말일 뿐 비쌌던 대상이 아닙니다.",
+            "distractorEvidence": "Long before electric fans"
+          },
+          {
+            "qid": "d20261229-p4-q2",
+            "skill": "사회적 이유(wealth)와 실용적 이유를 구별하고 비교급 뒤의 명사 포착",
+            "paraphrase": "문항의 ‘Taller towers reached wind’는 대본의 ‘higher up, the wind is stronger’를 바꿔 말한 것입니다.",
+            "distractor": "부의 상징(wealth)도 높이의 이유로 인정되지만 문항이 묻는 바람의 성질과는 무관합니다.",
+            "distractorEvidence": "simply a sign of wealth"
+          },
+          {
+            "qid": "d20261229-p4-q3",
+            "skill": "수동태 구조(be divided into ... by)를 능동 문장으로 바꿔 이해하고 복수형 확인",
+            "paraphrase": "문항의 ‘Thin walls split the inside’는 대본의 수동태 ‘is divided into ... by thin walls’를 능동태로 바꾼 표현입니다.",
+            "distractor": "",
+            "distractorEvidence": ""
+          },
+          {
+            "qid": "d20261229-p4-q4",
+            "skill": "연속해서 나오는 여러 명사 중 냉각의 원인이 되는 과정 명사 선택",
+            "paraphrase": "문항의 ‘calm days’는 대본의 ‘still days, when there's no wind’에, ‘was cooled’는 ‘lowered its temperature’에 대응합니다.",
+            "distractor": "courtyard, pool, underground water는 공기가 지나가는 장소이며 온도를 낮춘 원인이 아닙니다.",
+            "distractorEvidence": "often from a shaded courtyard"
+          },
+          {
+            "qid": "d20261229-p4-q5",
+            "skill": "문제(sand and insects)와 해결 장치, 그 한계(reduced the airflow)를 함께 이해",
+            "paraphrase": "문항의 ‘kept out sand and insects’는 대본의 ‘Sand and insects could get in ... so ... fitted with screens’를 결과 중심으로 요약한 표현입니다.",
+            "distractor": "openings는 모래와 곤충이 들어오는 경로일 뿐 이를 막는 장치가 아닙니다.",
+            "distractorEvidence": "could get in through the openings"
+          }
+        ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "kristin"
+        }
+      },
+      "duration": 123.57,
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "kristin"
+        ],
+        "lengthScale": {
+          "A": 1.12
+        }
+      }
+    }
+  ],
+  "fingerprint": "5c363f4a15554be7694f0bdab74d085bf9937a95090c59bd4d19b6c42cac70a1",
+  "publishedAt": "2026-12-23T19:46:06.214Z"
+}
