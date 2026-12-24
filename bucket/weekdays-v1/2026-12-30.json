@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-30",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261230-p1",
+      "part": 1,
+      "title": "Hiring a room for a birthday lunch",
+      "context": "할머니의 생신 점심 모임을 준비하는 고객이 커뮤니티 센터에 전화해 방, 인원, 준비물, 열쇠 받는 곳, 예약자 성을 확인합니다.",
+      "source": "Original IELTS-style fictional practice material",
+      "qualityReview": "문의한 방과 예약한 방, 초대 인원과 참석 인원, 예전과 현재의 열쇠 수령 장소를 구분하는 예약 통화입니다. 정답 유일성, 정답 순서, 철자와 전체 한국어 번역을 검토했습니다.",
+      "speakers": {
+        "A": {
+          "gender": "M",
+          "voice": "p247"
+        },
+        "B": {
+          "gender": "F",
+          "voice": "sof1523"
+        }
+      },
+      "audio": "audio/d20261230-p1.mp3",
+      "duration": 123.28,
+      "segments": [
+        {
+          "text": "A: Good morning, Marlow Community Centre. Daniel speaking.\nB: Oh, hello. I'm organising a lunch for my grandmother's eightieth birthday, and I was wondering whether the Main Hall was free on Saturday the sixth of February.\nA: Let me see. I'm afraid the Main Hall's taken that day by a dance competition. But the Garden Room is available, and it has its own entrance, so the noise wouldn't bother you.\nB: That sounds lovely, actually. She'd enjoy looking out at the flowers. I'll take that one, then.",
+          "ko": "A: 안녕하세요, 말로 커뮤니티 센터의 대니얼입니다.\nB: 아, 안녕하세요. 할머니의 여든 번째 생신 점심 모임을 준비하고 있는데요, 2월 6일 토요일에 메인 홀이 비어 있는지 궁금해서요.\nA: 확인해 볼게요. 죄송하지만 그날 메인 홀은 댄스 대회 때문에 예약이 찼습니다. 하지만 가든 룸은 이용할 수 있고, 전용 출입구가 있어서 소음이 방해되지는 않을 거예요.\nB: 오히려 아주 좋은데요. 할머니도 꽃을 내다보며 즐거워하실 거예요. 그럼 그 방으로 할게요.",
+          "translationMode": "full",
+          "audio": "audio/d20261230-p1-s1.mp3",
+          "start": 0,
+          "end": 33.866
+        },
+        {
+          "text": "A: How many people are you expecting?\nB: Well, we sent out sixty invitations, but quite a few relatives live abroad and can't travel. So far forty-five have said yes, and I don't think that'll change now.\nA: That's fine. The room holds fifty, so you'll have a bit of space to spare. Will you be cooking here?\nB: No, just warming things up. Is there a kitchen?\nA: There is, with an oven and a large fridge. Plates, glasses and cutlery are all included in the price. The one thing we don't supply is tablecloths, so you'd have to bring those yourself.\nB: OK, I'll borrow some from my aunt.",
+          "ko": "A: 몇 분 정도 오실 예정인가요?\nB: 음, 초대장은 60장을 보냈는데, 해외에 살아서 오지 못하는 친척이 꽤 있어요. 지금까지 45명이 온다고 했고, 이제 그 수는 바뀌지 않을 것 같아요.\nA: 괜찮습니다. 그 방은 50명까지 들어가니까 공간이 조금 남을 거예요. 여기서 요리를 하실 건가요?\nB: 아니요, 음식을 데우기만 할 거예요. 주방이 있나요?\nA: 네, 오븐과 큰 냉장고가 있습니다. 접시, 유리잔, 수저류는 모두 요금에 포함되어 있어요. 저희가 제공하지 않는 것은 식탁보 하나뿐이라, 그건 직접 가져오셔야 합니다.\nB: 알겠어요. 이모에게 좀 빌릴게요.",
+          "translationMode": "full",
+          "audio": "audio/d20261230-p1-s2.mp3",
+          "start": 33.866,
+          "end": 74.297
+        },
+        {
+          "text": "B: And how do I get in on the day? Will someone be at reception?\nA: Not on a Saturday, no. People used to pick up the key from the library next door, but it's closed at weekends now. So these days we leave it at the bakery across the road. They open at seven, and you just need to show them your booking email.\nB: That's easy enough. We'd like to start decorating at about ten.\nA: No problem. The room's yours from nine until four.",
+          "ko": "B: 그리고 당일에는 어떻게 들어가나요? 안내 데스크에 누가 계시나요?\nA: 아니요, 토요일에는 없습니다. 예전에는 옆 건물 도서관에서 열쇠를 받아 가셨는데, 이제 그곳은 주말에 문을 닫아요. 그래서 요즘은 길 건너 빵집에 열쇠를 맡겨 둡니다. 빵집은 일곱 시에 문을 열고, 예약 이메일만 보여 주시면 돼요.\nB: 그 정도면 간단하네요. 저희는 열 시쯤부터 장식을 시작하고 싶어요.\nA: 문제없습니다. 방은 아홉 시부터 네 시까지 쓰실 수 있어요.",
+          "translationMode": "full",
+          "audio": "audio/d20261230-p1-s3.mp3",
+          "start": 74.297,
+          "end": 103.09
+        },
+        {
+          "text": "A: Now, can I take a surname for the booking?\nB: Yes, it's Thirlwell. That's T, H, I, R, L, W, E, double L.\nA: Thank you. I'll email you a form this afternoon. Once you've sent it back with the deposit, the booking's confirmed.\nB: Great. I'll do that tonight. Thanks for your help.",
+          "ko": "A: 그럼 예약하실 분의 성을 알려 주시겠어요?\nB: 네, 설웰이에요. T, H, I, R, L, W, E, 그리고 L이 두 번입니다.\nA: 감사합니다. 오늘 오후에 이메일로 양식을 보내 드릴게요. 작성한 양식을 보증금과 함께 보내 주시면 예약이 확정됩니다.\nB: 좋아요. 오늘 밤에 할게요. 도와주셔서 감사합니다.",
+          "translationMode": "full",
+          "audio": "audio/d20261230-p1-s4.mp3",
+          "start": 103.09,
+          "end": 123.283
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261230-p1-q1",
+          "segment": 0,
+          "prompt": "Room booked: the ______ Room",
+          "answer": "Garden",
+          "evidence": "But the Garden Room is available",
+          "why": "메인 홀은 댄스 대회로 예약이 차서 직원이 가든 룸을 제안했고, 고객이 그 방으로 하겠다고 했습니다.",
+          "pair": [
+            "Room booked",
+            "I'll take that one, then"
+          ],
+          "trap": "고객이 처음 물어본 메인 홀은 그날 댄스 대회로 이미 예약되어 있습니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        },
+        {
+          "id": "d20261230-p1-q2",
+          "segment": 1,
+          "prompt": "Number of guests expected: ______",
+          "answer": "45",
+          "evidence": "So far forty-five have said yes",
+          "why": "참석하겠다고 답한 사람이 45명이고 그 수는 바뀌지 않을 것이라고 했습니다.",
+          "pair": [
+            "guests expected",
+            "have said yes"
+          ],
+          "trap": "60은 보낸 초대장 수이고, 50은 방의 최대 수용 인원입니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        },
+        {
+          "id": "d20261230-p1-q3",
+          "segment": 1,
+          "prompt": "Customer must provide: ______",
+          "answer": "tablecloths",
+          "evidence": "The one thing we don't supply is tablecloths",
+          "why": "센터가 제공하지 않는 것은 식탁보뿐이라 고객이 직접 가져와야 합니다. 복수형 -s까지 써야 합니다.",
+          "pair": [
+            "Customer must provide",
+            "you'd have to bring those yourself"
+          ],
+          "trap": "접시, 유리잔, 수저류는 요금에 포함되어 있어 가져올 필요가 없습니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        },
+        {
+          "id": "d20261230-p1-q4",
+          "segment": 2,
+          "prompt": "Collect the key from the ______",
+          "answer": "bakery",
+          "evidence": "we leave it at the bakery across the road",
+          "why": "요즘은 길 건너 빵집에 열쇠를 맡겨 둡니다.",
+          "pair": [
+            "Collect the key from",
+            "we leave it at"
+          ],
+          "trap": "도서관은 예전에 열쇠를 받던 곳이며 지금은 주말에 문을 닫습니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        },
+        {
+          "id": "d20261230-p1-q5",
+          "segment": 3,
+          "prompt": "Surname: ______",
+          "answer": "Thirlwell",
+          "evidence": "it's Thirlwell. That's T, H, I, R, L, W, E, double L.",
+          "why": "철자로 확인한 성은 Thirlwell이며 마지막 l을 두 번 씁니다.",
+          "pair": [
+            "Surname",
+            "it's Thirlwell"
+          ],
+          "trap": "",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "예약 양식 완성 · NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "limit": 2
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "두 화자의 일상 예약 전화에서 방 변경, 비슷한 숫자, 준비물, 바뀐 수령 장소, 성의 철자를 대화 순서대로 확인합니다.",
+        "items": [
+          {
+            "qid": "d20261230-p1-q1",
+            "skill": "처음 문의한 장소와 최종 예약한 장소를 구분",
+            "paraphrase": "문항의 ‘Room booked’와 대본의 ‘I'll take that one, then’가 같은 내용을 가리킵니다.",
+            "distractor": "고객이 처음 물어본 메인 홀은 그날 댄스 대회로 이미 예약되어 있습니다.",
+            "distractorEvidence": "the Main Hall's taken that day by a dance competition"
+          },
+          {
+            "qid": "d20261230-p1-q2",
+            "skill": "초대 인원·참석 인원·수용 인원 세 숫자를 구별",
+            "paraphrase": "문항의 ‘guests expected’와 대본의 ‘have said yes’가 같은 내용을 가리킵니다.",
+            "distractor": "60은 보낸 초대장 수이고, 50은 방의 최대 수용 인원입니다.",
+            "distractorEvidence": "we sent out sixty invitations"
+          },
+          {
+            "qid": "d20261230-p1-q3",
+            "skill": "포함된 물품과 직접 가져올 물품을 구분하고 복수형을 정확히 표기",
+            "paraphrase": "문항의 ‘Customer must provide’와 대본의 ‘you'd have to bring those yourself’가 같은 내용을 가리킵니다.",
+            "distractor": "접시, 유리잔, 수저류는 요금에 포함되어 있어 가져올 필요가 없습니다.",
+            "distractorEvidence": "Plates, glasses and cutlery are all included in the price"
+          },
+          {
+            "qid": "d20261230-p1-q4",
+            "skill": "used to로 제시된 과거 방식과 현재 방식을 구분",
+            "paraphrase": "문항의 ‘Collect the key from’와 대본의 ‘we leave it at’가 같은 내용을 가리킵니다.",
+            "distractor": "도서관은 예전에 열쇠를 받던 곳이며 지금은 주말에 문을 닫습니다.",
+            "distractorEvidence": "People used to pick up the key from the library next door"
+          },
+          {
+            "qid": "d20261230-p1-q5",
+            "skill": "구두로 불러 준 성의 철자와 double L을 정확히 표기",
+            "paraphrase": "",
+            "distractor": "",
+            "distractorEvidence": ""
+          }
+        ]
+      },
+      "audioGeneration": {
+        "engine": "Piper local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "p247",
+          "sof1523"
+        ],
+        "lengthScale": {
+          "A": 1.4,
+          "B": 1.14
+        }
+      }
+    }
+  ],
+  "fingerprint": "a8fc860c35cf4e0dc6d756ae7487a70b9510946ffb790b697704a82b544c52be",
+  "publishedAt": "2026-12-24T19:44:17.230Z"
+}
