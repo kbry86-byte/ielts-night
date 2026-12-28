@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-31",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20261231-p2",
+      "part": 2,
+      "title": "An open day at a restored watermill",
+      "context": "가상의 물레방앗간 자원봉사자가 건물을 되살린 배경, 세 개 층의 특징, 오늘 만든 밀가루를 사는 방법을 안내합니다.",
+      "source": "Wholly original IELTS-style fictional public briefing",
+      "qualityReview": "한 화자의 연속 공공 안내. 객관식 2문항과 5지선다 매칭 3문항으로 구입 결정의 실제 이유, 층별 특징, 오늘만 적용되는 구매 방법을 평가합니다. 철거 오해, 오래돼 보이는 새 바퀴, 마당의 손맷돌, 닫힌 기념품점 같은 경쟁 정보를 두었고 단일 정답·근거 순서·전체 문장별 번역을 검토했습니다.",
+      "audio": "audio/d20261231-p2.mp3",
+      "segments": [
+        {
+          "text": "Good morning, everyone, and welcome to the open day here at Hollin Mill. I'm Martin, and I've been the volunteer miller since the building reopened four years ago. People often assume that the mill was rescued from demolition, but there was never any plan to pull it down. It was simply empty, with a leaking roof, when a local trust came to look round. They hadn't raised any money, either. What convinced them to buy it was the discovery that nearly all the original machinery was still inside.",
+          "ko": "여러분, 안녕하세요. 이곳 홀린 방앗간의 공개 행사에 오신 것을 환영합니다. 저는 마틴이고, 4년 전 건물이 다시 문을 연 뒤로 자원봉사 방앗간지기로 일하고 있습니다. 사람들은 흔히 이 방앗간이 철거될 뻔하다가 구해졌다고 생각하지만, 건물을 허물 계획은 한 번도 없었습니다. 지역 신탁 단체가 둘러보러 왔을 때 이곳은 그저 지붕이 새는 빈 건물이었습니다. 그 단체는 모아 둔 돈도 없었습니다. 그들이 건물을 사기로 마음먹은 것은 원래의 기계가 거의 모두 안에 그대로 남아 있다는 사실을 발견했기 때문입니다.",
+          "translationMode": "full",
+          "start": 0,
+          "end": 34.672
+        },
+        {
+          "text": "You're free to explore the three floors in any order. On the ground floor is the wheel room, where you can watch the river turning the great wheel. It looks ancient, doesn't it? In fact, the old one had rotted beyond repair, so what you'll see was built by a local carpenter five years ago, following the original drawings. Above that is the grinding floor, where the stones turn grain into flour. Once they're running, you'll struggle to hear the person beside you, so I've put information sheets on the wall instead of giving a talk. Take as many photographs as you like, but please stay behind the rope.",
+          "ko": "세 개 층은 어떤 순서로든 자유롭게 둘러보셔도 됩니다. 1층에는 물레바퀴실이 있는데, 강물이 커다란 바퀴를 돌리는 모습을 보실 수 있습니다. 아주 오래돼 보이지요? 사실 예전 바퀴는 고칠 수 없을 만큼 썩어 있어서, 지금 보시게 될 바퀴는 5년 전에 지역 목수가 원래 도면을 따라 만든 것입니다. 그 위층은 맷돌이 곡물을 밀가루로 빻는 제분층입니다. 맷돌이 돌아가기 시작하면 바로 옆 사람의 말도 듣기 어려워서, 제가 설명을 하는 대신 벽에 안내문을 붙여 두었습니다. 사진은 얼마든지 찍으셔도 되지만, 밧줄 안쪽으로는 들어가지 말아 주세요.",
+          "translationMode": "full",
+          "start": 34.672,
+          "end": 75.763
+        },
+        {
+          "text": "At the very top is the grain loft, which has the best view over the valley. The staircase is steep and the floor is delicate, so we only let six people up there at a time. If you've brought children, they may be hoping to make some flour themselves. There's a small hand mill they can turn, but you'll find that outside in the yard.",
+          "ko": "맨 꼭대기에는 곡물 다락이 있는데, 골짜기 전망이 가장 좋은 곳입니다. 계단이 가파르고 바닥이 약해서 한 번에 여섯 명만 올라가실 수 있습니다. 아이들과 함께 오셨다면, 아이들이 직접 밀가루를 만들어 보고 싶어 할 수도 있습니다. 아이들이 돌려 볼 수 있는 작은 손맷돌이 있는데, 그것은 건물 밖 마당에 있습니다.",
+          "translationMode": "full",
+          "start": 75.763,
+          "end": 98.712
+        },
+        {
+          "text": "Finally, many of you will want to take home some of the flour we make today. Normally it's sold in the gift shop, but that's closed while the shelves are being replaced. Our website does deliver, though only flour from earlier batches. So, if you'd like a bag of today's, pay for it at the café counter, and then pick it up from the table by the main gate on your way out. Right, let's go and start the wheel.",
+          "ko": "마지막으로, 많은 분이 오늘 만드는 밀가루를 집에 가져가고 싶으실 겁니다. 평소에는 기념품점에서 팔지만, 지금은 선반을 교체하는 중이라 문을 닫았습니다. 저희 웹사이트에서 배송도 해 드리지만, 이전에 만든 밀가루만 가능합니다. 그러니 오늘 만든 밀가루를 한 봉지 원하시면 카페 계산대에서 값을 내신 다음, 나가시는 길에 정문 옆 탁자에서 찾아가세요. 자, 이제 가서 바퀴를 돌려 봅시다.",
+          "translationMode": "full",
+          "start": 98.712,
+          "end": 126.927
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20261231-p2-q1",
+          "segment": 0,
+          "prompt": "What persuaded the trust to buy the mill?",
+          "options": [
+            "A. It was about to be knocked down.",
+            "B. Most of its old equipment had survived.",
+            "C. Enough money had already been collected."
+          ],
+          "answer": "B",
+          "evidence": "nearly all the original machinery was still inside",
+          "why": "원래 기계가 거의 모두 남아 있다는 발견이 구입을 결심하게 한 이유였습니다.",
+          "pair": [
+            "Most of its old equipment had survived",
+            "nearly all the original machinery was still inside"
+          ],
+          "trap": "철거에서 구해졌다는 것은 사람들의 오해라고 바로잡았고, 당시에는 모아 둔 돈도 없었습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        },
+        {
+          "id": "d20261231-p2-q2",
+          "segment": 1,
+          "prompt": "The wheel room on the ground floor: which comment (A–E) does the speaker make?",
+          "options": [
+            "A. Only a few visitors can be there at once.",
+            "B. Visitors can try the work themselves.",
+            "C. An important feature is a modern copy.",
+            "D. Taking pictures is not permitted.",
+            "E. It is difficult to hold a conversation."
+          ],
+          "answer": "C",
+          "evidence": "what you'll see was built by a local carpenter five years ago",
+          "why": "옛 바퀴가 썩어서 5년 전에 원래 도면대로 새로 만든 바퀴입니다.",
+          "pair": [
+            "An important feature is a modern copy",
+            "was built by a local carpenter five years ago, following the original drawings"
+          ],
+          "trap": "바퀴가 아주 오래돼 보인다고(looks ancient) 말하지만 In fact 뒤에서 새로 만든 것이라고 바로잡습니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose the correct letter, A–E"
+        },
+        {
+          "id": "d20261231-p2-q3",
+          "segment": 1,
+          "prompt": "The grinding floor in the middle: which comment (A–E) does the speaker make?",
+          "options": [
+            "A. Only a few visitors can be there at once.",
+            "B. Visitors can try the work themselves.",
+            "C. An important feature is a modern copy.",
+            "D. Taking pictures is not permitted.",
+            "E. It is difficult to hold a conversation."
+          ],
+          "answer": "E",
+          "evidence": "you'll struggle to hear the person beside you",
+          "why": "맷돌이 돌면 옆 사람 말도 듣기 어렵다고 했습니다.",
+          "pair": [
+            "It is difficult to hold a conversation",
+            "you'll struggle to hear the person beside you"
+          ],
+          "trap": "사진(photographs)이 언급되지만 얼마든지 찍어도 된다고 했으므로 D는 반대입니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose the correct letter, A–E"
+        },
+        {
+          "id": "d20261231-p2-q4",
+          "segment": 2,
+          "prompt": "The grain loft at the top: which comment (A–E) does the speaker make?",
+          "options": [
+            "A. Only a few visitors can be there at once.",
+            "B. Visitors can try the work themselves.",
+            "C. An important feature is a modern copy.",
+            "D. Taking pictures is not permitted.",
+            "E. It is difficult to hold a conversation."
+          ],
+          "answer": "A",
+          "evidence": "we only let six people up there at a time",
+          "why": "계단이 가파르고 바닥이 약해 한 번에 여섯 명만 올라갈 수 있습니다.",
+          "pair": [
+            "Only a few visitors can be there at once",
+            "we only let six people up there at a time"
+          ],
+          "trap": "아이들이 직접 해 볼 수 있는 손맷돌(B)은 다락이 아니라 건물 밖 마당에 있습니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "매칭 · Choose the correct letter, A–E"
+        },
+        {
+          "id": "d20261231-p2-q5",
+          "segment": 3,
+          "prompt": "How can visitors get a bag of the flour made today?",
+          "options": [
+            "A. By ordering it from the website",
+            "B. By buying it in the gift shop",
+            "C. By paying in the café and collecting it as they leave"
+          ],
+          "answer": "C",
+          "evidence": "pay for it at the café counter, and then pick it up from the table by the main gate on your way out",
+          "why": "카페에서 값을 내고 나가는 길에 정문 옆 탁자에서 찾아갑니다.",
+          "pair": [
+            "collecting it as they leave",
+            "pick it up ... on your way out"
+          ],
+          "trap": "기념품점은 평소 판매처지만 지금 닫혀 있고, 웹사이트는 이전에 만든 밀가루만 배송합니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · Choose ONE letter, A, B or C"
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "단일 화자의 공개 행사 안내. 흔한 오해와 실제 구입 이유의 구별, 층별 이동 안내를 따라가는 특징 매칭 3개, 평소와 다른 오늘의 구매 방법을 평가합니다. 객관식 2개·매칭 3개입니다.",
+        "items": [
+          {
+            "qid": "d20261231-p2-q1",
+            "skill": "흔한 오해와 실제 결정 이유를 구별하기",
+            "paraphrase": "‘Most of its old equipment had survived’는 대본의 ‘nearly all the original machinery was still inside’에 대응합니다(equipment=machinery).",
+            "distractor": "철거(demolition)가 먼저 언급되어 A를 고르기 쉽지만 허물 계획은 없었다고 했고, 모금도 되어 있지 않아 C도 틀립니다.",
+            "distractorEvidence": "there was never any plan to pull it down"
+          },
+          {
+            "qid": "d20261231-p2-q2",
+            "skill": "겉모습에 대한 말과 In fact 뒤의 실제 정보 구별하기",
+            "paraphrase": "‘a modern copy’는 5년 전에 원래 도면을 따라 만들었다는 설명을 한마디로 바꾼 표현입니다.",
+            "distractor": "오래돼 보인다는 말 때문에 원래 바퀴라고 생각하기 쉽지만, 원래 바퀴는 썩어서 쓸 수 없었습니다.",
+            "distractorEvidence": "the old one had rotted beyond repair"
+          },
+          {
+            "qid": "d20261231-p2-q3",
+            "skill": "소음의 결과를 돌려 말한 표현 알아듣기",
+            "paraphrase": "‘difficult to hold a conversation’은 ‘struggle to hear the person beside you’에 대응합니다(difficult=struggle).",
+            "distractor": "사진이라는 단어 때문에 촬영 금지(D)를 고르기 쉽지만, 금지된 것은 밧줄 안쪽으로 들어가는 일입니다.",
+            "distractorEvidence": "Take as many photographs as you like"
+          },
+          {
+            "qid": "d20261231-p2-q4",
+            "skill": "장소가 바뀌는 지점을 놓치지 않고 인원 제한 듣기",
+            "paraphrase": "‘Only a few visitors ... at once’는 ‘only let six people up there at a time’에 대응합니다(at once=at a time).",
+            "distractor": "같은 구간에 체험용 손맷돌이 나와 B를 고르기 쉽지만 그것은 바깥 마당에 있습니다.",
+            "distractorEvidence": "you'll find that outside in the yard"
+          },
+          {
+            "qid": "d20261231-p2-q5",
+            "skill": "평소 방법과 오늘 적용되는 방법 구별하기",
+            "paraphrase": "‘collecting it as they leave’는 ‘pick it up ... on your way out’에 대응합니다(collect=pick up).",
+            "distractor": "Normally로 소개한 기념품점은 오늘 닫혀 있고, 웹사이트에서는 오늘 만든 밀가루를 살 수 없습니다.",
+            "distractorEvidence": "though only flour from earlier batches"
+          }
+        ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "M",
+          "voice": "michael"
+        }
+      },
+      "duration": 126.93,
+      "audioGeneration": {
+        "engine": "Kokoro-82M local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "michael"
+        ],
+        "speed": {
+          "A": 0.94
+        },
+        "lufs": -14.2,
+        "mastered": true
+      }
+    }
+  ],
+  "fingerprint": "33cd712d56b733f2b84886368acde4c45ab83d39c315544a7fdbaea8bb53f603",
+  "publishedAt": "2026-12-28T19:45:13.101Z"
+}
