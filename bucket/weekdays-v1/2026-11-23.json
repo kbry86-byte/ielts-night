@@ -9,40 +9,36 @@
       "context": "지리학 수업의 세 학생이 상점가 공실 조사에서 방문 일정, 표본, 면담과 예비조사 방식을 협의합니다.",
       "source": "Original IELTS-style practice with a fictional student research project",
       "qualityReview": "세 학생의 학술 과제 설계 대화입니다. 단일 방문에서 반복 방문으로, 녹음에서 익명 메모로 바뀌는 두 결정을 포함합니다. 객관식 5문항의 경쟁 선택지, 정답 순서 및 전체 문장별 번역을 검토했습니다.",
-      "audio": "audio/d20261123-p3-v2.mp3",
-      "duration": 136.92,
+      "audio": "audio/d20261123-p3-v3.mp3",
+      "duration": 139.99,
       "segments": [
         {
           "text": "A: We need to settle the design for our geography project on empty shops. I thought we'd walk along the high street on Sunday and count every unit with its shutters down.\nB: That would include businesses which simply close at weekends. We might make the problem look much worse than it is.\nC: Could we check the same addresses on two weekdays as well?\nA: Yes, that would let us distinguish a temporary closure from a genuinely vacant unit. Let's do that rather than relying on a single visit.\nB: We should write down our definition before we start, otherwise we'll each count different things.",
           "ko": "A: 비어 있는 점포에 관한 지리학 과제의 조사 설계를 정해야겠어. 일요일에 중심 상점가를 걸으며 셔터가 내려진 점포를 전부 세려고 했어.\nB: 그러면 주말에만 쉬는 가게도 포함될 거야. 문제가 실제보다 훨씬 심각해 보일 수 있어.\nC: 같은 주소를 평일에도 이틀 더 확인하면 어떨까?\nA: 그래. 그러면 일시적으로 문을 닫은 곳과 실제로 비어 있는 점포를 구별할 수 있겠네. 한 번 방문한 것에 의존하는 대신 그렇게 하자.\nB: 조사 전에 정의를 적어 둬야 해. 그러지 않으면 각자 다른 것을 셀 테니까.",
           "translationMode": "full",
-          "audio": "audio/d20261123-p3-v2-s1.mp3",
           "start": 0,
-          "end": 34.067
+          "end": 34.738
         },
         {
           "text": "C: What about the stalls inside the covered market? They're small businesses too.\nA: Their leases work differently, and some trade only in particular seasons. Comparing them with ordinary shops could be misleading.\nB: Then keep our sample to units with their own entrance directly from the street. We can include independent shops and chains on the same basis.\nC: Agreed. I'd also like to ask nearby shopkeepers what they think happened. An audio recording would save us taking notes while they're talking.\nB: I was going to suggest that too.\nA: But someone might mention a neighbour's financial difficulties. Recording that could make people reluctant to speak.\nB: Fair point. We'll take notes without names instead, and explain that before each conversation.",
           "ko": "C: 지붕이 있는 시장 안의 판매대는 어떻게 할까? 그곳도 소규모 사업체잖아.\nA: 임대차 방식이 다르고 특정 계절에만 영업하는 곳도 있어. 일반 점포와 비교하면 오해가 생길 수 있겠어.\nB: 그러면 도로에서 바로 들어가는 독립 출입구가 있는 점포로 표본을 한정하자. 개인 점포와 체인점 모두 같은 기준으로 포함할 수 있어.\nC: 좋아. 인근 상점 주인들에게 무슨 일이 있었던 것 같은지도 묻고 싶어. 녹음하면 말하는 동안 필기하지 않아도 될 텐데.\nB: 나도 그걸 제안하려고 했어.\nA: 하지만 누군가 이웃 가게의 재정 문제를 언급할 수도 있잖아. 녹음하면 사람들이 말을 꺼릴 수 있어.\nB: 맞는 말이야. 대신 이름 없이 메모하고, 대화 전에 매번 그 점을 설명하자.",
           "translationMode": "full",
-          "audio": "audio/d20261123-p3-v2-s2.mp3",
-          "start": 34.067,
-          "end": 79.397
+          "start": 34.738,
+          "end": 81.471
         },
         {
           "text": "C: Once we've got the survey sheets, how do we check that our categories work?\nA: We could give the same ten addresses to each of us and classify them separately. Then we'd compare the labels we've assigned.\nB: That tests whether different observers interpret the rules consistently. Just checking my own sheet twice wouldn't tell us that.\nC: Exactly. We can change any unclear wording before the main survey. We don't need a bigger sample for that trial; it's the agreement between us that matters.\nA: I'll prepare those addresses tonight, and we'll each work without seeing the others' decisions.",
           "ko": "C: 조사표를 만든 뒤에는 분류 기준이 제대로 작동하는지 어떻게 확인할까?\nA: 우리 각자에게 같은 주소 열 개를 주고 따로 분류해 보면 되겠어. 그런 다음 각자가 부여한 분류를 비교하자.\nB: 그러면 관찰자마다 규칙을 일관되게 해석하는지 확인할 수 있겠네. 내 조사표를 혼자 두 번 확인하는 것만으로는 그걸 알 수 없지.\nC: 맞아. 본조사 전에 불명확한 표현을 수정할 수 있어. 이 예비조사에서는 표본을 더 늘릴 필요는 없어. 중요한 것은 우리 사이의 판단 일치도야.\nA: 오늘 밤에 그 주소들을 준비할게. 각자 다른 사람의 판단을 보지 않고 해 보자.",
           "translationMode": "full",
-          "audio": "audio/d20261123-p3-v2-s3.mp3",
-          "start": 79.397,
-          "end": 112.788
+          "start": 81.471,
+          "end": 115.836
         },
         {
           "text": "B: In the report, can we compare vacancy with distance from the bus stops?\nC: Certainly, although an apparent pattern wouldn't prove that poor transport caused shops to close.\nA: Or that a new bus service would bring them back. Rent and building condition might matter too.\nB: So we'll describe any relationship we find, while being cautious about explaining why it exists. That still gives us a worthwhile result.",
           "ko": "B: 보고서에서 점포 공실 여부와 버스 정류장까지의 거리를 비교해도 될까?\nC: 물론이지. 다만 어떤 패턴이 보이더라도 열악한 교통이 폐업의 원인이었다는 증거는 되지 않아.\nA: 새 버스 노선을 만들면 점포가 다시 문을 연다는 증거도 아니고. 임대료와 건물 상태도 영향을 줄 수 있어.\nB: 그러면 찾아낸 관계는 설명하되, 그 관계가 왜 생겼는지를 설명할 때는 신중하게 쓰자. 그것도 충분히 의미 있는 결과야.",
           "translationMode": "full",
-          "audio": "audio/d20261123-p3-v2-s4.mp3",
-          "start": 112.788,
-          "end": 136.916
+          "start": 115.836,
+          "end": 139.989
         }
       ],
       "questions": [
@@ -205,30 +201,32 @@
       "speakers": {
         "A": {
           "gender": "F",
-          "voice": "sof4415"
+          "voice": "kore"
         },
         "B": {
           "gender": "M",
-          "voice": "alan"
+          "voice": "george"
         },
         "C": {
           "gender": "M",
-          "voice": "p259"
+          "voice": "fable"
         }
       },
       "audioGeneration": {
-        "engine": "Piper local neural TTS",
+        "engine": "Kokoro-82M local neural TTS",
         "externalScriptTransfer": false,
         "voices": [
-          "sof4415",
-          "alan",
-          "p259"
+          "kore",
+          "george",
+          "fable"
         ],
-        "lengthScale": {
-          "A": 1.35,
-          "B": 0.94,
-          "C": 1.06
-        }
+        "speed": {
+          "A": 0.99,
+          "B": 1.12,
+          "C": 0.98
+        },
+        "lufs": -14.1,
+        "mastered": true
       }
     }
   ],

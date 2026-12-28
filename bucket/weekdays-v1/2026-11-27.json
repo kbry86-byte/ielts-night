@@ -9,40 +9,36 @@
       "context": "번역 수업의 두 학생이 자동 번역 조리법의 오류 분류·독자 구성·예비조사·결론 범위를 협의합니다.",
       "source": "Wholly original IELTS-style fictional student translation project discussion",
       "qualityReview": "두 화자의 학술 프로젝트 협의. 여행 후기에서 조리법으로 자료가 바뀌고, 전문가의 전체 점수에서 과업 영향별 오류 분석으로 평가가 바뀝니다. 정답 순서·경쟁 선택지·전체 문장별 번역을 검토했습니다.",
-      "audio": "audio/d20261127-p3-v2.mp3",
-      "duration": 136.77,
+      "audio": "audio/d20261127-p3-v3.mp3",
+      "duration": 141.09,
       "segments": [
         {
           "text": "A: We need a manageable project for our translation module. I thought we could compare automatic translations of travel reviews. There are plenty online.\nB: True, but we'd spend ages deciding whether a strange phrase was a translation error or just the reviewer's style. Recipes give us instructions with an outcome we can judge.\nA: I hadn't considered that. Let's use recipes, then, but not ones with specialist equipment.\nB: Agreed. We can select four short recipes and use the same translation system for all of them. That keeps the amount of material realistic for the time available.",
           "ko": "A: 번역 수업에서 할 만한 규모의 프로젝트가 필요해. 여행 후기를 자동 번역한 결과를 비교하면 어떨까 했어. 온라인에 자료가 많잖아.\nB: 맞아. 하지만 이상한 표현이 번역 오류인지 아니면 후기 작성자의 문체일 뿐인지 판단하는 데 한참 걸릴 거야. 조리법에는 우리가 평가할 수 있는 결과로 이어지는 지시가 있어.\nA: 그건 생각 못 했네. 그럼 조리법을 쓰자. 다만 전문 장비가 필요한 것은 빼고.\nB: 좋아. 짧은 조리법 네 개를 골라 모두 같은 번역 시스템을 쓰면 되겠어. 그러면 주어진 시간에 처리할 자료의 양이 현실적일 거야.",
           "translationMode": "full",
-          "audio": "audio/d20261127-p3-v2-s1.mp3",
           "start": 0,
-          "end": 33.671
+          "end": 34.941
         },
         {
           "text": "A: For the evaluation, could we ask a professional translator to give each text an overall mark?\nB: That would be useful, although one mark might conceal different kinds of problem. We need to distinguish awkward wording from instructions that change what someone actually does.\nA: So an error about oven temperature would matter more than an unnatural description of a bowl?\nB: Exactly. Let's classify errors by their likely effect on the cooking task. We could still ask the translator to check our categories, rather than provide the main scores.\nA: Yes, that gives us specialist advice without handing over the analysis.",
           "ko": "A: 평가할 때 전문 번역가에게 각 글의 전체 점수를 매겨 달라고 하면 어떨까?\nB: 도움이 되겠지만 점수 하나로는 서로 다른 종류의 문제가 가려질 수 있어. 어색한 표현과 실제 행동을 바꾸는 지시를 구분해야 해.\nA: 그러니까 오븐 온도에 관한 오류가 그릇을 부자연스럽게 묘사한 것보다 더 중요하다는 거지?\nB: 정확해. 오류가 조리 과업에 미칠 것으로 예상되는 영향에 따라 분류하자. 그래도 번역가에게 주된 점수를 매기게 하는 대신 우리 분류 기준을 확인해 달라고 할 수는 있어.\nA: 그래. 그러면 분석을 맡기지 않으면서도 전문가의 조언을 받을 수 있겠네.",
           "translationMode": "full",
-          "audio": "audio/d20261127-p3-v2-s2.mp3",
-          "start": 33.671,
-          "end": 66.714
+          "start": 34.941,
+          "end": 70.641
         },
         {
           "text": "B: Should our readers all be experienced cooks? They'd spot missing steps quickly.\nA: They might also repair a bad instruction without noticing. A beginner could reveal a problem that an expert simply works around.\nB: Then include both groups, and record their experience. But we shouldn't actually make people cook: equipment and ingredient differences would create too many extra variables.\nA: Instead, ask them to describe what they'd do at a few selected steps. We can compare those descriptions with the intended actions.\nB: That sounds more informative than asking whether the English seems fluent.",
           "ko": "B: 글을 읽는 사람은 모두 요리 경험이 많아야 할까? 그런 사람들은 빠진 단계를 금방 발견할 텐데.\nA: 나쁜 지시를 자기도 모르게 바로잡을 수도 있어. 초보자는 전문가가 그냥 우회해 처리하는 문제를 드러낼 수 있지.\nB: 그러면 두 집단을 모두 포함하고 경험을 기록하자. 하지만 실제로 요리를 시키면 안 되겠어. 장비와 재료 차이 때문에 추가 변수가 너무 많이 생길 거야.\nA: 대신 몇 개 단계를 골라 무엇을 할 것인지 설명하게 하자. 그 설명을 원래 의도한 행동과 비교하면 돼.\nB: 영어가 자연스러운지 묻는 것보다 더 많은 정보를 얻을 수 있겠어.",
           "translationMode": "full",
-          "audio": "audio/d20261127-p3-v2-s3.mp3",
-          "start": 66.714,
-          "end": 101.204
+          "start": 70.641,
+          "end": 104.939
         },
         {
           "text": "A: I'll arrange a pilot with two classmates to see whether we can finish the whole session in twenty minutes.\nB: Timing matters, but first check whether they understand our questions in the way we intend. Otherwise a quick session could still produce unusable answers.\nA: Right, we'll ask them to explain how they interpreted each question afterwards.\nB: And in the report, we must be careful about the scope. Four recipes won't tell us how well the system translates literature or business documents.\nA: Yes. We'll present conclusions about these practical instructions, not claim we've measured the system's ability across every kind of writing.",
           "ko": "A: 전체 조사 과정을 20분 안에 끝낼 수 있는지 보려고 같은 수업 학생 두 명과 예비조사를 잡을게.\nB: 시간도 중요하지만 먼저 그 사람들이 우리 의도대로 질문을 이해하는지 확인하자. 그렇지 않으면 조사가 빨리 끝나도 답변을 못 쓸 수 있어.\nA: 맞아. 끝난 뒤에 각 질문을 어떻게 해석했는지 설명해 달라고 하자.\nB: 보고서에서는 적용 범위도 조심해야 해. 조리법 네 개로는 그 시스템이 문학이나 업무 문서를 얼마나 잘 번역하는지 알 수 없어.\nA: 그래. 이런 실용적 지시에 관해서만 결론을 제시하고, 모든 종류의 글에 걸친 시스템의 능력을 측정했다고 주장하지는 말자.",
           "translationMode": "full",
-          "audio": "audio/d20261127-p3-v2-s4.mp3",
-          "start": 101.204,
-          "end": 136.774
+          "start": 104.939,
+          "end": 141.092
         }
       ],
       "questions": [
@@ -203,25 +199,27 @@
         ]
       },
       "audioGeneration": {
-        "engine": "Piper local neural TTS",
+        "engine": "Kokoro-82M local neural TTS",
         "externalScriptTransfer": false,
         "voices": [
-          "p256",
-          "sof2436"
+          "daniel",
+          "sarah"
         ],
-        "lengthScale": {
-          "A": 0.99,
-          "B": 1.12
-        }
+        "speed": {
+          "A": 0.94,
+          "B": 1.01
+        },
+        "lufs": -14.1,
+        "mastered": true
       },
       "speakers": {
         "A": {
           "gender": "M",
-          "voice": "p256"
+          "voice": "daniel"
         },
         "B": {
           "gender": "F",
-          "voice": "sof2436"
+          "voice": "sarah"
         }
       }
     }

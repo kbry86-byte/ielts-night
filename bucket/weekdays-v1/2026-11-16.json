@@ -9,32 +9,29 @@
       "context": "지방의회 직원이 운하 보행교의 건설 목적, 이용 방법과 주민 의견 제출 절차를 설명합니다.",
       "source": "Original IELTS-style practice",
       "qualityReview": "한 명의 담당자가 주민에게 사업 목적부터 이용 방법과 의견 수렴 절차까지 안내합니다. 선택형 3문항과 매칭 2문항의 정답 순서, 경쟁 정보와 전체 문장별 번역을 검토했습니다.",
-      "audio": "audio/d20261116-p2.mp3",
-      "duration": 113.02,
+      "audio": "audio/d20261116-p2-v3.mp3",
+      "duration": 120.23,
       "segments": [
         {
           "text": "Good afternoon. I'm the council officer responsible for the new footbridge across the canal, and I'd like to explain what will happen when it opens next week. A few people have asked whether we built it mainly for visitors to the Saturday market. The traders will certainly benefit, but the project began when parents pointed out that children on the east bank had to walk almost a kilometre out of their way to reach the primary school. Giving them a more direct route was what secured the funding.",
           "ko": "안녕하세요. 저는 운하를 가로지르는 새 보행교를 담당하는 지방의회 직원입니다. 다음 주에 다리가 개통되면 어떻게 운영되는지 설명드리겠습니다. 토요 장터 방문객을 위해 다리를 지은 것이냐고 묻는 분들이 계셨습니다. 상인들도 분명 혜택을 보겠지만, 사업의 계기는 동쪽 운하변에 사는 아이들이 초등학교에 가려면 거의 1킬로미터를 돌아가야 한다는 학부모들의 지적이었습니다. 아이들에게 더 직접적인 통학로를 마련해 준다는 점이 사업비를 확보하는 데 결정적이었습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261116-p2-s1.mp3",
           "start": 0,
-          "end": 31.082
+          "end": 33.69
         },
         {
           "text": "If you cycle, you'll notice that the path leading to the bridge is wide enough for people on bikes and on foot to pass each other comfortably. On the bridge itself, however, we're asking cyclists to get off and walk their bikes. There isn't enough room for people moving at different speeds, especially when someone stops to look over the rail. We're keeping the crossing open after dark, by the way. The low lights along the deck come on automatically at dusk. Some residents were expecting a shelter on the west bank. That was in the first drawing, but people who use the path in winter told us that somewhere to sit mattered more than a roof. We've installed seats with arms so that it's easier to stand up again.",
           "ko": "자전거를 타시는 분들은 다리로 이어지는 길이 자전거 이용자와 보행자가 편하게 서로 지나갈 만큼 넓다는 것을 보실 겁니다. 다리 위에서는 자전거에서 내려 끌고 가 주시기 바랍니다. 이동 속도가 서로 다른 사람들이 지나갈 공간이 충분하지 않기 때문입니다. 특히 누군가 난간 너머를 보려고 멈추면 그렇습니다. 참고로 해가 진 뒤에도 다리를 개방합니다. 다리 바닥을 따라 낮게 설치한 조명은 해 질 무렵 자동으로 켜집니다.\n\n서쪽 운하변에 지붕이 있는 쉼터가 생길 것으로 기대하신 주민도 계셨습니다. 최초 도면에는 있었지만, 겨울에 이 길을 이용하는 분들은 지붕보다 앉을 곳이 더 중요하다고 하셨습니다. 다시 일어서기 쉽도록 팔걸이가 있는 좌석을 설치했습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261116-p2-s2.mp3",
-          "start": 31.082,
-          "end": 76.12
+          "start": 33.69,
+          "end": 82.097
         },
         {
           "text": "We're also collecting feedback in two ways. There'll be an online form from opening day. Please use that if you want to tell us about the condition of the crossing, for example if a light stops working. It goes straight to the maintenance team, so you don't have to find the right person to contact. At the end of the month, we'll hold a public meeting at the school. That's where we'll discuss the next stage, including whether to connect the canal path to the sports ground. We'll bring two possible layouts, and there'll be time to comment on both before we decide which one to develop.",
           "ko": "또한 두 가지 방식으로 의견을 받습니다. 개통일부터 온라인 양식을 이용하실 수 있습니다. 예를 들어 조명이 꺼지는 등 다리 시설 상태를 알려 주시려면 그 양식을 사용해 주세요. 접수 내용은 유지관리팀으로 바로 전달되므로 담당자를 직접 찾으실 필요가 없습니다.\n\n이달 말에는 학교에서 주민 설명회를 엽니다. 그 자리에서 운하 산책로를 운동장과 연결할지 등을 포함한 다음 단계의 사업을 논의합니다. 가능한 배치안 두 가지를 가져갈 예정이며, 어느 안을 구체화할지 결정하기 전에 두 안에 모두 의견을 내실 시간이 있습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261116-p2-s3.mp3",
-          "start": 76.12,
-          "end": 113.017
+          "start": 82.097,
+          "end": 120.233
         }
       ],
       "questions": [
@@ -193,6 +190,24 @@
             "distractorEvidence": "That's where we'll discuss the next stage"
           }
         ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "bella"
+        }
+      },
+      "audioGeneration": {
+        "engine": "Kokoro-82M local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "bella"
+        ],
+        "speed": {
+          "A": 0.84
+        },
+        "lufs": -14.1,
+        "mastered": true
       }
     }
   ],

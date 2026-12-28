@@ -9,40 +9,36 @@
       "context": "가상의 대학 식당 사례로 대기시간 안내의 효과를 측정하고 확대 도입 전 정확도를 검증하는 방법을 설명하는 강의입니다.",
       "source": "Original IELTS-style practice using an explicitly hypothetical university dining-hall study",
       "qualityReview": "단일 화자가 병목 식별, 실제 대기시간 측정, 안내 화면 비교와 결과 해석, 예측 검증을 연결합니다. 노트 완성 5문항의 정답 유일성·순서·단어 제한과 문장별 전체 번역을 검토했습니다.",
-      "audio": "audio/d20261124-p4-v2.mp3",
-      "duration": 135.18,
+      "audio": "audio/d20261124-p4-v3.mp3",
+      "duration": 144.98,
       "segments": [
         {
           "text": "Today I'll use a hypothetical university dining hall to show how researchers can separate the length of a wait from the experience of waiting. Imagine that students complain about lunchtime queues. Managers might assume they need more people serving food, yet observation could reveal a different problem. In our example, meals were handed over quickly, while customers accumulated just before payment. Adding another cook would therefore have done little to shorten the queue. Before testing any improvement to information, the team had to identify that bottleneck and keep the number of open tills constant.",
           "ko": "오늘은 가상의 대학 식당을 예로 들어, 연구자가 실제 대기시간과 기다림의 경험을 어떻게 구분할 수 있는지 설명하겠습니다. 학생들이 점심시간 줄에 불만을 제기한다고 가정해 보세요. 관리자는 음식을 나눠 주는 인력을 늘려야 한다고 생각할 수 있지만, 관찰해 보면 다른 문제가 드러날 수도 있습니다. 이 예시에서는 음식 전달은 빨랐지만, 결제 직전에 손님이 몰렸습니다. 따라서 조리사를 한 명 더 배치해도 줄을 줄이는 데 큰 도움이 되지 않았을 것입니다. 정보 제공 방식을 개선하는 실험에 앞서, 연구팀은 이 병목 지점을 파악하고 운영하는 계산대 수를 일정하게 유지해야 했습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261124-p4-v2-s1.mp3",
           "start": 0,
-          "end": 37.052
+          "end": 38.111
         },
         {
           "text": "The measurement began at a line marked on the floor. As each person crossed it, an assistant issued a ticket bearing the current time. The tickets were collected at the till, allowing the team to calculate the actual wait without asking customers to watch a clock. Keeping the ticket also prevented the same customer from being counted twice if they briefly stepped out of line. Lunch periods were divided into equal blocks, and the two versions of the display were alternated between blocks. That reduced the risk of confusing a display effect with a particularly busy period.",
           "ko": "측정은 바닥에 표시한 선에서 시작했습니다. 각 사람이 그 선을 지날 때 조사 보조원이 현재 시간이 찍힌 표를 나눠 줬습니다. 계산대에서 표를 회수했기 때문에, 손님에게 시계를 보라고 하지 않고도 실제 대기시간을 계산할 수 있었습니다. 잠시 줄에서 나갔다 돌아온 손님이 같은 표를 가지고 있으면, 동일인을 두 번 집계하는 일도 방지할 수 있었습니다. 점심시간을 길이가 같은 구간으로 나누고, 구간마다 두 가지 안내 화면을 번갈아 표시했습니다. 이렇게 하면 안내 화면의 효과를 유난히 붐비는 시간대의 영향과 혼동할 위험이 줄어듭니다.",
           "translationMode": "full",
-          "audio": "audio/d20261124-p4-v2-s2.mp3",
-          "start": 37.052,
-          "end": 68.99
+          "start": 38.111,
+          "end": 73.982
         },
         {
           "text": "Both displays gave an estimate in minutes, calculated from the number of customers ahead. One also used a colour to indicate how uncertain that estimate was. This was not a warning about the temperature of the food or the availability of a dish. Immediately after paying, customers completed a short questionnaire about their experience. The largest difference between the two groups concerned uncertainty: people who saw the extra information felt better able to judge whether they would be late. Their estimates of how long they had personally waited, however, were similar.",
           "ko": "두 화면은 모두 앞서 기다리는 손님 수를 바탕으로 예상 대기시간을 분 단위로 안내했습니다. 한 화면에서는 예상치의 불확실성이 어느 정도인지를 색깔로도 표시했습니다. 그 표시는 음식 온도나 특정 메뉴의 품절 여부에 관한 경고가 아니었습니다. 결제 직후 손님들은 이용 경험에 관한 짧은 설문에 응답했습니다. 두 집단 사이에서 가장 큰 차이를 보인 항목은 불확실성이었습니다. 추가 정보를 본 사람들은 자신이 늦을지를 더 잘 판단할 수 있다고 느꼈습니다. 하지만 자신이 실제로 얼마나 기다렸는지 추정한 시간은 두 집단이 비슷했습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261124-p4-v2-s3.mp3",
-          "start": 68.99,
-          "end": 101.713
+          "start": 73.982,
+          "end": 108.348
         },
         {
           "text": "The example illustrates a useful distinction. An information system may improve confidence without making a service faster. It also creates a new responsibility. If the forecast is repeatedly wrong, a clear display could simply communicate misleading information more efficiently. Before expanding the scheme, the researchers therefore recommended checking its accuracy under different levels of demand. They proposed repeating those checks during the term, rather than assuming that a calculation developed on a quiet day would remain reliable when the dining hall filled up.",
           "ko": "이 예시는 중요한 구분을 보여 줍니다. 정보 시스템은 서비스 속도를 높이지 않고도 이용자의 확신을 높일 수 있습니다. 동시에 새로운 책임도 생깁니다. 예상이 반복해서 틀린다면, 보기 쉬운 화면이 잘못된 정보를 더 효율적으로 전달하는 결과만 낳을 수도 있습니다. 그래서 연구자들은 확대 도입에 앞서, 수요 수준이 달라질 때 예상치의 정확도를 확인하도록 권고했습니다. 한산한 날에 만든 계산 방식이 식당이 가득 찼을 때도 계속 믿을 만할 것이라고 가정하는 대신, 학기 중에 그 검증을 반복하자고 제안했습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261124-p4-v2-s4.mp3",
-          "start": 101.713,
-          "end": 135.179
+          "start": 108.348,
+          "end": 144.975
         }
       ],
       "questions": [
@@ -185,18 +181,20 @@
       "speakers": {
         "A": {
           "gender": "M",
-          "voice": "north"
+          "voice": "lewis"
         }
       },
       "audioGeneration": {
-        "engine": "Piper local neural TTS",
+        "engine": "Kokoro-82M local neural TTS",
         "externalScriptTransfer": false,
         "voices": [
-          "north"
+          "lewis"
         ],
-        "lengthScale": {
-          "A": 1.46
-        }
+        "speed": {
+          "A": 1.01
+        },
+        "lufs": -14.2,
+        "mastered": true
       }
     }
   ],

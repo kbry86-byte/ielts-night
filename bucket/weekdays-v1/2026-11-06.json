@@ -9,32 +9,29 @@
       "context": "직접 제작한 IELTS 형식 연습 · 가상 음향 실험 강의",
       "source": "original",
       "qualityReview": "새로운 가상 대합실 음향 연구 강의입니다. 5개 단일 정답과 대본 순서, ONE WORD ONLY 문법, 인과관계 및 전체 문장별 번역을 검토했습니다. 공식 난도 동등성을 보증하지 않습니다.",
-      "audio": "audio/d20261106-p4-v2.mp3",
-      "duration": 121.62,
+      "audio": "audio/d20261106-p4-v3.mp3",
+      "duration": 138.02,
       "segments": [
         {
           "text": "Today we will examine a proposed experiment on spoken announcements in railway waiting rooms. The question is why an announcement that sounds clear near a loudspeaker may become difficult to understand at the other end of the room. Increasing the volume is an obvious response, but it may not solve the underlying problem. Our project instead investigates what happens after sound reaches the room's surfaces. We are interested in understanding speech, rather than simply detecting that a speaker is operating.\nIn a largely empty room, hard walls reflect sound back towards listeners. Several reflected versions of a word can arrive after the original, overlapping with later words. The time taken for this lingering sound to fade is called reverberation time. In our experiment, we would try to reduce it by fitting panels to the ceiling. This keeps the walking area clear while providing space for material that absorbs sound.",
           "ko": "오늘은 철도 대합실의 음성 안내방송에 관한 실험 구상을 살펴보겠습니다. 질문은 스피커 근처에서는 명확하게 들리는 방송이 왜 방 반대편에서는 이해하기 어려워질 수 있는가입니다. 음량을 높이는 것이 분명한 대응이지만, 근본적인 문제를 해결하지는 못할 수도 있습니다. 이번 프로젝트는 대신 소리가 실내 표면에 도달한 후 어떤 일이 생기는지 조사합니다. 우리는 스피커가 작동한다는 사실을 단순히 감지하는 것보다 말을 이해하는 데 관심이 있습니다.\n대체로 비어 있는 방에서는 단단한 벽이 소리를 청취자 쪽으로 반사합니다. 반사된 여러 형태의 단어 소리는 원래 소리보다 늦게 도착하여 뒤따르는 단어들과 겹칠 수 있습니다. 이렇게 남은 소리가 사라지는 데 걸리는 시간을 잔향 시간이라고 합니다. 이번 실험에서는 천장에 패널을 설치하여 그 시간을 줄여 보려 합니다. 이렇게 하면 보행 공간을 비워 두면서 소리를 흡수하는 재료를 설치할 공간을 확보할 수 있습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261106-p4-v2-s1.mp3",
           "start": 0,
-          "end": 50.842
+          "end": 58.357
         },
         {
           "text": "Before comparing recordings, however, we must control the room's occupancy. People and their clothing absorb sound, so an empty room cannot fairly be compared with one containing a crowd. We would therefore keep the number of passengers constant during each trial. Their positions would also be marked, since a group standing together could affect the result differently from individuals spread around the room.\nThe recordings themselves would contain short sentences. Volunteers would write down the final word of each sentence, giving us a measure of intelligibility. All sentences would be spoken by the same person, but their order would change between trials. Randomising this sequence helps prevent memory from improving the scores when someone takes the test again.",
           "ko": "하지만 녹음 결과를 비교하기 전에 실내 재실 조건을 통제해야 합니다. 사람과 그 옷은 소리를 흡수하므로 빈 방과 군중이 있는 방을 공정하게 비교할 수는 없습니다. 따라서 각 시험 동안 승객의 수를 일정하게 유지할 것입니다. 함께 모여 서 있는 집단은 방 곳곳에 흩어진 개인들과 다르게 결과에 영향을 줄 수 있으므로, 그들의 위치도 표시해 둘 것입니다.\n녹음 자체에는 짧은 문장들이 담길 것입니다. 자원봉사자들은 각 문장의 마지막 단어를 받아 적어 말소리가 얼마나 잘 이해되는지를 측정하게 해 줄 것입니다. 모든 문장은 같은 사람이 말하되, 시험마다 순서를 바꿀 것입니다. 이 순서를 무작위로 정하면 같은 사람이 다시 시험을 볼 때 기억으로 인해 점수가 향상되는 것을 방지하는 데 도움이 됩니다.",
           "translationMode": "full",
-          "audio": "audio/d20261106-p4-v2-s2.mp3",
-          "start": 50.842,
-          "end": 92.696
+          "start": 58.357,
+          "end": 104.926
         },
         {
           "text": "Finally, we need to decide where to place the microphones. Measuring directly beneath a loudspeaker would make performance look better than it is for many users. We would include the corners, where reflected sound may produce particularly uneven listening conditions. Comparing these measurements with volunteers' scores should show whether a shorter reverberation time benefits the entire room, rather than just its most favourable seats. The purpose is to evaluate a practical improvement, not merely to obtain an impressive average.",
           "ko": "마지막으로 마이크를 어디에 둘지 결정해야 합니다. 스피커 바로 아래에서 측정하면 많은 이용자가 실제로 경험하는 것보다 성능이 더 좋아 보일 것입니다. 반사음으로 인해 청취 조건이 특히 고르지 않을 수 있는 모서리도 포함할 것입니다. 이 측정값을 자원봉사자의 점수와 비교하면 잔향 시간이 짧아지는 것이 가장 유리한 좌석에만 도움이 되는지, 방 전체에 도움이 되는지 알 수 있을 것입니다. 목적은 단지 인상적인 평균값을 얻는 것이 아니라 실질적인 개선을 평가하는 데 있습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261106-p4-v2-s3.mp3",
-          "start": 92.696,
-          "end": 121.617
+          "start": 104.926,
+          "end": 138.023
         }
       ],
       "questions": [
@@ -188,18 +185,20 @@
       "speakers": {
         "A": {
           "gender": "M",
-          "voice": "p326"
+          "voice": "lewis"
         }
       },
       "audioGeneration": {
-        "engine": "Piper local neural TTS",
+        "engine": "Kokoro-82M local neural TTS",
         "externalScriptTransfer": false,
         "voices": [
-          "p326"
+          "lewis"
         ],
-        "lengthScale": {
-          "A": 1.18
-        }
+        "speed": {
+          "A": 1.03
+        },
+        "lufs": -14.3,
+        "mastered": true
       }
     }
   ],

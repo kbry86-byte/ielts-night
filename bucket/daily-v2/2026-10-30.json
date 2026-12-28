@@ -14,41 +14,36 @@
           "text": "A: For our environmental design project, shall we compare the old library with the new science building?\nB: Their windows and room sizes are completely different. If we find a difference in concentration, we won't know whether lighting caused it.\nA: So we'd be better off changing the lamps in the same room?\nB: Exactly. Keep the location constant and compare two lighting settings there. That gives us a clearer test, although we'll still need to control when the sessions take place.",
           "ko": "학생 A: 환경 설계 프로젝트에서 옛 도서관과 새 과학관을 비교할까요?\n학생 B: 창문과 방 크기가 완전히 달라요. 집중력 차이를 발견해도 조명이 원인인지 알 수 없겠죠.\n학생 A: 그러면 같은 방에서 등을 바꾸는 게 낫겠네요?\n학생 B: 맞아요. 장소를 일정하게 유지하고 거기서 두 조명 설정을 비교하죠. 더 명확한 시험이 되지만 시간대도 여전히 통제해야 해요.",
           "translationMode": "full",
-          "audio": "audio/d20261030-p3-s1.mp3",
           "start": 0,
-          "end": 32.272
+          "end": 27.582
         },
         {
           "text": "A: I thought we could let participants choose whichever session suits them, morning or evening. That might make recruitment easier.\nB: It would, but tiredness could distort the comparison. Evening participants might perform worse simply because they've already studied all day.\nA: Then let's hold both sessions at the same time on different days.\nB: Yes, and use the same participants twice. We'll ask them about sleep too, so we can note any unusual circumstances when interpreting their scores.",
           "ko": "학생 A: 참가자가 편한 시간에 맞춰 오전이나 저녁을 고르게 하면 모집이 쉬울 것 같았어요.\n학생 B: 그렇겠지만 피로가 비교를 왜곡할 수 있어요. 저녁 참가자는 하루 종일 공부해서 성적이 낮을 수 있죠.\n학생 A: 그러면 다른 날 같은 시간에 두 차례 진행해요.\n학생 B: 네, 같은 참가자를 두 번 참여시키고요. 수면도 물어서 점수를 해석할 때 특이한 상황을 기록하죠.",
           "translationMode": "full",
-          "audio": "audio/d20261030-p3-s2.mp3",
-          "start": 32.272,
-          "end": 65.864
+          "start": 27.582,
+          "end": 56.593
         },
         {
           "text": "A: What about the order? If everyone tries the brighter setting first, we'll have a simple timetable.\nB: But they could improve on the second task just through practice. Let's give half the group the brighter setting first and reverse the order for the others.\nA: That should spread the practice effect between conditions. We'll also need two equivalent reading tasks, not exactly the same passage.\nB: Agreed. Otherwise people might remember the answers rather than actually concentrate better under the second setting.",
           "ko": "학생 A: 순서는요? 모두 밝은 설정부터 하면 시간표가 단순해져요.\n학생 B: 하지만 연습만으로 두 번째 과제를 더 잘할 수 있죠. 절반은 밝은 설정부터, 나머지는 반대 순서로 해요.\n학생 A: 그러면 연습 효과가 조건 간에 분산되겠네요. 똑같은 지문 대신 동등한 읽기 과제 두 개도 필요해요.\n학생 B: 동의해요. 아니면 두 번째 설정에서 실제로 더 집중하는 게 아니라 답을 기억할 수도 있어요.",
           "translationMode": "full",
-          "audio": "audio/d20261030-p3-s3.mp3",
-          "start": 65.864,
-          "end": 99.648
+          "start": 56.593,
+          "end": 85.795
         },
         {
           "text": "A: We should divide the practical jobs now. You know the light meter better than I do.\nB: I'll measure the light level at each desk before people arrive, then check it halfway through. Could you prepare the consent forms and explain them to participants?\nA: Yes. I'll make clear that withdrawing won't affect their course marks.\nB: Good. We'll both score the reading tasks afterwards, using the same key, and compare our totals before entering any results in the spreadsheet.",
           "ko": "학생 A: 이제 실무를 나누죠. 당신이 조도계를 저보다 잘 알아요.\n학생 B: 참가자가 오기 전 각 책상 조도를 재고 중간에 다시 확인할게요. 동의서를 준비하고 참가자에게 설명해 줄래요?\n학생 A: 네. 중도에 그만둬도 수업 성적에는 영향이 없다는 점을 분명히 할게요.\n학생 B: 좋아요. 나중에 같은 정답표로 둘 다 읽기 과제를 채점하고, 스프레드시트 입력 전 합계를 비교하죠.",
           "translationMode": "full",
-          "audio": "audio/d20261030-p3-s4.mp3",
-          "start": 99.648,
-          "end": 131.632
+          "start": 85.795,
+          "end": 112.083
         },
         {
           "text": "A: Suppose the brighter condition produces a slightly higher average. Can we recommend replacing all the library lamps?\nB: Not from such a small study. We should report the result cautiously and propose a larger trial before recommending a major purchase.\nA: Right. We can discuss cost and comfort as questions for that next trial.\nB: Exactly. A modest conclusion supported by our evidence will be stronger than an ambitious claim the data cannot justify.",
           "ko": "학생 A: 밝은 조건의 평균이 조금 높으면 도서관의 모든 등을 교체하자고 권할 수 있나요?\n학생 B: 이렇게 작은 연구로는 안 돼요. 결과를 신중히 보고하고 대규모 구매를 권하기 전에 더 큰 시험을 제안해야죠.\n학생 A: 맞아요. 다음 시험에서 다룰 질문으로 비용과 편안함을 논의할 수 있겠네요.\n학생 B: 정확해요. 근거가 뒷받침하는 절제된 결론이 데이터로 정당화할 수 없는 거창한 주장보다 더 설득력 있어요.",
           "translationMode": "full",
-          "audio": "audio/d20261030-p3-s5.mp3",
-          "start": 131.632,
-          "end": 163.064
+          "start": 112.083,
+          "end": 139.877
         }
       ],
       "questions": [
@@ -149,8 +144,32 @@
           "limit": 1
         }
       ],
-      "audio": "audio/d20261030-p3.mp3",
-      "duration": 163.06
+      "audio": "audio/d20261030-p3-v3.mp3",
+      "duration": 139.88,
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "nova"
+        },
+        "B": {
+          "gender": "M",
+          "voice": "liam"
+        }
+      },
+      "audioGeneration": {
+        "engine": "Kokoro-82M local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "nova",
+          "liam"
+        ],
+        "speed": {
+          "A": 0.96,
+          "B": 0.96
+        },
+        "lufs": -14.1,
+        "mastered": true
+      }
     }
   ],
   "sourceStagedDate": "2026-10-30",

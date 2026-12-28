@@ -14,25 +14,22 @@
           "text": "A: Good morning, Westbrook Storage. How can I help?\nB: I'm moving flats next month, but there's a gap before I can collect the new keys. Could I store some furniture with you?\nA: Certainly. May I take your surname first?\nB: It's Fenton, with an E, not an A. F-E-N-T-O-N.\nA: Thank you. Roughly how much space will you need?\nB: I've got a desk, four dining chairs and about ten boxes. Your website suggests twelve square metres for furniture.\nA: That's for the contents of several rooms. For what you've listed, eight square metres should be sufficient, provided the desk legs can be removed.\nB: They can. I'll book that size, then.",
           "ko": "A: 안녕하세요. 웨스트브룩 보관소입니다. 무엇을 도와드릴까요?\nB: 다음 달에 이사하는데 새집 열쇠를 받을 때까지 공백 기간이 있어요. 가구 몇 점을 맡길 수 있을까요?\nA: 물론입니다. 먼저 성함 중 성을 알려주시겠어요?\nB: Fenton입니다. A가 아니라 E가 들어가요. F-E-N-T-O-N입니다.\nA: 감사합니다. 대략 어느 정도 공간이 필요하신가요?\nB: 책상 하나, 식탁 의자 네 개, 상자 열 개 정도가 있어요. 홈페이지에서는 가구 보관에 12제곱미터를 권하던데요.\nA: 그건 방 여러 개에 있던 물건을 보관하는 경우입니다. 말씀하신 물건이라면 책상 다리를 분리할 수 있다는 전제에서 8제곱미터면 충분할 겁니다.\nB: 분리할 수 있어요. 그럼 그 크기로 예약할게요.",
           "translationMode": "full",
-          "audio": "audio/d20261101-p1-v2-s1.mp3",
           "start": 0,
-          "end": 41.127
+          "end": 40.404
         },
         {
           "text": "A: Are any of the boxes particularly delicate?\nB: Two contain glass bowls. I was going to wrap them in newspaper.\nA: Paper is useful for filling empty spaces, but we recommend blankets around the bowls themselves. We can lend you those without charge. Please return them when you leave.\nB: That's helpful. Can you collect everything from my flat?\nA: Yes. Our van is available on the sixteenth of November.\nB: Unfortunately, I won't have finished packing. Would the eighteenth be possible?\nA: Let me check. Yes, there's a morning collection on the eighteenth. I'll reserve it.\nB: Great. I'll make sure the building manager knows you're coming.",
           "ko": "A: 상자 중에 특별히 깨지기 쉬운 물건이 있나요?\nB: 두 상자에는 유리 그릇이 들어 있어요. 신문지로 싸려고 했어요.\nA: 종이는 빈틈을 채우는 데 유용하지만, 그릇 자체는 담요로 감싸시기를 권합니다. 담요는 무료로 빌려드릴 수 있어요. 보관소에서 물건을 빼실 때 돌려주세요.\nB: 도움이 되겠네요. 제집으로 와서 물건을 모두 수거해 주실 수도 있나요?\nA: 네. 저희 승합차는 11월 16일에 이용할 수 있습니다.\nB: 안타깝게도 그때까지 포장을 끝내지 못할 거예요. 18일도 가능할까요?\nA: 확인해 볼게요. 네, 18일 오전 수거가 가능합니다. 예약해 드릴게요.\nB: 좋아요. 건물 관리인에게 오신다는 것을 꼭 알려둘게요.",
           "translationMode": "full",
-          "audio": "audio/d20261101-p1-v2-s2.mp3",
-          "start": 41.127,
-          "end": 81.311
+          "start": 40.404,
+          "end": 79.716
         },
         {
           "text": "A: One final thing: each customer supplies a padlock for their own unit. Bring yours when you come to sign the agreement. We keep a spare key only if you specifically ask us to.\nB: Fine. Does the payment include insurance?\nA: Basic cover is included, but please check the limit against the value of your belongings. I'll email the details this afternoon.\nB: Thank you. I'll read them before I sign anything.",
           "ko": "A: 마지막으로 한 가지 말씀드리면, 고객께서 각자 보관실에 사용할 자물쇠를 준비하셔야 합니다. 계약서에 서명하러 오실 때 가져오세요. 저희는 고객께서 특별히 요청하시는 경우에만 예비 열쇠를 보관합니다.\nB: 알겠습니다. 요금에 보험도 포함되나요?\nA: 기본 보장은 포함되지만, 소지품의 가치와 보상 한도를 비교해 확인해 주세요. 오늘 오후에 자세한 내용을 이메일로 보내드리겠습니다.\nB: 감사합니다. 서명하기 전에 읽어볼게요.",
           "translationMode": "full",
-          "audio": "audio/d20261101-p1-v2-s3.mp3",
-          "start": 81.311,
-          "end": 106.946
+          "start": 79.716,
+          "end": 106.838
         }
       ],
       "questions": [
@@ -122,8 +119,8 @@
           "limit": 1
         }
       ],
-      "audio": "audio/d20261101-p1-v2.mp3",
-      "duration": 106.95,
+      "audio": "audio/d20261101-p1-v3.mp3",
+      "duration": 106.84,
       "difficultyReview": {
         "standard": "cambridge-17-21-v1",
         "referenceBooks": [
@@ -201,24 +198,26 @@
       "speakers": {
         "A": {
           "gender": "M",
-          "voice": "p270"
+          "voice": "onyx"
         },
         "B": {
           "gender": "F",
-          "voice": "sof2436"
+          "voice": "emma"
         }
       },
       "audioGeneration": {
-        "engine": "Piper local neural TTS",
+        "engine": "Kokoro-82M local neural TTS",
         "externalScriptTransfer": false,
         "voices": [
-          "p270",
-          "sof2436"
+          "onyx",
+          "emma"
         ],
-        "lengthScale": {
-          "A": 1.17,
-          "B": 1.24
-        }
+        "speed": {
+          "A": 0.91,
+          "B": 0.91
+        },
+        "lufs": -14.1,
+        "mastered": true
       }
     }
   ],

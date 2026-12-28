@@ -9,32 +9,29 @@
       "context": "직접 제작한 IELTS 형식 연습 · 지역사회 의상 교환 행사 안내",
       "source": "original",
       "qualityReview": "단일 화자의 공공행사 안내입니다. 연기 사유, 기부 표기, 휴식 공간, 봉사 인력과 잔여 의상 처리에 관한 선택형 5문항을 구성했습니다. 정답 순서·경쟁 정보·전체 문장별 번역을 검토했습니다. 공식 시험과 난도 동등성을 보증하지 않습니다.",
-      "audio": "audio/d20261110-p2-v2.mp3",
-      "duration": 117.24,
+      "audio": "audio/d20261110-p2-v3.mp3",
+      "duration": 123.0,
       "segments": [
         {
           "text": "Good evening, everyone, and welcome to our first community costume exchange. I'm Elena, the event coordinator. Before you start looking through the rails, let me explain a few arrangements. Some of you registered for last month's event, which we had to postpone. We had already received plenty of costumes, and the hall was available, so neither of those was the problem. The difficulty was that several people trained to check electrical items were ill. Without them, we couldn't safely accept costumes with lights or batteries. Fortunately, they're all here tonight.\nWhen you hand over a costume, please attach a label stating which character it represents. Don't worry about identifying the maker; a lot of these outfits were made at home. We can measure garments ourselves, so a size isn't essential either. Knowing the character helps us group unfamiliar costumes correctly, particularly when they come from local theatre productions.",
           "ko": "여러분, 안녕하세요. 첫 지역사회 의상 교환 행사에 오신 것을 환영합니다. 저는 행사 담당자 엘레나입니다. 옷걸이에 걸린 의상들을 살펴보시기 전에 몇 가지 운영 사항을 설명드리겠습니다. 여러분 중 일부는 지난달 행사에 신청하셨지만, 저희가 행사를 연기해야 했습니다. 의상은 이미 충분히 받았고 행사장도 사용할 수 있었으므로, 그 두 가지는 문제가 아니었습니다. 문제는 전기용품 점검 교육을 받은 분들 여러 명이 아프셨다는 것입니다. 그분들 없이는 조명이나 배터리가 들어간 의상을 안전하게 받을 수 없었습니다. 다행히 오늘 밤에는 모두 오셨습니다.\n의상을 건네실 때에는 어떤 등장인물을 표현한 것인지 적은 표를 붙여 주세요. 상당수 의상이 집에서 만들어졌으므로 제작자를 밝히려고 애쓰실 필요는 없습니다. 옷의 치수는 저희가 직접 잴 수 있어 크기 표시도 필수는 아닙니다. 등장인물을 알면 생소한 의상들을 올바르게 분류하는 데 도움이 되며, 특히 지역 극단 공연에 사용된 의상일 때 그렇습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261110-p2-v2-s1.mp3",
           "start": 0,
-          "end": 55.473
+          "end": 57.654
         },
         {
           "text": "Once your donation has been checked, you'll receive exchange tokens. There is no charge for admission, but tokens cannot be bought, so please don't offer cash at the desk. Before making a choice, you can use the fitting area behind the stage. The small room beside the entrance looks suitable, but we're keeping it clear for people who need a quiet place to sit. We've put screens around the stage area, and a volunteer will direct you there.\nIf you'd like to help, we're especially short of people who can repair loose fastenings. You don't need professional experience; being able to sew on a button is enough. We have plenty of helpers carrying boxes and welcoming visitors, so please leave those jobs to the existing team.",
           "ko": "기부하신 물품의 점검이 끝나면 교환용 토큰을 받으십니다. 입장료는 없지만 토큰은 구매하실 수 없으므로 안내대에서 현금을 내려고 하지 말아 주세요. 선택하기 전에 무대 뒤의 탈의 공간을 이용하실 수 있습니다. 입구 옆의 작은 방이 적당해 보이지만, 조용히 앉아 쉴 곳이 필요한 분들을 위해 비워 두고 있습니다. 무대 쪽 공간에는 가림막을 설치했으며 자원봉사자가 안내해 드릴 것입니다.\n도움을 주고 싶으시다면, 저희는 특히 헐거워진 잠금장치를 수선할 분들이 부족합니다. 전문 경력은 필요 없으며 단추를 달 수 있으면 충분합니다. 상자를 나르고 방문객을 맞이하는 봉사자는 충분하므로, 그 일은 기존 봉사팀에 맡겨 주세요.",
           "translationMode": "full",
-          "audio": "audio/d20261110-p2-v2-s2.mp3",
-          "start": 55.473,
-          "end": 95.298
+          "start": 57.654,
+          "end": 101.39
         },
         {
           "text": "Finally, what happens to anything left over? We considered donating everything to schools, but their storage space is limited. Instead, a theatre group has agreed to collect the remaining outfits tomorrow. They will keep them for future performances rather than sell them. Please take home any bags you brought, and enjoy finding something unexpected.",
           "ko": "마지막으로, 남은 물건들은 어떻게 될까요? 모든 의상을 학교에 기부하는 방안을 고려했지만, 학교의 보관 공간이 제한적입니다. 대신 한 극단이 내일 남은 의상을 수거하기로 했습니다. 극단은 판매하는 대신 앞으로의 공연에 쓰기 위해 보관할 것입니다. 가져오신 가방은 집으로 가져가 주시고, 뜻밖의 물건을 발견하는 즐거움을 누려 보세요.",
           "translationMode": "full",
-          "audio": "audio/d20261110-p2-v2-s3.mp3",
-          "start": 95.298,
-          "end": 117.237
+          "start": 101.39,
+          "end": 123.0
         }
       ],
       "questions": [
@@ -208,18 +205,20 @@
       "speakers": {
         "A": {
           "gender": "F",
-          "voice": "cori"
+          "voice": "alice"
         }
       },
       "audioGeneration": {
-        "engine": "Piper local neural TTS",
+        "engine": "Kokoro-82M local neural TTS",
         "externalScriptTransfer": false,
         "voices": [
-          "cori"
+          "alice"
         ],
-        "lengthScale": {
-          "A": 0.99
-        }
+        "speed": {
+          "A": 1.0
+        },
+        "lufs": -14.1,
+        "mastered": true
       }
     }
   ],

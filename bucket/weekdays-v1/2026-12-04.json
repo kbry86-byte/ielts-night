@@ -9,40 +9,36 @@
       "context": "박물관 바닥의 마모 흔적이 관람 동선을 얼마나 잘 보여 주는지 설명하는 가상의 강의입니다.",
       "source": "Original IELTS-style fictional practice material",
       "qualityReview": "단일 화자의 학술 강의. 바닥 마모의 원인, 자료 수집과 교란 요인, 해석의 한계를 순서대로 설명합니다. 정답 순서, 지시문과 근거, 전체 문장별 번역을 검토했습니다.",
-      "audio": "audio/d20261204-p4-v2.mp3",
-      "duration": 113.07,
+      "audio": "audio/d20261204-p4-v3.mp3",
+      "duration": 131.98,
       "segments": [
         {
           "text": "In this lecture, we'll look at how a museum might reconstruct past patterns of movement when visitor records are incomplete. Our example is a fictional gallery with a stone floor. Over many years, shoes can change the appearance of stone, although the effect is not always a visible groove. In some areas, repeated contact produces a polished surface. This is useful because a change in shine can be detected before there is much loss of material. However, it would be a mistake to treat every glossy patch as evidence of heavy traffic.",
           "ko": "이 강의에서는 방문객 기록이 불완전할 때 박물관이 과거의 이동 패턴을 어떻게 추정할 수 있는지 살펴보겠습니다. 예시는 돌 바닥을 갖춘 가상의 전시실입니다. 오랜 세월 신발이 돌의 외관을 바꿀 수 있지만, 그 결과가 항상 눈에 보이는 홈으로 나타나는 것은 아닙니다. 일부 구역에서는 반복된 접촉 때문에 표면이 매끄럽고 윤이 납니다. 재료가 많이 닳아 없어지기 전에 광택의 변화를 감지할 수 있으므로 이는 유용합니다. 그러나 윤이 나는 모든 부분을 통행량이 많았다는 증거로 보면 안 됩니다.",
           "translationMode": "full",
-          "audio": "audio/d20261204-p4-v2-s1.mp3",
           "start": 0,
-          "end": 31.116
+          "end": 36.791
         },
         {
           "text": "To record the marks, the survey team takes images from a fixed position. Light is the first thing they control. If daylight falls across the floor from a different direction on the second visit, two images may suggest that the surface has changed when in fact it hasn't. The team therefore blocks the windows and uses lamps at the same angle each time. They also leave a thin ruler beside the area being photographed, allowing anyone who studies the images later to estimate the dimensions of individual marks.",
           "ko": "흔적을 기록하기 위해 조사팀은 고정된 위치에서 사진을 찍습니다. 가장 먼저 통제하는 것은 빛입니다. 두 번째 방문에서 햇빛이 다른 방향으로 바닥에 비치면 실제로는 표면이 그대로인데도 두 사진은 표면이 변한 듯 보일 수 있습니다. 따라서 조사팀은 창문을 가리고 매번 같은 각도로 조명을 비춥니다. 또 촬영 구역 옆에 얇은 자를 두어 나중에 사진을 보는 사람이 개별 흔적의 크기를 추정할 수 있게 합니다.",
           "translationMode": "full",
-          "audio": "audio/d20261204-p4-v2-s2.mp3",
-          "start": 31.116,
-          "end": 61.106
+          "start": 36.791,
+          "end": 71.352
         },
         {
           "text": "A second strand of the study involves old records. One particularly helpful source is a collection of photographs showing the room before it was refitted. Those photographs rarely show the floor clearly, but they do show where the display cases stood. This matters because a strip of stone with little wear could mark a spot that visitors couldn't reach, rather than a route they deliberately avoided. By drawing the former layout over a plan of the room, the researchers can distinguish some of those possibilities.",
           "ko": "연구의 두 번째 부분은 오래된 기록을 살펴보는 것입니다. 특히 유용한 자료는 전시실을 개조하기 전의 모습을 보여 주는 사진 모음입니다. 그 사진들에는 바닥이 선명하게 나오는 경우가 드물지만, 전시 진열장이 어디에 있었는지는 보입니다. 덜 닳은 돌 구역이 관람객이 일부러 피한 경로가 아니라 접근 자체가 불가능했던 곳일 수 있기 때문에 중요합니다. 전시실 평면도에 과거 배치를 겹쳐 그려 보면 연구진은 이런 가능성 중 일부를 구분할 수 있습니다.",
           "translationMode": "full",
-          "audio": "audio/d20261204-p4-v2-s3.mp3",
-          "start": 61.106,
-          "end": 89.946
+          "start": 71.352,
+          "end": 104.509
         },
         {
           "text": "Finally, consider what the pattern cannot tell us. A band of wear leading away from the main entrance might suggest a preferred route, but it doesn't show the direction of travel. Staff returning equipment at the end of the day might have used exactly the same strip as visitors arriving in the morning. The safest conclusion is therefore about which sections of the floor carried movement, not who moved there or in what order.",
           "ko": "마지막으로 이 패턴이 무엇을 알려 주지 못하는지 생각해 봅시다. 정문에서 뻗어 나가는 마모 띠는 사람들이 선호한 경로임을 시사할 수 있지만, 이동 방향은 보여 주지 않습니다. 하루 일과가 끝날 때 장비를 돌려놓던 직원이 아침에 들어오던 방문객과 정확히 같은 바닥 구역을 지났을 수도 있습니다. 따라서 가장 신중한 결론은 바닥의 어느 구간에서 이동이 일어났는지에 관한 것이지 누가 그곳을 지났는지 또는 어떤 순서로 이동했는지에 관한 것이 아닙니다.",
           "translationMode": "full",
-          "audio": "audio/d20261204-p4-v2-s4.mp3",
-          "start": 89.946,
-          "end": 113.073
+          "start": 104.509,
+          "end": 131.983
         }
       ],
       "questions": [
@@ -183,19 +179,21 @@
         ]
       },
       "audioGeneration": {
-        "engine": "Piper local neural TTS",
+        "engine": "Kokoro-82M local neural TTS",
         "externalScriptTransfer": false,
         "voices": [
-          "p326"
+          "george"
         ],
-        "lengthScale": {
-          "A": 1.28
-        }
+        "speed": {
+          "A": 0.98
+        },
+        "lufs": -14.1,
+        "mastered": true
       },
       "speakers": {
         "A": {
           "gender": "M",
-          "voice": "p326"
+          "voice": "george"
         }
       }
     }
