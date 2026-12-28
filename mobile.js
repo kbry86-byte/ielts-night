@@ -14,13 +14,13 @@
   window.addEventListener('appinstalled',()=>{installEvent=null;installButton.hidden=true;status.textContent='앱 설치가 완료됐습니다.';});
   const publicURL='https://ielts-night-pro.kbry17.chatgpt.site/';
   document.getElementById('copy-app-link').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(publicURL);status.textContent='휴대전화 접속 주소를 복사했습니다.';}catch{status.textContent='접속 주소: '+publicURL;}});
-  document.getElementById('share-app-link').addEventListener('click',async()=>{if(!navigator.share){status.textContent='주소 복사를 눌러 휴대전화로 보내주세요.';return;}try{await navigator.share({title:'IELTS 밤 11시',text:'하루 5문항 리스닝 앱',url:publicURL});}catch(e){if(e.name!=='AbortError')status.textContent='공유가 지원되지 않으면 주소를 복사해 주세요.';}});
+  document.getElementById('share-app-link').addEventListener('click',async()=>{if(!navigator.share){status.textContent='주소 복사를 눌러 휴대전화로 보내주세요.';return;}try{await navigator.share({title:'IELTS 리스닝',text:'하루 5문항 리스닝 앱',url:publicURL});}catch(e){if(e.name!=='AbortError')status.textContent='공유가 지원되지 않으면 주소를 복사해 주세요.';}});
   function keyboard(){const focused=/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName)&&!['radio','checkbox','range','file'].includes(document.activeElement?.type);const covered=window.visualViewport?window.innerHeight-window.visualViewport.height:0;document.body.classList.toggle('keyboard-open',focused&&covered>130);}
   window.visualViewport?.addEventListener('resize',keyboard);document.addEventListener('focusin',keyboard);document.addEventListener('focusout',()=>setTimeout(keyboard,100));
   // Expose mobile media controls where the operating system supports them.
   const players=[document.getElementById('audio'),document.getElementById('external-audio')];
   if('mediaSession' in navigator){
-    const update=()=>{if(typeof MediaMetadata==='function')navigator.mediaSession.metadata=new MediaMetadata({title:document.getElementById('tracktitle').textContent,artist:'IELTS 밤 11시',album:'매일 한 Part · 5문항 리스닝',artwork:[{src:new URL('icons/app-512-campus.png',location.href).href,sizes:'512x512',type:'image/png'}]});};
+    const update=()=>{if(typeof MediaMetadata==='function')navigator.mediaSession.metadata=new MediaMetadata({title:document.getElementById('tracktitle').textContent,artist:'IELTS 리스닝',album:'매일 한 Part · 5문항 리스닝',artwork:[{src:new URL('icons/app-512-campus.png',location.href).href,sizes:'512x512',type:'image/png'}]});};
     const handlers={play:()=>{if(typeof audio!=='undefined'&&audio.paused)document.getElementById('play').click();},pause:()=>{if(typeof audio!=='undefined')audio.pause();},seekbackward:()=>document.querySelector('[data-action="seekback"]:not(:disabled)')?.click(),seekforward:()=>document.querySelector('[data-action="seekforward"]:not(:disabled)')?.click()};
     for(const [action,handler] of Object.entries(handlers)){try{navigator.mediaSession.setActionHandler(action,handler);}catch{}}
     for (const player of players) {
