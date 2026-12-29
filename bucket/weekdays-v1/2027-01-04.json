@@ -1,0 +1,229 @@
+{
+  "date": "2027-01-04",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20270104-p3",
+      "part": 3,
+      "title": "Planning an oral history of a shoe factory",
+      "context": "두 학생이 문 닫은 신발 공장의 구술사 과제를 두고 인터뷰 대상, 사전 안내, 녹음 장소, 녹취 방법과 자료 보관처를 협의합니다.",
+      "source": "Original IELTS-style fictional practice material",
+      "qualityReview": "두 학생의 과제 협의. 인터뷰 대상은 관리자에서 기계공으로, 녹음 장소는 스튜디오에서 가정 방문으로, 보관처는 웹사이트에서 도서관으로 바뀝니다. 정답 순서와 근거, 선택지의 단일 정답, 전체 문장별 번역을 검토했습니다.",
+      "audio": "audio/d20270104-p3.mp3",
+      "segments": [
+        {
+          "text": "A: Priya, have you got a minute to discuss our oral history project? I thought we could begin by interviewing the shoe factory's former managers. Their names are in the company records, so they'd be easy to trace.\nB: They would, Marcus, but nearly everything we've got comes from the managers: letters, reports, even speeches. What's missing is how the place felt to the people on the machines.\nA: I suppose so. And the machinists' stories would probably be livelier, too.\nB: Maybe, but that's not why I'm suggesting it. I just don't want us to repeat what's been recorded.\nA: No, you've convinced me. Machinists first, then.",
+          "ko": "A: 프리야, 우리 구술사 과제 얘기할 시간 잠깐 있어? 나는 신발 공장의 예전 관리자들을 인터뷰하는 것부터 시작하면 어떨까 생각했어. 회사 기록에 이름이 있으니까 찾기 쉬울 거야.\nB: 그렇긴 해, 마커스. 그런데 우리가 가진 자료는 거의 전부 관리자들한테서 나온 거야. 편지, 보고서, 심지어 연설문까지. 빠져 있는 건 기계를 돌리던 사람들에게 그곳이 어떻게 느껴졌는가 하는 거야.\nA: 그런 것 같네. 그리고 기계공들의 이야기가 아마 더 생생하기도 할 거야.\nB: 그럴지도 모르지만, 그래서 제안하는 건 아니야. 나는 그저 이미 기록된 것을 우리가 되풀이하지 않았으면 해.\nA: 그래, 네 말에 설득됐어. 그럼 기계공들부터 하자.",
+          "translationMode": "full",
+          "start": 0,
+          "end": 39.022
+        },
+        {
+          "text": "B: I've drafted twenty questions. Should we send them out in advance?\nA: I was going to say yes, because it would calm people's nerves. But Dr Ellis told me about a student who did that, and everyone turned up with a speech they'd practically learnt by heart.\nB: That's exactly what we don't want. So no warning at all?\nA: That seems a bit unfair. How about just telling them the general topics, say, training, friendships and the closure, and keeping the actual questions to ourselves?\nB: Yes, that's a sensible middle way.",
+          "ko": "B: 질문 스무 개를 초안으로 만들어 봤어. 미리 보내 줘야 할까?\nA: 그렇다고 말하려던 참이었어. 사람들의 긴장을 풀어 줄 테니까. 그런데 엘리스 박사님이 그렇게 했던 학생 얘기를 해 주셨는데, 모두가 거의 외우다시피 한 연설을 준비해서 나타났대.\nB: 그게 바로 우리가 원하지 않는 거야. 그럼 아예 아무것도 미리 알려 주지 말까?\nA: 그건 좀 불공평한 것 같아. 전반적인 주제, 그러니까 교육 훈련, 동료 간의 우정, 공장 폐쇄 같은 것만 알려 주고 실제 질문은 우리만 알고 있는 게 어때?\nB: 그래, 그게 합리적인 절충안이네.",
+          "translationMode": "full",
+          "start": 39.022,
+          "end": 70.785
+        },
+        {
+          "text": "A: Where shall we record? The university studio is free on Fridays, and the sound would be excellent.\nB: I know, but a studio might make people stiff. We could visit their homes.\nA: My worry there is noise. When I recorded my grandfather, his kitchen clock ruined half of it.\nB: We can always ask to change rooms. What really attracts me is the things people keep: photographs, old tools, wage slips. Once someone picks one of those up, the memories tend to come back.\nA: I hadn't thought of that. OK, home visits.",
+          "ko": "A: 녹음은 어디서 할까? 대학 스튜디오가 금요일마다 비어 있고, 음질도 아주 좋을 거야.\nB: 알아, 그런데 스튜디오에서는 사람들이 굳어 버릴 수도 있어. 집으로 찾아갈 수도 있잖아.\nA: 그 경우에 내가 걱정하는 건 소음이야. 우리 할아버지를 녹음했을 때 부엌 시계 소리가 절반을 망쳐 놨거든.\nB: 방을 바꿔 달라고 부탁하면 언제든 해결돼. 내가 정말 끌리는 건 사람들이 간직하고 있는 물건들이야. 사진, 오래된 연장, 급여 명세서 같은 것. 누군가 그중 하나를 집어 들면 기억이 되살아나는 경우가 많거든.\nA: 그건 생각 못 했네. 좋아, 가정 방문으로 하자.",
+          "translationMode": "full",
+          "start": 70.785,
+          "end": 104.519
+        },
+        {
+          "text": "A: Then there's the typing up. Couldn't software do that?\nB: I tried it on a sample. It was quick, and it coped with the local accent better than I'd expected, but the names of the tools and stitches came out as nonsense.\nA: So we'd use it for a rough version and correct those parts by ear.\nB: Agreed. And what do we do with everything at the end?\nA: A website would reach the most people.\nB: Perhaps, but who'd run it once we graduate? Those projects often vanish. What about the town library? It already has a local collection, and a librarian who'd keep ours in good order for years.\nA: That's safer, isn't it? Let's leave the website, then.",
+          "ko": "A: 그다음은 녹취를 글로 옮기는 일이야. 소프트웨어가 하면 안 될까?\nB: 샘플로 시험해 봤어. 빨랐고, 지역 억양도 내가 예상했던 것보다 잘 처리했는데, 연장과 바느질 기법의 이름은 말도 안 되는 글자로 나왔어.\nA: 그럼 초벌을 만드는 데 쓰고 그런 부분은 귀로 들으면서 고치자.\nB: 동의해. 그리고 마지막에 이 자료를 전부 어떻게 하지?\nA: 웹사이트가 가장 많은 사람에게 닿을 거야.\nB: 그럴지도 모르지만, 우리가 졸업하고 나면 누가 운영하겠어? 그런 프로젝트는 사라져 버리는 경우가 많아. 시립 도서관은 어때? 이미 지역 자료 컬렉션이 있고, 우리 자료를 몇 년이고 잘 정돈해 관리해 줄 사서도 있어.\nA: 그게 더 안전하겠네, 그렇지? 그럼 웹사이트는 그만두자.",
+          "translationMode": "full",
+          "start": 104.519,
+          "end": 145.544
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20270104-p3-q1",
+          "segment": 0,
+          "prompt": "Why does Priya want to interview the machinists before anyone else?",
+          "answer": "B",
+          "options": [
+            "A. They will be simple to contact.",
+            "B. Their point of view is absent from existing sources.",
+            "C. Their stories will be more entertaining."
+          ],
+          "evidence": "What's missing is how the place felt to the people on the machines.",
+          "why": "기존 자료는 거의 관리자 쪽에서 나온 것이고, 기계공들이 느낀 점이 빠져 있기 때문입니다.",
+          "pair": [
+            "Their point of view is absent from existing sources",
+            "What's missing is how the place felt to the people on the machines"
+          ],
+          "trap": "찾기 쉽다는 말(A)은 관리자에 관한 것입니다. 이야기가 더 생생하다(C)는 마커스의 의견이고, 프리야는 그 때문이 아니라고 말합니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · 제안의 이유"
+        },
+        {
+          "id": "d20270104-p3-q2",
+          "segment": 1,
+          "prompt": "What will interviewees be given before they are recorded?",
+          "answer": "C",
+          "options": [
+            "A. the complete list of questions",
+            "B. no information of any kind",
+            "C. an outline of the main themes"
+          ],
+          "evidence": "just telling them the general topics",
+          "why": "질문은 보내지 않고 전반적인 주제만 미리 알려 주기로 합의합니다.",
+          "pair": [
+            "an outline of the main themes",
+            "just telling them the general topics"
+          ],
+          "trap": "질문을 미리 보내자는 안(A)은 외운 답변이 나올 수 있어 버리고, 아무것도 알리지 않는 안(B)은 불공평하다는 이유로 거절합니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · 절충된 최종 결정"
+        },
+        {
+          "id": "d20270104-p3-q3",
+          "segment": 2,
+          "prompt": "According to Priya, what is the main benefit of recording people in their homes?",
+          "answer": "A",
+          "options": [
+            "A. Personal belongings can help them to remember.",
+            "B. There will be less background noise.",
+            "C. Visits can be arranged for any day of the week."
+          ],
+          "evidence": "Once someone picks one of those up, the memories tend to come back.",
+          "why": "집에 간직한 사진이나 연장을 집어 들면 기억이 되살아난다는 점이 가장 큰 장점입니다.",
+          "pair": [
+            "Personal belongings can help them to remember",
+            "Once someone picks one of those up, the memories tend to come back"
+          ],
+          "trap": "소음(B)은 집에서 녹음할 때의 장점이 아니라 마커스의 걱정거리입니다. 요일(C)은 스튜디오가 금요일에 빈다는 말에서 나올 뿐입니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · 핵심 장점 파악"
+        },
+        {
+          "id": "d20270104-p3-q4",
+          "segment": 3,
+          "prompt": "What went wrong when Priya tried the transcription software?",
+          "answer": "C",
+          "options": [
+            "A. It took too long to produce a text.",
+            "B. It was confused by the way local people speak.",
+            "C. It could not deal with specialist vocabulary."
+          ],
+          "evidence": "the names of the tools and stitches came out as nonsense",
+          "why": "연장과 바느질 기법의 이름 같은 전문 용어를 제대로 옮기지 못했습니다.",
+          "pair": [
+            "could not deal with specialist vocabulary",
+            "the names of the tools and stitches came out as nonsense"
+          ],
+          "trap": "속도는 빨랐고(A 오답), 지역 억양은 예상보다 잘 처리했습니다(B 오답).",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · 문제점 파악"
+        },
+        {
+          "id": "d20270104-p3-q5",
+          "segment": 3,
+          "prompt": "Why do the students prefer to give their material to the town library?",
+          "answer": "B",
+          "options": [
+            "A. It will attract a wider audience there.",
+            "B. It will be properly maintained in the long term.",
+            "C. It will be easier for them to add new interviews."
+          ],
+          "evidence": "a librarian who'd keep ours in good order for years",
+          "why": "도서관에는 자료를 오랫동안 잘 관리해 줄 사서가 있어 더 안전하다고 판단합니다.",
+          "pair": [
+            "properly maintained in the long term",
+            "keep ours in good order for years"
+          ],
+          "trap": "가장 많은 사람에게 닿는다(A)는 말은 도서관이 아니라 웹사이트에 관한 것입니다. 인터뷰를 추가한다(C)는 말은 나오지 않습니다.",
+          "type": "choice",
+          "format": "multiple-choice",
+          "tag": "객관식 · 최종 선택의 이유"
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "두 학생이 연구 방법을 협의하는 Part 3. 의견 변화 1: 마커스가 관리자 우선 인터뷰를 제안했다가 프리야의 근거를 듣고 기계공 우선으로 바꿈. 의견 변화 2: 질문 사전 발송과 무안내를 모두 버리고 주제만 알리는 절충안에 합의. 의견 변화 3: 스튜디오 녹음에서 가정 방문으로 변경.",
+        "items": [
+          {
+            "qid": "d20270104-p3-q1",
+            "skill": "두 화자가 말한 이유 중 특정 화자의 진짜 이유를 가려내기",
+            "paraphrase": "‘absent’가 ‘What's missing’으로, ‘point of view’가 ‘how the place felt to the people’로 바뀌어 나옵니다.",
+            "distractor": "생생한 이야기(C)는 언급되지만 프리야가 자신의 이유가 아니라고 부정합니다.",
+            "distractorEvidence": "that's not why I'm suggesting it"
+          },
+          {
+            "qid": "d20270104-p3-q2",
+            "skill": "두 극단의 제안이 거절된 뒤 나오는 절충안 포착",
+            "paraphrase": "‘main themes’가 ‘general topics’로 바뀌어 나옵니다.",
+            "distractor": "아무것도 알리지 않는 안(B)은 질문 형태로 나오지만 마커스가 불공평하다며 거절합니다.",
+            "distractorEvidence": "That seems a bit unfair"
+          },
+          {
+            "qid": "d20270104-p3-q3",
+            "skill": "장소별 장단점을 구분하고 강조된 장점 찾기",
+            "paraphrase": "‘Personal belongings’는 ‘the things people keep’, ‘help them to remember’는 ‘the memories tend to come back’과 대응합니다.",
+            "distractor": "소음(B)은 가정 방문의 단점으로 제기된 내용입니다.",
+            "distractorEvidence": "My worry there is noise."
+          },
+          {
+            "qid": "d20270104-p3-q4",
+            "skill": "긍정 평가 뒤 but 다음에 나오는 문제점 듣기",
+            "paraphrase": "‘specialist vocabulary’가 ‘the names of the tools and stitches’라는 구체적인 예로 제시됩니다.",
+            "distractor": "억양(B)이 언급되지만 예상보다 잘 처리했다는 긍정적인 평가입니다.",
+            "distractorEvidence": "it coped with the local accent better than I'd expected"
+          },
+          {
+            "qid": "d20270104-p3-q5",
+            "skill": "버려진 대안의 장점과 최종 선택의 이유 구분",
+            "paraphrase": "‘maintained’가 ‘keep … in good order’로, ‘in the long term’이 ‘for years’로 바뀌어 나옵니다.",
+            "distractor": "더 많은 사람에게 닿는다는 장점(A)은 두 사람이 포기한 웹사이트의 장점입니다.",
+            "distractorEvidence": "A website would reach the most people."
+          }
+        ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "M",
+          "voice": "eric"
+        },
+        "B": {
+          "gender": "F",
+          "voice": "alice"
+        }
+      },
+      "duration": 145.54,
+      "audioGeneration": {
+        "engine": "Kokoro-82M local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "eric",
+          "alice"
+        ],
+        "speed": {
+          "A": 0.89,
+          "B": 0.89
+        },
+        "lufs": -14.1,
+        "mastered": true
+      }
+    }
+  ],
+  "fingerprint": "25e0d33933c99a7e0eb2aba48c24b7aa31ab4f738255e9fc753963ac94311fff",
+  "publishedAt": "2026-12-29T19:47:40.000Z"
+}
