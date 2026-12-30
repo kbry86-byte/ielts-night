@@ -1,0 +1,203 @@
+{
+  "date": "2027-01-05",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20270105-p4",
+      "part": 4,
+      "title": "How barn owls hunt in the dark",
+      "context": "원숭이올빼미(barn owl)가 어둠 속에서 소리로 먹이를 찾는 방법, 조용한 비행의 비결, 약점과 보호 방안을 설명하는 가상의 강의입니다.",
+      "source": "Original IELTS-style fictional practice material",
+      "qualityReview": "단일 화자(여성)의 학술 강의. 실험 → 청각 구조 → 조용한 비행 → 약점과 보호 대책의 원인·결과 구조로 전개합니다. 정답 순서, ONE WORD ONLY, 단복수(hedges), 근거 문장, 구간별 전체 번역을 검토했습니다.",
+      "audio": "audio/d20270105-p4.mp3",
+      "segments": [
+        {
+          "text": "This morning I'm going to talk about the barn owl, a bird that can catch a mouse in almost total darkness. For a long time, people believed this was simply a matter of excellent eyesight. But laboratory experiments showed that sight can't be the whole story. Researchers released a mouse in a completely dark room, with a dry leaf tied to its tail. The floor was soft, so the animal itself made almost no sound. When the owl attacked, it struck the leaf rather than the mouse. Clearly, the bird was aiming at a noise.",
+          "ko": "오늘 오전에는 거의 완전한 어둠 속에서도 쥐를 잡을 수 있는 새, 원숭이올빼미에 대해 이야기하려 합니다. 오랫동안 사람들은 이것이 그저 뛰어난 시력 덕분이라고 믿었습니다. 그러나 실험실 실험은 시력만으로는 전부 설명할 수 없다는 것을 보여 주었습니다. 연구자들은 완전히 어두운 방에 꼬리에 마른 나뭇잎을 묶은 쥐를 풀어놓았습니다. 바닥이 푹신해서 쥐 자체는 거의 소리를 내지 않았습니다. 올빼미는 공격할 때 쥐가 아니라 나뭇잎을 덮쳤습니다. 분명히 이 새는 소리를 겨냥하고 있었던 것입니다.",
+          "translationMode": "full",
+          "start": 0,
+          "end": 35.76
+        },
+        {
+          "text": "So how does an owl work out where a noise is coming from? Part of the answer is its flat, heart-shaped face. The stiff feathers around the edge collect sound and direct it towards the ears. The ears themselves are hidden, and here's the surprising part: they aren't symmetrical. The two openings differ in height, with the left one slightly above the right. As a result, a sound from below reaches each ear with a slightly different strength, and that tells the owl whether its target is above or below it.",
+          "ko": "그렇다면 올빼미는 소리가 어디에서 나는지 어떻게 알아낼까요? 답의 일부는 납작한 하트 모양의 얼굴에 있습니다. 얼굴 가장자리의 뻣뻣한 깃털이 소리를 모아 귀 쪽으로 보냅니다. 귀 자체는 가려져 있는데, 놀라운 점은 바로 이것입니다. 두 귀가 대칭이 아니라는 것입니다. 두 귓구멍은 높이가 서로 달라서 왼쪽이 오른쪽보다 약간 위에 있습니다. 그 결과 아래쪽에서 나는 소리는 양쪽 귀에 조금 다른 세기로 도달하고, 이를 통해 올빼미는 목표물이 자기보다 위에 있는지 아래에 있는지 압니다.",
+          "translationMode": "full",
+          "start": 35.76,
+          "end": 69.275
+        },
+        {
+          "text": "Hearing like this would be of little use if the owl were noisy in flight. Its wings are unusually large for such a light body, so it can glide slowly without much flapping. The feathers also have a velvety surface. But what has really interested engineers is the front edge of the wing, where a row of tiny hooks forms something like a comb. This breaks up the air as it flows over the wing, and so less noise is produced.",
+          "ko": "올빼미가 날 때 시끄럽다면 이런 청력은 별 쓸모가 없을 것입니다. 올빼미의 날개는 가벼운 몸에 비해 유난히 커서, 날갯짓을 많이 하지 않고도 천천히 활공할 수 있습니다. 깃털 표면도 벨벳처럼 부드럽습니다. 하지만 공학자들이 정말로 관심을 가진 것은 날개의 앞쪽 가장자리인데, 그곳에는 아주 작은 갈고리들이 한 줄로 늘어서 빗과 비슷한 모양을 이룹니다. 이것이 날개 위로 흐르는 공기를 잘게 나누어 소음이 덜 생기게 합니다.",
+          "translationMode": "full",
+          "start": 69.275,
+          "end": 98.163
+        },
+        {
+          "text": "There is a price to pay, however. Soft feathers are not very waterproof, and they soak up water quickly. During long spells of rain, therefore, barn owls may be unable to hunt and can go hungry. People create further difficulties. Old barns have been converted into houses, and although nest boxes have helped to replace them, they do nothing about traffic. Barn owls fly low over roadside grass, often straight into the path of vehicles. One suggestion is to plant hedges beside major roads, which would force the birds to fly higher, safely above the cars.",
+          "ko": "그러나 치러야 할 대가가 있습니다. 부드러운 깃털은 방수가 잘 되지 않아 물을 금세 빨아들입니다. 그래서 비가 오래 이어지는 동안에는 원숭이올빼미가 사냥을 하지 못해 굶주릴 수 있습니다. 사람들은 또 다른 어려움을 만듭니다. 오래된 헛간들이 주택으로 개조되었고, 둥지 상자가 헛간을 대신하는 데 도움이 되기는 했지만, 교통 문제에는 아무런 도움이 되지 않습니다. 원숭이올빼미는 길가 풀밭 위를 낮게 날다가 차량이 다니는 길로 곧장 들어가는 일이 많습니다. 한 가지 제안은 주요 도로 옆에 산울타리를 심는 것인데, 그러면 새들이 자동차 위로 안전하게 더 높이 날 수밖에 없게 됩니다.",
+          "translationMode": "full",
+          "start": 98.163,
+          "end": 137.848
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20270105-p4-q1",
+          "segment": 0,
+          "prompt": "In a dark room, the owl hit a ______ attached to a mouse.",
+          "answer": "leaf",
+          "evidence": "it struck the leaf rather than the mouse",
+          "why": "올빼미는 쥐가 아니라 쥐의 꼬리에 묶여 소리를 낸 나뭇잎을 덮쳤습니다.",
+          "pair": [
+            "hit a ... attached to a mouse",
+            "struck the leaf ... tied to its tail"
+          ],
+          "trap": "‘mouse’와 ‘floor’도 함께 들리지만, 쥐는 거의 소리를 내지 않았고 실제로 공격받은 것은 leaf입니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20270105-p4-q2",
+          "segment": 1,
+          "prompt": "The two ear openings are not at the same ______.",
+          "answer": "height",
+          "evidence": "The two openings differ in height",
+          "why": "두 귓구멍은 높이가 달라 소리가 위에서 나는지 아래에서 나는지 판단할 수 있습니다.",
+          "pair": [
+            "not at the same ...",
+            "differ in ..."
+          ],
+          "trap": "바로 뒤의 ‘strength’는 귀에 도달하는 소리의 세기이며, 귓구멍의 위치 차이가 아닙니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20270105-p4-q3",
+          "segment": 2,
+          "prompt": "Hooks shaped like a ______ on the wing's front edge make flight quieter.",
+          "answer": "comb",
+          "evidence": "forms something like a comb",
+          "why": "날개 앞쪽 가장자리의 작은 갈고리들이 빗 모양을 이루어 소음을 줄입니다.",
+          "pair": [
+            "make flight quieter",
+            "less noise is produced"
+          ],
+          "trap": "‘velvety surface’도 깃털의 특징으로 나오지만 앞쪽 가장자리의 갈고리 모양을 가리키는 말은 comb입니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20270105-p4-q4",
+          "segment": 3,
+          "prompt": "Hunting may be impossible during long periods of ______.",
+          "answer": "rain",
+          "evidence": "During long spells of rain",
+          "why": "깃털이 물을 빨리 흡수하므로 비가 오래 이어지면 사냥을 하지 못할 수 있습니다.",
+          "pair": [
+            "Hunting may be impossible during long periods",
+            "During long spells ... may be unable to hunt"
+          ],
+          "trap": "앞 문장의 ‘water’는 깃털이 빨아들이는 것이고, 오래 이어지는 날씨는 rain입니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        },
+        {
+          "id": "d20270105-p4-q5",
+          "segment": 3,
+          "prompt": "Planting ______ along main roads could make owls fly higher.",
+          "answer": "hedges",
+          "evidence": "plant hedges beside major roads",
+          "why": "주요 도로 옆에 산울타리를 심으면 새들이 자동차보다 높이 날게 됩니다. 복수형 hedges로 씁니다.",
+          "pair": [
+            "along main roads",
+            "beside major roads"
+          ],
+          "trap": "길가의 ‘grass’는 올빼미가 낮게 날게 되는 장소이고, 더 높이 날게 하려고 심는 것은 hedges입니다.",
+          "type": "completion",
+          "format": "note-completion",
+          "tag": "강의 노트 완성 · ONE WORD ONLY",
+          "limit": 1
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-17-21-v1",
+        "referenceBooks": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "끊기지 않는 단일 화자 강의로, 올빼미의 소리 기반 사냥을 실험 결과·귀의 구조·날개 구조·약점의 인과관계로 설명합니다. 노트 완성 5문항(ONE WORD ONLY)이며 쉬운 일상 명사가 학술적 설명 속에 들어 있습니다.",
+        "items": [
+          {
+            "qid": "d20270105-p4-q1",
+            "skill": "실험 상황에서 공격 대상(rather than 앞뒤)을 구별",
+            "paraphrase": "문항의 ‘hit’은 대본의 ‘struck’에, ‘attached to’는 ‘tied to’에 대응합니다.",
+            "distractor": "floor는 쥐의 소리를 없앤 조건일 뿐 올빼미가 덮친 대상이 아닙니다.",
+            "distractorEvidence": "The floor was soft"
+          },
+          {
+            "qid": "d20270105-p4-q2",
+            "skill": "‘다르다’는 의미의 paraphrase를 듣고 비교 기준이 되는 명사 포착",
+            "paraphrase": "문항의 ‘not at the same’은 대본의 ‘differ in’을 부정 표현으로 바꾼 것입니다.",
+            "distractor": "strength는 귓구멍이 아니라 양쪽 귀에 도달하는 소리의 차이를 나타냅니다.",
+            "distractorEvidence": "with a slightly different strength"
+          },
+          {
+            "qid": "d20270105-p4-q3",
+            "skill": "여러 신체 특징 가운데 위치(front edge)에 해당하는 비유 명사 선택",
+            "paraphrase": "문항의 ‘make flight quieter’는 대본의 ‘less noise is produced’를 바꿔 말한 것입니다.",
+            "distractor": "벨벳 같은 표면은 깃털 전체의 특징이며 앞쪽 가장자리의 갈고리 모양과 다릅니다.",
+            "distractorEvidence": "The feathers also have a velvety surface."
+          },
+          {
+            "qid": "d20270105-p4-q4",
+            "skill": "원인(방수가 안 되는 깃털)과 결과(사냥 불가)를 연결해 날씨 명사 포착",
+            "paraphrase": "문항의 ‘long periods’는 대본의 ‘long spells’에, ‘impossible’은 ‘unable to’에 대응합니다.",
+            "distractor": "water는 깃털이 흡수하는 물질이며 기간을 나타내는 long periods of와 어울리는 날씨가 아닙니다.",
+            "distractorEvidence": "they soak up water quickly"
+          },
+          {
+            "qid": "d20270105-p4-q5",
+            "skill": "문제(낮은 비행)와 해결책을 구별하고 복수형 명사 확인",
+            "paraphrase": "문항의 ‘along main roads’는 대본의 ‘beside major roads’에, ‘make owls fly higher’는 ‘force the birds to fly higher’에 대응합니다.",
+            "distractor": "roadside grass는 올빼미가 낮게 나는 곳이며, 해결책으로 심자고 제안한 것이 아닙니다.",
+            "distractorEvidence": "Barn owls fly low over roadside grass"
+          }
+        ]
+      },
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "sarah"
+        }
+      },
+      "duration": 137.85,
+      "audioGeneration": {
+        "engine": "Kokoro-82M local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "sarah"
+        ],
+        "speed": {
+          "A": 0.84
+        },
+        "lufs": -14.2,
+        "mastered": true
+      }
+    }
+  ],
+  "fingerprint": "f18feef475c9c312e700b05157352e052979d78b4832332a684e0b405582343e",
+  "publishedAt": "2026-12-30T19:46:03.000Z"
+}
