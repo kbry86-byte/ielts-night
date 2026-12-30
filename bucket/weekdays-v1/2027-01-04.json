@@ -8,7 +8,7 @@
       "title": "Planning an oral history of a shoe factory",
       "context": "두 학생이 문 닫은 신발 공장의 구술사 과제를 두고 인터뷰 대상, 사전 안내, 녹음 장소, 녹취 방법과 자료 보관처를 협의합니다.",
       "source": "Original IELTS-style fictional practice material",
-      "qualityReview": "두 학생의 과제 협의. 인터뷰 대상은 관리자에서 기계공으로, 녹음 장소는 스튜디오에서 가정 방문으로, 보관처는 웹사이트에서 도서관으로 바뀝니다. 정답 순서와 근거, 선택지의 단일 정답, 전체 문장별 번역을 검토했습니다.",
+      "qualityReview": "두 학생의 과제 협의. 인터뷰 대상은 관리자에서 기계공으로, 녹음 장소는 스튜디오에서 가정 방문으로, 보관처는 웹사이트에서 도서관으로 바뀝니다. 정답 순서와 근거, 선택지의 단일 정답, 전체 문장별 번역을 검토했습니다. '26.12.31. 같은 음원으로 기출 구성(TWO 고르기 2 + 상자 매칭 3)에 맞게 문항을 다시 썼습니다.",
       "audio": "audio/d20270104-p3.mp3",
       "segments": [
         {
@@ -44,112 +44,129 @@
         {
           "id": "d20270104-p3-q1",
           "segment": 0,
-          "prompt": "Why does Priya want to interview the machinists before anyone else?",
+          "prompt": "Which TWO decisions do the students make about the interviews?",
           "answer": "B",
           "options": [
-            "A. They will be simple to contact.",
-            "B. Their point of view is absent from existing sources.",
-            "C. Their stories will be more entertaining."
+            "A. to begin with the people who are easiest to trace",
+            "B. to start with workers whose views have not been recorded",
+            "C. to send out the full list of questions beforehand",
+            "D. to let people know which subjects will come up",
+            "E. to choose people who are likely to be entertaining"
           ],
           "evidence": "What's missing is how the place felt to the people on the machines.",
           "why": "기존 자료는 거의 관리자 쪽에서 나온 것이고, 기계공들이 느낀 점이 빠져 있기 때문입니다.",
           "pair": [
-            "Their point of view is absent from existing sources",
+            "workers whose views have not been recorded",
             "What's missing is how the place felt to the people on the machines"
           ],
-          "trap": "찾기 쉽다는 말(A)은 관리자에 관한 것입니다. 이야기가 더 생생하다(C)는 마커스의 의견이고, 프리야는 그 때문이 아니라고 말합니다.",
-          "type": "choice",
-          "format": "multiple-choice",
-          "tag": "객관식 · 제안의 이유"
+          "trap": "찾기 쉬운 사람부터 하자는 안(A)은 마커스가 처음 꺼낸 관리자 이야기이고 곧 바뀝니다. 재미있는 이야기(E)는 프리야가 그 때문이 아니라고 말합니다.",
+          "type": "multi",
+          "format": "choose-two",
+          "tag": "TWO 고르기 · 합의한 결정"
         },
         {
           "id": "d20270104-p3-q2",
           "segment": 1,
-          "prompt": "What will interviewees be given before they are recorded?",
-          "answer": "C",
+          "prompt": "Which TWO decisions do the students make about the interviews?",
+          "answer": "D",
           "options": [
-            "A. the complete list of questions",
-            "B. no information of any kind",
-            "C. an outline of the main themes"
+            "A. to begin with the people who are easiest to trace",
+            "B. to start with workers whose views have not been recorded",
+            "C. to send out the full list of questions beforehand",
+            "D. to let people know which subjects will come up",
+            "E. to choose people who are likely to be entertaining"
           ],
           "evidence": "just telling them the general topics",
           "why": "질문은 보내지 않고 전반적인 주제만 미리 알려 주기로 합의합니다.",
           "pair": [
-            "an outline of the main themes",
+            "let people know which subjects will come up",
             "just telling them the general topics"
           ],
-          "trap": "질문을 미리 보내자는 안(A)은 외운 답변이 나올 수 있어 버리고, 아무것도 알리지 않는 안(B)은 불공평하다는 이유로 거절합니다.",
-          "type": "choice",
-          "format": "multiple-choice",
-          "tag": "객관식 · 절충된 최종 결정"
+          "trap": "질문을 모두 보내는 안(C)은 외워 온 답이 나올 수 있어 버립니다.",
+          "type": "multi",
+          "format": "choose-two",
+          "tag": "TWO 고르기 · 절충안"
         },
         {
           "id": "d20270104-p3-q3",
           "segment": 2,
-          "prompt": "According to Priya, what is the main benefit of recording people in their homes?",
-          "answer": "A",
+          "prompt": "Recording in people's homes: what do the students say about it?",
+          "answer": "D",
           "options": [
-            "A. Personal belongings can help them to remember.",
-            "B. There will be less background noise.",
-            "C. Visits can be arranged for any day of the week."
+            "A. This will reach the largest number of people.",
+            "B. This cannot handle specialist vocabulary.",
+            "C. This may make people feel uncomfortable.",
+            "D. This can bring back memories.",
+            "E. This should keep the material safe for many years."
           ],
           "evidence": "Once someone picks one of those up, the memories tend to come back.",
           "why": "집에 간직한 사진이나 연장을 집어 들면 기억이 되살아난다는 점이 가장 큰 장점입니다.",
           "pair": [
-            "Personal belongings can help them to remember",
-            "Once someone picks one of those up, the memories tend to come back"
+            "bring back memories",
+            "the memories tend to come back"
           ],
-          "trap": "소음(B)은 집에서 녹음할 때의 장점이 아니라 마커스의 걱정거리입니다. 요일(C)은 스튜디오가 금요일에 빈다는 말에서 나올 뿐입니다.",
-          "type": "choice",
-          "format": "multiple-choice",
-          "tag": "객관식 · 핵심 장점 파악"
+          "trap": "불편하게 만든다(C)는 말은 집이 아니라 대학 스튜디오에 관한 것입니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "상자 매칭 · 장점",
+          "item": "Recording in people's homes",
+          "stem": "What do the students say about each of the following parts of the project?"
         },
         {
           "id": "d20270104-p3-q4",
           "segment": 3,
-          "prompt": "What went wrong when Priya tried the transcription software?",
-          "answer": "C",
+          "prompt": "The transcription software: what do the students say about it?",
+          "answer": "B",
           "options": [
-            "A. It took too long to produce a text.",
-            "B. It was confused by the way local people speak.",
-            "C. It could not deal with specialist vocabulary."
+            "A. This will reach the largest number of people.",
+            "B. This cannot handle specialist vocabulary.",
+            "C. This may make people feel uncomfortable.",
+            "D. This can bring back memories.",
+            "E. This should keep the material safe for many years."
           ],
           "evidence": "the names of the tools and stitches came out as nonsense",
           "why": "연장과 바느질 기법의 이름 같은 전문 용어를 제대로 옮기지 못했습니다.",
           "pair": [
-            "could not deal with specialist vocabulary",
+            "cannot handle specialist vocabulary",
             "the names of the tools and stitches came out as nonsense"
           ],
-          "trap": "속도는 빨랐고(A 오답), 지역 억양은 예상보다 잘 처리했습니다(B 오답).",
-          "type": "choice",
-          "format": "multiple-choice",
-          "tag": "객관식 · 문제점 파악"
+          "trap": "속도와 지역 억양은 좋게 평가합니다. but 뒤에 나오는 문제점이 답입니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "상자 매칭 · 문제점",
+          "item": "The transcription software",
+          "stem": "What do the students say about each of the following parts of the project?"
         },
         {
           "id": "d20270104-p3-q5",
           "segment": 3,
-          "prompt": "Why do the students prefer to give their material to the town library?",
-          "answer": "B",
+          "prompt": "The town library: what do the students say about it?",
+          "answer": "E",
           "options": [
-            "A. It will attract a wider audience there.",
-            "B. It will be properly maintained in the long term.",
-            "C. It will be easier for them to add new interviews."
+            "A. This will reach the largest number of people.",
+            "B. This cannot handle specialist vocabulary.",
+            "C. This may make people feel uncomfortable.",
+            "D. This can bring back memories.",
+            "E. This should keep the material safe for many years."
           ],
           "evidence": "a librarian who'd keep ours in good order for years",
           "why": "도서관에는 자료를 오랫동안 잘 관리해 줄 사서가 있어 더 안전하다고 판단합니다.",
           "pair": [
-            "properly maintained in the long term",
+            "keep the material safe for many years",
             "keep ours in good order for years"
           ],
-          "trap": "가장 많은 사람에게 닿는다(A)는 말은 도서관이 아니라 웹사이트에 관한 것입니다. 인터뷰를 추가한다(C)는 말은 나오지 않습니다.",
-          "type": "choice",
-          "format": "multiple-choice",
-          "tag": "객관식 · 최종 선택의 이유"
+          "trap": "가장 많은 사람에게 닿는다(A)는 말은 두 사람이 포기한 웹사이트의 장점입니다.",
+          "type": "matching",
+          "format": "matching",
+          "tag": "상자 매칭 · 선택의 이유",
+          "item": "The town library",
+          "stem": "What do the students say about each of the following parts of the project?"
         }
       ],
       "difficultyReview": {
-        "standard": "cambridge-17-21-v1",
+        "standard": "cambridge-14-21-v2",
         "referenceBooks": [
+          14,
           17,
           18,
           19,
@@ -162,24 +179,24 @@
         "items": [
           {
             "qid": "d20270104-p3-q1",
-            "skill": "두 화자가 말한 이유 중 특정 화자의 진짜 이유를 가려내기",
-            "paraphrase": "‘absent’가 ‘What's missing’으로, ‘point of view’가 ‘how the place felt to the people’로 바뀌어 나옵니다.",
-            "distractor": "생생한 이야기(C)는 언급되지만 프리야가 자신의 이유가 아니라고 부정합니다.",
+            "skill": "여러 제안 가운데 두 사람이 실제로 합의한 결정만 고르기",
+            "paraphrase": "‘views have not been recorded’가 ‘What's missing is how the place felt’로 바뀌어 나옵니다.",
+            "distractor": "재미있는 이야기(E)는 언급되지만 프리야가 자신의 이유가 아니라고 부정합니다.",
             "distractorEvidence": "that's not why I'm suggesting it"
           },
           {
             "qid": "d20270104-p3-q2",
             "skill": "두 극단의 제안이 거절된 뒤 나오는 절충안 포착",
-            "paraphrase": "‘main themes’가 ‘general topics’로 바뀌어 나옵니다.",
-            "distractor": "아무것도 알리지 않는 안(B)은 질문 형태로 나오지만 마커스가 불공평하다며 거절합니다.",
-            "distractorEvidence": "That seems a bit unfair"
+            "paraphrase": "‘which subjects will come up’이 ‘the general topics’로 바뀌어 나옵니다.",
+            "distractor": "질문 전체를 보내는 안(C)은 외운 답변이 나온 사례 때문에 거절합니다.",
+            "distractorEvidence": "That's exactly what we don't want."
           },
           {
             "qid": "d20270104-p3-q3",
-            "skill": "장소별 장단점을 구분하고 강조된 장점 찾기",
-            "paraphrase": "‘Personal belongings’는 ‘the things people keep’, ‘help them to remember’는 ‘the memories tend to come back’과 대응합니다.",
-            "distractor": "소음(B)은 가정 방문의 단점으로 제기된 내용입니다.",
-            "distractorEvidence": "My worry there is noise."
+            "skill": "장소별 평가를 구분해 해당 항목의 보기와 연결하기",
+            "paraphrase": "‘bring back memories’가 ‘the memories tend to come back’으로 나옵니다.",
+            "distractor": "불편함(C)은 집이 아니라 스튜디오에 대한 평가입니다.",
+            "distractorEvidence": "a studio might make people stiff"
           },
           {
             "qid": "d20270104-p3-q4",
@@ -191,11 +208,12 @@
           {
             "qid": "d20270104-p3-q5",
             "skill": "버려진 대안의 장점과 최종 선택의 이유 구분",
-            "paraphrase": "‘maintained’가 ‘keep … in good order’로, ‘in the long term’이 ‘for years’로 바뀌어 나옵니다.",
+            "paraphrase": "‘safe for many years’가 ‘in good order for years’로 바뀌어 나옵니다.",
             "distractor": "더 많은 사람에게 닿는다는 장점(A)은 두 사람이 포기한 웹사이트의 장점입니다.",
             "distractorEvidence": "A website would reach the most people."
           }
-        ]
+        ],
+        "pattern": "two+matching"
       },
       "speakers": {
         "A": {

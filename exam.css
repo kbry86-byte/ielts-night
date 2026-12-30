@@ -1,0 +1,27 @@
+/* 시험지 형식 문제 화면 ('26.12.31.) */
+.exam-block+.exam-block{margin-top:30px;padding-top:24px;border-top:2px solid #cfe4dc}
+.rubric{font-size:15px;line-height:1.55}
+.rubric strong{display:block;font-size:17px;color:#12675e;margin-bottom:4px}
+.rubric p{margin:0 0 3px}
+.rubric b{font-weight:750}
+.sheet{margin:16px 0 12px;padding:18px 16px;border:1px solid #9fb6bd;border-radius:6px;background:#fff}
+.sheet h3{margin:0 0 12px;text-align:center;font-size:17px;line-height:1.4}
+.sheet ul{margin:0;padding:0;list-style:none}
+.sheet li{position:relative;padding:5px 0 5px 16px;font-size:16px;line-height:1.6}
+.sheet li::before{content:'•';position:absolute;left:2px;color:#566775}
+.sheet li.head{padding:14px 0 3px;font-weight:750}
+.sheet li.head:first-child{padding-top:0}
+.sheet li.head::before{content:none}
+.sheet .ask{line-height:2.3;scroll-margin-top:30px}
+.gap{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;max-width:100%}
+.gap .qn{margin:0;flex:none}
+.sheet .gap .answer{width:118px;min-height:40px;padding:4px 8px;font-size:16px;border:0;border-bottom:2px solid #146f66;border-radius:4px 4px 0 0;background:#f0f8f5}
+.sheet .gap .answer.right{border-color:#146f66;color:#146f66;opacity:1}
+.sheet .gap .answer.miss{border-color:#b33442;color:#b33442;background:#fdf1f2;opacity:1}
+.exam-block .matchbox{margin:14px 0 4px}
+.exam-block .question p .qn+.qn{margin-left:-4px}
+.mix{display:grid;gap:9px;margin:14px 0}
+.mix>div{display:grid;grid-template-columns:92px 1fr 44px;gap:10px;align-items:center;font-size:14px}
+.mix>div>span:last-child{text-align:right;font-weight:700}
+.mix .cover-bar{height:9px}
+.exam-block .options+.note{margin-top:12px}
