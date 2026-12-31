@@ -22,7 +22,7 @@
 - 이미 공급한 수업은 사용자가 요청할 때만 고친다.
 
 ### 사용자가 정한 것 (되돌리지 말 것)
-- 아래 칸 4개 순서: 현황(기록 포함, 첫 화면) / 강의(오늘·밀린 수업) / 오답 / 내강의.
+- 아래 칸 4개 순서: 성적(기록 포함, 첫 화면) / 강의(오늘·밀린 수업) / 오답 / 내 교재.
 - 첫 화면에서 성적을 냉정하게 보여 준다. 리스닝 목표는 7.0(30/40).
 - **소리 크기를 줄이지 않는다.** 음원에 -14 LUFS로 담고, 앱은 재생 중에 키우지 않는다(키우면 소리가 깨진다).
 - 목소리는 수업마다 다양하게, 대본의 성별과 반드시 맞게 한다. Kokoro로 컴퓨터 안에서 합성하며 다른 음성으로 대신하지 않는다.
@@ -34,7 +34,7 @@
 ```
 python3 tools/screen-test.py                 # 휴대폰 크기 화면 시험
 node tools/validate-lesson.mjs 수업.json --final   # 새 수업일 때 ('27.1.6. 이후 수업)
-python3 tools/make-artifact.py /tmp/artifact  # 아티팩트용 4개 파일 만들기
+python3 tools/make-artifact.py ../ielts-artifact  # 아티팩트용 4개 파일 만들기(/tmp는 올리기가 막힘)
 python3 tools/check-sync.py 목록.json          # 목록 = 아티팩트 list_files 결과
 ```
 1. 저장소에 커밋·push한다.

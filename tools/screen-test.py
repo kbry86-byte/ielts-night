@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """휴대폰 크기 화면으로 앱을 열어 오류를 찾는다. 준비: pip install playwright && playwright install chromium
 사용: python3 tools/screen-test.py [날짜 ...]   (날짜를 안 쓰면 가장 최근 수업 4개)
-네 칸(현황·강의·오답·내강의)과 수업 화면을 열고, 화면 오류·404·가로 넘침을 본다. 화면 사진은 /tmp/ielts-*.png."""
+네 칸(성적·강의·오답·내 교재)과 수업 화면을 열고, 화면 오류·404·가로 넘침을 본다. 화면 사진은 /tmp/ielts-*.png."""
 import asyncio,functools,http.server,json,pathlib,sys,threading
 from playwright.async_api import async_playwright
 ROOT=pathlib.Path(__file__).resolve().parent.parent
