@@ -1,0 +1,227 @@
+{
+  "date": "2027-01-06",
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "id": "d20270106-p1",
+      "part": 1,
+      "title": "Renting a vegetable plot",
+      "context": "정원이 없는 아파트로 이사한 고객이 공동 텃밭(allotment) 관리 사무소에 전화해 텃밭 위치, 요금, 이용 규칙, 공용 도구, 신청서 보낼 주소를 확인합니다.",
+      "source": "Original IELTS-style fictional practice material",
+      "qualityReview": "이미 나간 텃밭과 남은 텃밭, 보통 요금과 첫해 요금, 허용된 물건과 금지된 물건, 예전과 현재의 공용 도구, 텃밭 위치와 사무실 주소를 구분하는 통화입니다. 정답 유일성, 정답 순서, 철자와 전체 한국어 번역을 검토했습니다.",
+      "speakers": {
+        "A": {
+          "gender": "F",
+          "voice": "lily"
+        },
+        "B": {
+          "gender": "M",
+          "voice": "daniel"
+        }
+      },
+      "sheet": [
+        "# Plot",
+        "Small, sunny and with good soil",
+        "@1",
+        "# Cost and water",
+        "@2",
+        "Water is included in the price",
+        "@3",
+        "# On site",
+        "@4",
+        "Gate opens with a code sent by text",
+        "# How to apply",
+        "Print and sign the form from the website",
+        "@5",
+        "Pay after the bill arrives"
+      ],
+      "segments": [
+        {
+          "text": "A: Good afternoon, Eastfield Allotments. Helen speaking.\nB: Oh, hi. I've just moved into a flat with no garden, and I'd love to grow my own vegetables. Do you have any plots free at the moment?\nA: You're lucky, actually. We had two last week. The one beside the orchard went yesterday, but there's still a small one near the pond. It gets plenty of sun, and the soil's good.\nB: That sounds ideal. I've never done this before, so small is fine. I'll take it.",
+          "ko": "A: 안녕하세요, 이스트필드 텃밭의 헬렌입니다.\nB: 아, 안녕하세요. 정원이 없는 아파트로 막 이사했는데, 채소를 직접 키워 보고 싶어요. 지금 비어 있는 텃밭이 있나요?\nA: 운이 좋으시네요. 지난주에는 두 곳이 있었어요. 과수원 옆에 있는 것은 어제 나갔지만, 연못 근처에 작은 것이 아직 하나 남아 있어요. 햇볕이 잘 들고 흙도 좋습니다.\nB: 딱 좋은데요. 저는 이런 걸 해 본 적이 없어서 작아도 괜찮아요. 그걸로 할게요.",
+          "translationMode": "full",
+          "start": 0,
+          "end": 31.919
+        },
+        {
+          "text": "B: How much would it cost?\nA: A plot that size is normally forty-eight pounds a year. But there's a lower rate for beginners, so you'd pay thirty-six for your first twelve months.\nB: Oh, that's reasonable. Does that include water?\nA: Yes, it does. There's a tap at the end of each path. People fill their watering cans there, but please don't bring a hose. We had to ban them because the pressure kept dropping for everyone else.\nB: I see. Cans it is, then.",
+          "ko": "B: 비용은 얼마나 드나요?\nA: 그 크기의 텃밭은 보통 1년에 48파운드입니다. 하지만 초보자에게는 더 낮은 요금이 적용되어서, 첫 열두 달 동안은 36파운드를 내시면 돼요.\nB: 아, 적당한 가격이네요. 물값도 포함되나요?\nA: 네, 포함됩니다. 길마다 끝에 수도꼭지가 있어요. 다들 거기서 물뿌리개를 채우시는데, 호스는 가져오지 말아 주세요. 다른 모든 분들의 수압이 자꾸 떨어져서 호스를 금지할 수밖에 없었어요.\nB: 그렇군요. 그럼 물뿌리개로 할게요.",
+          "translationMode": "full",
+          "start": 31.919,
+          "end": 64.069
+        },
+        {
+          "text": "B: And what about tools? Can I borrow a spade from you?\nA: I'm afraid not. We used to lend out spades and forks, but they kept disappearing, so everyone brings their own now. The only thing we still share is a wheelbarrow. It's kept behind the shed, so just put it back when you've finished.\nB: Lovely. And when can I get in?\nA: Whenever you like, between sunrise and sunset. The gate has a code, and I'll text it to you.",
+          "ko": "B: 그럼 도구는요? 삽을 빌릴 수 있을까요?\nA: 죄송하지만 안 됩니다. 예전에는 삽과 쇠스랑을 빌려 드렸는데, 자꾸 없어져서 지금은 모두 각자 가져오세요. 아직 함께 쓰는 것은 외바퀴 손수레 하나뿐입니다. 창고 뒤에 두니까, 다 쓰시면 제자리에 갖다 놓기만 하시면 돼요.\nB: 좋네요. 그리고 언제 들어갈 수 있나요?\nA: 해가 뜰 때부터 질 때까지 언제든지 괜찮아요. 출입문에 비밀번호가 있는데, 문자로 보내 드릴게요.",
+          "translationMode": "full",
+          "start": 64.069,
+          "end": 93.799
+        },
+        {
+          "text": "B: Great. So what do I need to do now?\nA: There's a short form on our website. Print it, sign it and post it to us, please. Don't send it to the site on Mill Road, though, because there's no letterbox. Our office is at fourteen Tansley Lane.\nB: Could you spell that for me?\nA: Of course. It's T, A, N, S, L, E, Y.\nB: Got it.\nA: We'll send you a bill once we've got the form.\nB: Perfect. I'll post it tomorrow. Thanks very much.",
+          "ko": "B: 좋아요. 그럼 이제 제가 무엇을 하면 되나요?\nA: 저희 웹사이트에 짧은 신청서가 있어요. 인쇄해서 서명하신 다음 우편으로 보내 주세요. 다만 밀 로드에 있는 텃밭 쪽으로는 보내지 마세요. 거기에는 우편함이 없거든요. 저희 사무실은 탠슬리 레인 14번지입니다.\nB: 철자를 불러 주시겠어요?\nA: 물론이죠. T, A, N, S, L, E, Y입니다.\nB: 적었어요.\nA: 신청서를 받으면 청구서를 보내 드릴게요.\nB: 완벽해요. 내일 부칠게요. 정말 감사합니다.",
+          "translationMode": "full",
+          "start": 93.799,
+          "end": 125.806
+        }
+      ],
+      "questions": [
+        {
+          "id": "d20270106-p1-q1",
+          "segment": 0,
+          "prompt": "Location of plot: near the ______",
+          "answer": "pond",
+          "evidence": "there's still a small one near the pond",
+          "why": "두 곳 가운데 과수원 옆은 이미 나갔고, 남아 있는 연못 근처의 작은 텃밭을 고객이 쓰기로 했습니다.",
+          "pair": [
+            "Location of plot",
+            "there's still a small one near"
+          ],
+          "trap": "orchard(과수원) 옆 텃밭은 어제 이미 다른 사람에게 나갔습니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "신청 메모 완성 · ONE WORD AND/OR A NUMBER",
+          "limit": 1
+        },
+        {
+          "id": "d20270106-p1-q2",
+          "segment": 1,
+          "prompt": "Rent for the first year: £______",
+          "answer": "36/thirty-six",
+          "evidence": "you'd pay thirty-six for your first twelve months",
+          "why": "초보자 할인으로 첫 열두 달 동안은 36파운드를 냅니다. the first year를 your first twelve months로 바꿔 말했습니다.",
+          "pair": [
+            "the first year",
+            "your first twelve months"
+          ],
+          "trap": "48파운드는 같은 크기 텃밭의 보통 요금이며, 초보자의 첫해 요금이 아닙니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "신청 메모 완성 · ONE WORD AND/OR A NUMBER",
+          "limit": 1
+        },
+        {
+          "id": "d20270106-p1-q3",
+          "segment": 1,
+          "prompt": "Watering: do not use a ______",
+          "answer": "hose",
+          "evidence": "please don't bring a hose",
+          "why": "수압이 떨어지는 문제 때문에 호스를 금지했다고 했습니다. 빈칸 앞에 a가 있으므로 단수로 씁니다.",
+          "pair": [
+            "do not use",
+            "please don't bring"
+          ],
+          "trap": "watering cans(물뿌리개)는 수도에서 채워 쓰는 것으로, 금지된 물건이 아니라 허용된 물건입니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "신청 메모 완성 · ONE WORD AND/OR A NUMBER",
+          "limit": 1
+        },
+        {
+          "id": "d20270106-p1-q4",
+          "segment": 2,
+          "prompt": "Equipment to borrow: a ______",
+          "answer": "wheelbarrow",
+          "evidence": "The only thing we still share is a wheelbarrow",
+          "why": "삽과 쇠스랑은 더 이상 빌려주지 않고, 지금도 함께 쓰는 것은 외바퀴 손수레 하나뿐입니다.",
+          "pair": [
+            "Equipment to borrow",
+            "The only thing we still share"
+          ],
+          "trap": "spades and forks(삽과 쇠스랑)는 예전에 빌려주던 것으로, 지금은 각자 가져와야 합니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "신청 메모 완성 · ONE WORD AND/OR A NUMBER",
+          "limit": 1
+        },
+        {
+          "id": "d20270106-p1-q5",
+          "segment": 3,
+          "prompt": "Office address: 14 ______ Lane",
+          "answer": "Tansley",
+          "evidence": "Our office is at fourteen Tansley Lane",
+          "why": "신청서를 보낼 사무실은 Tansley Lane 14번지이며, 철자를 T, A, N, S, L, E, Y로 불러 주었습니다.",
+          "pair": [
+            "Office address",
+            "Our office is at"
+          ],
+          "trap": "Mill Road는 텃밭이 있는 곳이며, 우편함이 없어서 신청서를 보내면 안 됩니다.",
+          "type": "completion",
+          "format": "form-completion",
+          "tag": "신청 메모 완성 · ONE WORD AND/OR A NUMBER",
+          "limit": 1
+        }
+      ],
+      "difficultyReview": {
+        "standard": "cambridge-14-21-v2",
+        "pattern": "notes-completion",
+        "referenceBooks": [
+          14,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "reviewed": true,
+        "answerOrderChecked": true,
+        "partFit": "두 화자의 일상 문의 전화에서 위치, 요금, 금지 물품, 공용 도구, 철자로 불러 준 거리 이름을 대화 순서대로 노트에 채웁니다.",
+        "items": [
+          {
+            "qid": "d20270106-p1-q1",
+            "skill": "이미 나간 자리와 아직 남아 있는 자리를 구분",
+            "paraphrase": "문항의 ‘Location of plot’는 대본의 ‘there's still a small one near’에 대응합니다.",
+            "distractor": "orchard(과수원) 옆 텃밭은 어제 이미 다른 사람에게 나갔습니다.",
+            "distractorEvidence": "The one beside the orchard went yesterday"
+          },
+          {
+            "qid": "d20270106-p1-q2",
+            "skill": "normally와 But 뒤에 나오는 보통 요금과 할인 요금을 구별",
+            "paraphrase": "문항의 ‘the first year’는 대본의 ‘your first twelve months’에 대응합니다.",
+            "distractor": "48파운드는 같은 크기 텃밭의 보통 요금이며, 초보자의 첫해 요금이 아닙니다.",
+            "distractorEvidence": "normally forty-eight pounds a year"
+          },
+          {
+            "qid": "d20270106-p1-q3",
+            "skill": "허용된 물건과 금지된 물건을 but 앞뒤로 구분",
+            "paraphrase": "문항의 ‘do not use’는 대본의 ‘please don't bring’에 대응합니다.",
+            "distractor": "watering cans(물뿌리개)는 수도에서 채워 쓰는 것으로, 금지된 물건이 아니라 허용된 물건입니다.",
+            "distractorEvidence": "People fill their watering cans there"
+          },
+          {
+            "qid": "d20270106-p1-q4",
+            "skill": "used to로 말한 과거의 대여품과 still로 말한 현재의 공용품을 구분",
+            "paraphrase": "문항의 ‘Equipment to borrow’는 대본의 ‘The only thing we still share’에 대응합니다.",
+            "distractor": "spades and forks(삽과 쇠스랑)는 예전에 빌려주던 것으로, 지금은 각자 가져와야 합니다.",
+            "distractorEvidence": "We used to lend out spades and forks"
+          },
+          {
+            "qid": "d20270106-p1-q5",
+            "skill": "텃밭 위치와 사무실 주소를 구분하고 불러 준 철자를 정확히 표기",
+            "paraphrase": "문항의 ‘Office address’는 대본의 ‘Our office is at’에 대응합니다.",
+            "distractor": "Mill Road는 텃밭이 있는 곳이며, 우편함이 없어서 신청서를 보내면 안 됩니다.",
+            "distractorEvidence": "Don't send it to the site on Mill Road"
+          }
+        ]
+      },
+      "audio": "audio/d20270106-p1.mp3",
+      "duration": 125.81,
+      "audioGeneration": {
+        "engine": "Kokoro-82M local neural TTS",
+        "externalScriptTransfer": false,
+        "voices": [
+          "lily",
+          "daniel"
+        ],
+        "speed": {
+          "A": 0.85,
+          "B": 0.85
+        },
+        "lufs": -14.1,
+        "mastered": true
+      }
+    }
+  ],
+  "fingerprint": "2b4c44fd072aaf60b2455edb7e6a21a5428e0db5e4397da4bbc959c11117cdce",
+  "publishedAt": "2026-12-31T19:46:29.000Z"
+}
