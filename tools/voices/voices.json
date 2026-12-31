@@ -1,0 +1,165 @@
+{
+ "emma": {
+  "gender": "F",
+  "model": "bf_emma",
+  "accent": "영국",
+  "pitch": 178,
+  "solo": true,
+  "pace": 0.78
+ },
+ "george": {
+  "gender": "M",
+  "model": "bm_george",
+  "accent": "영국",
+  "pitch": 137,
+  "solo": true,
+  "pace": 0.89
+ },
+ "isabella": {
+  "gender": "F",
+  "model": "bf_isabella",
+  "accent": "영국",
+  "pitch": 196,
+  "solo": true,
+  "pace": 0.79
+ },
+ "fable": {
+  "gender": "M",
+  "model": "bm_fable",
+  "accent": "영국",
+  "pitch": 109,
+  "solo": true,
+  "pace": 0.78
+ },
+ "heart": {
+  "gender": "F",
+  "model": "af_heart",
+  "accent": "미국",
+  "pitch": 195,
+  "solo": true,
+  "pace": 0.87
+ },
+ "lewis": {
+  "gender": "M",
+  "model": "bm_lewis",
+  "accent": "영국",
+  "pitch": 90,
+  "solo": true,
+  "pace": 0.9
+ },
+ "alice": {
+  "gender": "F",
+  "model": "bf_alice",
+  "accent": "영국",
+  "pitch": 203,
+  "solo": true,
+  "pace": 0.78
+ },
+ "michael": {
+  "gender": "M",
+  "model": "am_michael",
+  "accent": "미국",
+  "pitch": 113,
+  "solo": true,
+  "pace": 0.94
+ },
+ "sarah": {
+  "gender": "F",
+  "model": "af_sarah",
+  "accent": "미국",
+  "pitch": 188,
+  "solo": true,
+  "pace": 0.84
+ },
+ "daniel": {
+  "gender": "M",
+  "model": "bm_daniel",
+  "accent": "영국",
+  "pitch": 123,
+  "solo": true,
+  "pace": 0.78
+ },
+ "lily": {
+  "gender": "F",
+  "model": "bf_lily",
+  "accent": "영국",
+  "pitch": 200,
+  "solo": true,
+  "pace": 0.78
+ },
+ "fenrir": {
+  "gender": "M",
+  "model": "am_fenrir",
+  "accent": "미국",
+  "pitch": 136,
+  "solo": true,
+  "pace": 0.78
+ },
+ "bella": {
+  "gender": "F",
+  "model": "af_bella",
+  "accent": "미국",
+  "pitch": 208,
+  "solo": true,
+  "pace": 0.9
+ },
+ "puck": {
+  "gender": "M",
+  "model": "am_puck",
+  "accent": "미국",
+  "pitch": 108,
+  "solo": true,
+  "pace": 0.78
+ },
+ "kore": {
+  "gender": "F",
+  "model": "af_kore",
+  "accent": "미국",
+  "pitch": 151,
+  "solo": true,
+  "pace": 0.79
+ },
+ "echo": {
+  "gender": "M",
+  "model": "am_echo",
+  "accent": "미국",
+  "pitch": 107,
+  "pace": 0.78
+ },
+ "aoede": {
+  "gender": "F",
+  "model": "af_aoede",
+  "accent": "미국",
+  "pitch": 174,
+  "solo": true,
+  "pace": 0.82
+ },
+ "liam": {
+  "gender": "M",
+  "model": "am_liam",
+  "accent": "미국",
+  "pitch": 128,
+  "pace": 0.78
+ },
+ "nova": {
+  "gender": "F",
+  "model": "af_nova",
+  "accent": "미국",
+  "pitch": 154,
+  "pace": 0.78
+ },
+ "onyx": {
+  "gender": "M",
+  "model": "am_onyx",
+  "accent": "미국",
+  "pitch": 83,
+  "pace": 0.78
+ },
+ "eric": {
+  "gender": "M",
+  "model": "am_eric",
+  "accent": "미국",
+  "pitch": 154,
+  "pace": 0.78
+ }
+}
